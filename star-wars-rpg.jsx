@@ -7343,7 +7343,7 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101c';
+const ASSET_V = '20270101d';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
@@ -13940,7 +13940,7 @@ function PropAirTaxi({ variant }) {
       <Grime x={9} y={16} w={20} h={36} seed={22} n={3} op={0.12} /><Scuff x={9} y={18} w={20} h={34} seed={23} n={6} c={B} />
     </svg>
     {TAXI_ART.shown.includes(variant) && (
-      <div style={{ position:'absolute', left:31, top:14, width:33, height:36, pointerEvents:'none', backgroundImage:`url(${TAXI_ART.src}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:'contain', backgroundPosition:'center bottom' }} />
+      <div style={{ position:'absolute', left:29, top:8, width:38, height:44, pointerEvents:'none', backgroundImage:`url(${TAXI_ART.src}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:'contain', backgroundPosition:'center bottom' }} />
     )}
     </React.Fragment>
   );
