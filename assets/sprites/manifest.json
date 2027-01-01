@@ -34,6 +34,27 @@
    "cellH": 96,
    "cols": 12,
    "rows": 4
+  },
+  "chr_mechanic": {
+   "file": "chr_mechanic.png",
+   "cellW": 84,
+   "cellH": 96,
+   "cols": 12,
+   "rows": 4
+  },
+  "chr_smuggler": {
+   "file": "chr_smuggler.png",
+   "cellW": 84,
+   "cellH": 96,
+   "cols": 12,
+   "rows": 4
+  },
+  "chr_broker": {
+   "file": "chr_broker.png",
+   "cellW": 84,
+   "cellH": 96,
+   "cols": 12,
+   "rows": 4
   }
  },
  "floors": {

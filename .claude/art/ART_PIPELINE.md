@@ -97,3 +97,7 @@ Raw sheets live in `assets/source/`. `python3 .claude/art/cut_sheets.py` mattes 
 ## Batch 3 (2027-01-01)
 
 Crate stack variant 2 (`env_crate_stack2.png`, chosen by variant name), the air taxi (`env_airtaxi.png`, parked on the terminal pad for the clean, official and worn variants) and the yellow AirTaxi droid sheet (`chr_droid_yellow`, used by NPC ids `at9` and `at11`). Re-run `cut_sheets.py` first and `cut_env.py` second, because the first rewrites `manifest.json`.
+
+## Batch 4 (2027-01-01)
+
+Mechanic, smuggler and broker NPC sheets have 5 rows (down, up, left, left again, right), so `cut_npc5.py` drops the duplicate and writes normal 12 by 4 atlases (run it after `cut_sheets.py`, which resets the manifest). NPC ids in `SPRITE_OVERRIDES` pick a sheet when the kind does not fit the person. Wall end posts and the lone pillar come from `ENV_003_wall_corners.jpg` (tone matched to the panels). The floor edge sheet was not usable, so contact shadows along walls are drawn in code (`floorContact`). Order to rebuild everything: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`.

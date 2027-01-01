@@ -7343,18 +7343,21 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101f';
+const ASSET_V = '20270101g';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
   droid_dark:   { src: 'assets/sprites/chr_droid_dark.png',   cw: 92, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   droid_yellow: { src: 'assets/sprites/chr_droid_yellow.png', cw: 92, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  mechanic:     { src: 'assets/sprites/chr_mechanic.png',     cw: 84, ch: 96, idle: [1, 2, 3, 2],          sideIdle: [1, 2, 3, 2],          walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  smuggler:     { src: 'assets/sprites/chr_smuggler.png',     cw: 84, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  broker:       { src: 'assets/sprites/chr_broker.png',       cw: 84, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   droid_orange: { src: 'assets/sprites/chr_droid_orange.png', cw: 90, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   guard:        { src: 'assets/sprites/chr_guard.png',        cw: 90, ch: 96, idle: [0, 1, 2, 1],       sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
 };
 const SPRITE_ROWS = { down: 0, up: 1, left: 2, right: 3 };
 const FLOOR_ART = { src: 'assets/sprites/env_floor_muted.png', tile: 64, count: 8 };
-const WALL_ART = { faces: 'assets/sprites/env_wall_faces.png', count: 4, cap: '#2d3140', rim: '#7d86a0', void: '#0d0f18' };
+const WALL_ART = { faces: 'assets/sprites/env_wall_faces.png', count: 7, cap: '#2d3140', rim: '#7d86a0', void: '#0d0f18' };
 const DOOR_ART = { src: 'assets/sprites/env_door.png', cw: 64, ch: 72 };
 const CONSOLE_ART = { src: 'assets/sprites/env_console.png', frames: 4 };
 const CRATE_ART = { srcs: ['assets/sprites/env_crate_stack.png', 'assets/sprites/env_crate_stack2.png'] };
@@ -7379,8 +7382,14 @@ const FLOOR_SETS = {
 const DARK_DROIDS = new Set(['ast4_security_droid', 'unit_7n4', 'oza2', 'echo7_npc', 'echo7_prime', 'ph_concierge', 'cavern_unit_8x']);
 // AirTaxi pilots wear the yellow taxi livery.
 const YELLOW_DROIDS = new Set(['at9', 'at11']);
+// A few NPCs use a kind that does not match their job (an aide stored as a mechanic), and one character must look the same everywhere.
+const SPRITE_OVERRIDES = { marlo: 'broker', marlo_sky: 'broker', marlo_1100: 'broker', senate_aide_promenade: 'broker', ph_merchant_quill: 'broker', anxious_tenant: 'broker' };
 function npcSpriteSheet(npc) {
+  if (SPRITE_OVERRIDES[npc.id]) return SPRITE_OVERRIDES[npc.id];
   if (npc.kind === 'republic_guard') return 'guard';
+  if (npc.kind === 'mechanic') return 'mechanic';
+  if (npc.kind === 'smuggler') return 'smuggler';
+  if (npc.kind === 'broker') return 'broker';
   if (npc.kind === 'droid') return YELLOW_DROIDS.has(npc.id) ? 'droid_yellow' : DARK_DROIDS.has(npc.id) ? 'droid_dark' : 'droid_orange';
   return null;
 }
@@ -7424,7 +7433,10 @@ function coruscantWall(map, x, y) {
   const open = (tx, ty) => at(tx, ty) !== 'wall';
   if (y + 1 < map.length && open(x, y + 1)) {
     const r = hash(x + 5, y + 5);
-    const i = r < 35 ? 0 : r < 60 ? 1 : r < 85 ? 2 : 3;
+    let i = r < 35 ? 0 : r < 60 ? 1 : r < 85 ? 2 : 3;
+    // a face with open ground beside it is the end of a wall run: end posts, or a lone pillar when both sides are open
+    const openW = open(x - 1, y), openE = open(x + 1, y);
+    if (openW && openE) i = 6; else if (openW) i = 4; else if (openE) i = 5;
     return { face: true, bg: `url(${WALL_ART.faces}?v=${ASSET_V}) ${-i * 32}px 0 / ${WALL_ART.count * 32}px 32px ${WALL_ART.cap}` };
   }
   let near = false;
@@ -7435,6 +7447,16 @@ function coruscantWall(map, x, y) {
   if (open(x - 1, y)) rim.push(`inset 2px 0 0 ${WALL_ART.rim}`);
   if (open(x + 1, y)) rim.push(`inset -2px 0 0 ${WALL_ART.rim}`);
   return { face: false, bg: WALL_ART.cap, shadow: rim.join(',') };
+}
+
+function floorContact(map, x, y) {
+  const wallAt = (tx, ty) => { const t = map[ty] && map[ty][tx]; return !t || t.type === 'wall'; };
+  const sh = [];
+  if (wallAt(x, y - 1)) sh.push('inset 0 10px 9px -7px rgba(0,0,0,0.5)');
+  if (wallAt(x - 1, y)) sh.push('inset 10px 0 9px -7px rgba(0,0,0,0.4)');
+  if (wallAt(x + 1, y)) sh.push('inset -10px 0 9px -7px rgba(0,0,0,0.4)');
+  if (wallAt(x, y + 1)) sh.push('inset 0 -6px 7px -5px rgba(0,0,0,0.3)');
+  return sh.join(',');
 }
 
 // Door tile art: closed, opening (player within 2 tiles) or open (player adjacent). Locked doors stay closed.
@@ -25643,6 +25665,7 @@ function StarWarsRPG() {
                   let bg = zone.wallDark;
                   if (tile.type === 'floor') bg = floorBackground(zone, tx, ty);
                   const cw = tile.type === 'wall' && zone.textureId === 'coruscant' ? coruscantWall(map, tx, ty) : null;
+                  const fsh = tile.type === 'floor' && zone.textureId === 'coruscant' ? floorContact(map, tx, ty) : null;
                   if (tile.type === 'wall') bg = cw ? cw.bg : wallBackground(zone, tx, ty);
                   const inShip = tile.type === 'ship_hull' && !!shipAtTile(zone, tx, ty);
                   if (tile.type === 'ship_hull') bg = inShip ? floorBackground(zone, tx, ty) : 'linear-gradient(135deg, #2A2A3A, #1A1A26)';
@@ -25653,7 +25676,7 @@ function StarWarsRPG() {
                   if (npcHere || collectibleHere) bg = floorBackground(zone, tx, ty);
 
                   return (
-                    <div key={tx} style={{ width:TILE,height:TILE,position:'relative',background:bg,display:'flex',alignItems:'center',justifyContent:'center',boxShadow:isPlayer?`inset 0 0 0 1.5px ${zone.accent}`:(cw && cw.shadow) || 'none',flexShrink:0 }}>
+                    <div key={tx} style={{ width:TILE,height:TILE,position:'relative',background:bg,display:'flex',alignItems:'center',justifyContent:'center',boxShadow:isPlayer?`inset 0 0 0 1.5px ${zone.accent}`:(cw && cw.shadow) || fsh || 'none',flexShrink:0 }}>
                       {tile.type === 'wall' && (!cw || cw.face) && wallDecorFor(zone, tx, ty) && <DecorIcon kind={wallDecorFor(zone, tx, ty)} accent={zone.accent} />}
                       {tile.type === 'floor' && zone.floorPattern && <FloorTilePattern kind={zone.floorPattern} />}
                       {tile.type === 'floor' && !isPlayer && !npcHere && !collectibleHere && decorFor(zone, tx, ty, map) && <DecorIcon kind={decorFor(zone, tx, ty, map)} accent={zone.accent} />}

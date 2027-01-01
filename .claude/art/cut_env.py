@@ -46,10 +46,18 @@ manifest = {}
 wall = Image.open(SRC + 'ENV_003_wall_coruscant.jpg').convert('RGB')
 # each face is a slice centered on a light (centers measured from the sheet); crop y 488..544 (lit panel and base)
 FACES = [('plain_a', 122), ('plain_b', 164), ('plain_c', 308), ('locker', 360)]
-strip = Image.new('RGB', (64 * len(FACES), 64))
+strip = Image.new('RGB', (64 * (len(FACES) + 3), 64))
 for i, (_, cx) in enumerate(FACES):
     tile = wall.crop((cx - 24, 488, cx + 24, 544)).resize((64, 64), Image.LANCZOS)
     strip.paste(tile, (64 * i, 0))
+# wall ends and lone pillar from the corner sheet (darker art, so brightness is matched to the panels above)
+corner = Image.open(SRC + 'ENV_003_wall_corners.jpg').convert('RGB')
+ref = np.array(strip.crop((0, 0, 64 * len(FACES), 64))).astype(float).reshape(-1, 3).mean(0)
+ENDS = [((316, 372, 380, 436)), ((690, 372, 754, 436)), ((1443, 415, 1518, 490))]  # end left, end right, pillar
+for k, box in enumerate(ENDS):
+    t = np.array(corner.crop(box).resize((64, 64), Image.LANCZOS)).astype(float)
+    t = np.clip(t * np.minimum(ref / np.maximum(t.reshape(-1, 3).mean(0), 1) * 0.92, 3.0), 0, 255)  # per channel, so hue matches too
+    strip.paste(Image.fromarray(t.astype(np.uint8)), (64 * (len(FACES) + k), 0))
 strip.save(OUT + 'env_wall_faces.png')
 # cap plate: sample the flat plate of the wide rim band (vertical band at x 200..232, y 440..470)
 cap_patch = np.array(wall.crop((206, 405, 226, 430))).astype(float)
