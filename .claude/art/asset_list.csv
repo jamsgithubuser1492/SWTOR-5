@@ -1,0 +1,344 @@
+Category,ID,Asset,Scope,Size,Frames,Priority,Status,In code today
+Environment,ENV_001,"Floor, temple marble",Coruscant,32x32,6 variants,P0 Current game,Not started,CSS placeholder
+Environment,ENV_002,"Floor, gold mosaic inlay",Coruscant,32x32,9 pieces,P0 Current game,Not started,CSS placeholder
+Environment,ENV_003,"Floor, durasteel deck plate",Coruscant,32x32,4 variants,P0 Current game,Not started,CSS placeholder
+Environment,ENV_004,"Floor, data conduit strips",Coruscant,32x32,4 shapes x 4 frames,P1 Combat update,Not started,Not built
+Environment,ENV_005,"Floor, edge shadow pieces",Coruscant,32x32,8 pieces,P0 Current game,Not started,Not built
+Environment,ENV_006,Stairs and ramps,Coruscant,32x32,4 pieces,P1 Combat update,Not started,Not built
+Environment,ENV_007,"Wall, temple stone autotile",Coruscant,32x32,47 tile set,P0 Current game,Not started,CSS placeholder
+Environment,ENV_008,"Wall, carved relief panels",Coruscant,32x32,4 variants,P0 Current game,Not started,Not built
+Environment,ENV_009,"Wall, archive shelf recess",Coruscant,32x48,2 variants x 4 frames,P0 Current game,Not started,SVG placeholder
+Environment,ENV_010,"Wall, skyline viewport",Coruscant,32x48,3 variants x 6 frames,P1 Combat update,Not started,Not built
+Environment,ENV_011,"Wall, carved medallion",Coruscant,32x32,3 variants,P0 Current game,Not started,SVG placeholder
+Environment,ENV_012,"Wall, Republic service bulkhead",Coruscant,32x32,47 tile set,P1 Combat update,Not started,Not built
+Environment,ENV_013,Temple column,Coruscant,32x96,2 variants,P0 Current game,Not started,SVG placeholder
+Environment,ENV_014,"Doorway, temple arch",Coruscant,64x64,1 piece,P0 Current game,Not started,Not built
+Environment,ENV_015,"Door, sliding blast door",Coruscant,32x48,2 states x 6 frames,P1 Combat update,Not started,Not built
+Environment,ENV_016,Landing pad,Coruscant,64x64,8 frames,P0 Current game,Not started,SVG placeholder
+Environment,ENV_017,Meditation brazier,Coruscant,32x48,6 frames,P0 Current game,Not started,SVG placeholder
+Environment,ENV_018,Temple garden planter,Coruscant,32x32,3 variants x 4 frames,P0 Current game,Not started,SVG placeholder
+Environment,ENV_019,Archive terminal,Coruscant,32x32,2 states x 4 frames,P0 Current game,Not started,Not built
+Environment,ENV_020,Holo projector table,Coruscant,32x32,8 frames,P1 Combat update,Not started,Not built
+Environment,ENV_021,Bench and meditation seat,Coruscant,32x32,3 variants,P1 Combat update,Not started,Not built
+Environment,ENV_022,Fountain,Coruscant,64x64,8 frames,P1 Combat update,Not started,Not built
+Environment,ENV_023,Hanging banner,Coruscant,32x64,2 variants x 6 frames,P1 Combat update,Not started,Not built
+Environment,ENV_024,Cargo crate stack,Coruscant,32x32,4 variants,P0 Current game,Not started,Not built
+Environment,ENV_025,Wall sconce lamp,Coruscant,32x32,4 frames,P1 Combat update,Not started,Not built
+Environment,ENV_026,Light shaft overlay,Coruscant,64x128,2 variants,P1 Combat update,Not started,Not built
+Environment,ENV_027,Floor inlay insignia,Coruscant,32x32,3 variants,P0 Current game,Not started,SVG placeholder
+Environment,ENV_028,"Backdrop, far skyline",Coruscant,1024x256,tileable,P0 Current game,Not started,SVG placeholder
+Environment,ENV_029,"Backdrop, mid skyline",Coruscant,1024x256,tileable,P0 Current game,Not started,SVG placeholder
+Environment,ENV_030,"Backdrop, Jedi Temple silhouette",Coruscant,512x256,1 sprite,P0 Current game,Not started,SVG placeholder
+Environment,ENV_031,"Backdrop, sky and time of day",Coruscant,1024x256,3 variants,P1 Combat update,Not started,CSS placeholder
+Environment,ENV_032,"Backdrop, twinkling stars",Coruscant,512x128,6 frames,P1 Combat update,Not started,SVG placeholder
+Environment,ENV_033,"Floor, scorched grating",Ferrowake,32x32,4 variants,P0 Current game,Not started,CSS placeholder
+Environment,ENV_034,"Floor, cracked slag ground",Ferrowake,32x32,6 variants,P0 Current game,Not started,CSS placeholder
+Environment,ENV_035,"Floor, molten channel",Ferrowake,32x32,4 shapes x 6 frames,P0 Current game,Not started,CSS placeholder
+Environment,ENV_036,"Floor, cooled obsidian crust",Ferrowake,32x32,3 variants,P1 Combat update,Not started,Not built
+Environment,ENV_037,"Floor, hazard stripe plating",Ferrowake,32x32,6 pieces,P1 Combat update,Not started,Not built
+Environment,ENV_038,"Floor, edge shadow pieces",Ferrowake,32x32,8 pieces,P0 Current game,Not started,Not built
+Environment,ENV_039,"Wall, riveted furnace plate autotile",Ferrowake,32x32,47 tile set,P0 Current game,Not started,CSS placeholder
+Environment,ENV_040,"Wall, refractory brick",Ferrowake,32x32,16 tile set,P1 Combat update,Not started,Not built
+Environment,ENV_041,"Wall, pipe bank",Ferrowake,32x32,3 variants x 4 frames,P0 Current game,Not started,SVG placeholder
+Environment,ENV_042,"Wall, glowing fissure",Ferrowake,32x32,2 variants x 6 frames,P1 Combat update,Not started,Not built
+Environment,ENV_043,"Door, blast shutter",Ferrowake,32x48,6 frames,P1 Combat update,Not started,Not built
+Environment,ENV_044,Cargo lift platform,Ferrowake,64x64,8 frames,P1 Combat update,Not started,Not built
+Environment,ENV_045,Landing pad,Ferrowake,64x64,8 frames,P0 Current game,Not started,SVG placeholder
+Environment,ENV_046,Pipe junction and run,Ferrowake,32x32,6 pieces,P0 Current game,Not started,SVG placeholder
+Environment,ENV_047,Girder and truss,Ferrowake,32x32,4 pieces,P0 Current game,Not started,SVG placeholder
+Environment,ENV_048,Slag pool,Ferrowake,32x32,6 frames,P0 Current game,Not started,SVG placeholder
+Environment,ENV_049,Smelter furnace,Ferrowake,64x64,8 frames,P1 Combat update,Not started,Not built
+Environment,ENV_050,Crane arm,Ferrowake,64x96,8 frames,P1 Combat update,Not started,Not built
+Environment,ENV_051,Press machine,Ferrowake,64x64,8 frames,P1 Combat update,Not started,Not built
+Environment,ENV_052,Conveyor belt,Ferrowake,32x32,4 dirs x 4 frames,P1 Combat update,Not started,Not built
+Environment,ENV_053,Ore cart and rails,Ferrowake,32x32,6 pieces,P1 Combat update,Not started,Not built
+Environment,ENV_054,Coolant tanks and barrels,Ferrowake,32x32,5 variants,P0 Current game,Not started,Not built
+Environment,ENV_055,Tainted ore vein,Ferrowake,32x32,3 variants x 6 frames,P0 Current game,Not started,Not built
+Environment,ENV_056,Worker bunks and lockers,Ferrowake,32x32,4 variants,P1 Combat update,Not started,Not built
+Environment,ENV_057,"Backdrop, forge sky",Ferrowake,1024x256,tileable,P0 Current game,Not started,Not built
+Environment,ENV_058,"Backdrop, foundry spires",Ferrowake,1024x256,"tileable, 6 smoke frames",P0 Current game,Not started,Not built
+Environment,ENV_059,Furnace glow light,Ferrowake,32 to 128,3 sizes,P1 Combat update,Not started,Not built
+Environment,ENV_060,"Floor, mossy flagstone",Verdanth,32x32,6 variants,P0 Current game,Not started,CSS placeholder
+Environment,ENV_061,"Floor, root laced earth",Verdanth,32x32,6 variants,P0 Current game,Not started,CSS placeholder
+Environment,ENV_062,"Floor, shallow water",Verdanth,32x32,8 pieces x 6 frames,P1 Combat update,Not started,Not built
+Environment,ENV_063,"Floor, glyph plates",Verdanth,32x32,4 variants x 6 frames,P0 Current game,Not started,Not built
+Environment,ENV_064,"Floor, leaf litter overlay",Verdanth,32x32,4 variants,P1 Combat update,Not started,Not built
+Environment,ENV_065,"Floor, edge shadow pieces",Verdanth,32x32,8 pieces,P0 Current game,Not started,Not built
+Environment,ENV_066,"Wall, overgrown ruin stone autotile",Verdanth,32x32,47 tile set,P0 Current game,Not started,CSS placeholder
+Environment,ENV_067,"Wall, carved ruin relief",Verdanth,32x32,4 variants,P1 Combat update,Not started,Not built
+Environment,ENV_068,"Wall, vine curtain",Verdanth,32x48,3 variants x 6 frames,P1 Combat update,Not started,Not built
+Environment,ENV_069,"Wall, collapsed section",Verdanth,32x32,3 variants,P1 Combat update,Not started,Not built
+Environment,ENV_070,Tree trunk border,Verdanth,32x64,4 variants,P0 Current game,Not started,Not built
+Environment,ENV_071,"Door, sealed temple door",Verdanth,64x64,8 frames,P1 Combat update,Not started,Not built
+Environment,ENV_072,Landing pad,Verdanth,64x64,8 frames,P0 Current game,Not started,SVG placeholder
+Environment,ENV_073,Root tangle,Verdanth,32x32,4 variants,P0 Current game,Not started,SVG placeholder
+Environment,ENV_074,Moss and fungus clump,Verdanth,32x32,4 variants x 4 frames,P0 Current game,Not started,SVG placeholder
+Environment,ENV_075,Rubble pile,Verdanth,32x32,4 variants,P0 Current game,Not started,SVG placeholder
+Environment,ENV_076,Ancient statue,Verdanth,32x64,3 variants,P1 Combat update,Not started,Not built
+Environment,ENV_077,Glyph standing stone,Verdanth,32x64,6 frames,P1 Combat update,Not started,Not built
+Environment,ENV_078,Shrine altar,Verdanth,32x32,2 variants,P1 Combat update,Not started,Not built
+Environment,ENV_079,Relic pedestal,Verdanth,32x32,2 states,P0 Current game,Not started,Not built
+Environment,ENV_080,Hanging vines and canopy,Verdanth,64x64,3 variants x 6 frames,P1 Combat update,Not started,Not built
+Environment,ENV_081,"Backdrop, canopy layers",Verdanth,1024x256,"3 layers, tileable",P0 Current game,Not started,Not built
+Environment,ENV_082,"Backdrop, sunken ziggurat",Verdanth,512x256,1 sprite,P0 Current game,Not started,Not built
+Environment,ENV_083,Interaction highlight,All,32x32,6 frames,P0 Current game,Not started,Not built
+Environment,ENV_084,Wall bump flash,All,32x32,4 frames,P0 Current game,Not started,Not built
+Environment,ENV_085,Shard glow base,All,32x32,6 frames,P0 Current game,Not started,Not built
+Environment,ENV_086,Character shadow,All,32x16,1 piece,P0 Current game,Not started,Not built
+Environment,ENV_087,Darkness and fog mask,All,32x32,16 pieces,P2 Expansion,Not started,Not built
+Environment,ENV_088,"Map layout, Temple District hub",Coruscant,32x24 tiles,1 map,P0 Current game,Not started,Not built
+Environment,ENV_089,"Map layout, Jedi Archive interior",Coruscant,24x20 tiles,1 map,P0 Current game,Not started,Not built
+Environment,ENV_090,"Map layout, Lower levels",Coruscant,28x22 tiles,1 map,P1 Combat update,Not started,Not built
+Environment,ENV_091,"Map layout, Outer foundries hub",Ferrowake,32x24 tiles,1 map,P0 Current game,Not started,Not built
+Environment,ENV_092,"Map layout, Smelter core",Ferrowake,28x24 tiles,1 map,P0 Current game,Not started,Not built
+Environment,ENV_093,"Map layout, Black market deck",Ferrowake,20x16 tiles,1 map,P1 Combat update,Not started,Not built
+Environment,ENV_094,"Map layout, Jungle landing path",Verdanth,32x24 tiles,1 map,P0 Current game,Not started,Not built
+Environment,ENV_095,"Map layout, Sunken temple exterior",Verdanth,28x24 tiles,1 map,P0 Current game,Not started,Not built
+Environment,ENV_096,"Map layout, Temple heart",Verdanth,24x24 tiles,1 map,P0 Current game,Not started,Not built
+Characters,CHR_001,Player base body,Player,32x48,4 directions,P0 Current game,Not started,SVG placeholder
+Characters,CHR_002,Player idle,Player,32x48,4 frames x 4 dirs,P0 Current game,Not started,SVG placeholder
+Characters,CHR_003,Player walk cycle,Player,32x48,8 frames x 4 dirs,P0 Current game,Not started,Not built
+Characters,CHR_004,Player interact and pickup,Player,32x48,4 frames x 3 actions x 4 dirs,P0 Current game,Not started,Not built
+Characters,CHR_005,Player hurt and down,Player,32x48,"3 hurt, 6 down frames",P1 Combat update,Not started,Not built
+Characters,CHR_006,Player combat poses on the map,Player,32x48,5 poses x 4 frames,P1 Combat update,Not started,Not built
+Characters,CHR_007,Player battle sprite,Player,128x160,"idle 4, attack 6, cast 6, hurt 3, down 6",P1 Combat update,Not started,Not built
+Characters,CHR_008,Player Force poses,Player,32x48 and 128x160,4 poses x 6 frames,P2 Expansion,Not started,Not built
+Characters,CHR_009,"Creator, skin tones",Player,32x48,6 swaps,P1 Combat update,Not started,Not built
+Characters,CHR_010,"Creator, hair",Player,32x48,8 styles x 8 colors,P1 Combat update,Not started,Not built
+Characters,CHR_011,"Creator, facial hair and marks",Player,32x48,6 variants,P2 Expansion,Not started,Not built
+Characters,CHR_012,Player portrait,Player,128x128,5 expressions,P0 Current game,Not started,Not built
+Characters,CHR_013,"Player portrait, alignment stages",Player,128x128,3 light and 3 dark stages,P2 Expansion,Not started,Not built
+Characters,CHR_014,"Jedi Archivist, map sprite",Coruscant,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder
+Characters,CHR_015,"Jedi Archivist, portrait",Coruscant,128x128,4 expressions,P0 Current game,Not started,Not built
+Characters,CHR_016,"Foundry Broker, map sprite",Ferrowake,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder
+Characters,CHR_017,"Foundry Broker, portrait",Ferrowake,128x128,4 expressions,P0 Current game,Not started,Not built
+Characters,CHR_018,"Relic Warden, map sprite",Verdanth,32x64,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder
+Characters,CHR_019,"Relic Warden, portrait",Verdanth,128x128,4 expressions,P0 Current game,Not started,Not built
+Characters,CHR_020,Corrupt Senator,Coruscant,32x48 and 128x128,"idle 4, talk 4, walk 8, 4 expressions",P1 Combat update,Not started,Not built
+Characters,CHR_021,Jedi Council Master,Coruscant,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
+Characters,CHR_022,Republic trooper guard,Coruscant,32x48,"idle 4, walk 8 x 4 dirs, 3 swaps",P1 Combat update,Not started,Not built
+Characters,CHR_023,Temple student,Coruscant,32x40,"idle 4, walk 8 x 4 dirs",P1 Combat update,Not started,Not built
+Characters,CHR_024,Lower levels fixer,Coruscant,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
+Characters,CHR_025,Street vendor,Coruscant,48x48,"idle 6, talk 4",P1 Combat update,Not started,Not built
+Characters,CHR_026,Foundry foreman,Ferrowake,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
+Characters,CHR_027,Sleepless worker,Ferrowake,32x48,3 bodies x idle 6,P1 Combat update,Not started,Not built
+Characters,CHR_028,Smuggler bartender,Ferrowake,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
+Characters,CHR_029,Sith Empire envoy,Ferrowake,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
+Characters,CHR_030,Republic field scholar,Verdanth,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
+Characters,CHR_031,Verdanth hermit,Verdanth,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
+Characters,CHR_032,Crowd bodies,All,32x48,"idle 4, walk 8 x 4 dirs",P1 Combat update,Not started,Not built
+Characters,CHR_033,Archive droid,Coruscant,32x48,"idle 4, glide 6 x 4 dirs",P1 Combat update,Not started,Not built
+Characters,CHR_034,Protocol style droid,Coruscant,32x48,"idle 4, walk 8 x 4 dirs",P1 Combat update,Not started,Not built
+Characters,CHR_035,Utility droid,All,32x32,"idle 4, roll 6 x 4 dirs",P1 Combat update,Not started,Not built
+Characters,CHR_036,Forge worker droid,Ferrowake,48x48,"idle 4, walk 8 x 4 dirs",P1 Combat update,Not started,Not built
+Characters,CHR_037,"Companion, repair droid",All,32x32,"idle 4, walk 6 x 4 dirs",P2 Expansion,Not started,Not built
+Characters,CHR_038,"Companion, veteran mercenary",All,"32x48, 128x160, 128x128","map 16, battle 19, 4 expressions",P2 Expansion,Not started,Not built
+Characters,CHR_039,"Companion, Force sensitive exile",All,"32x48, 128x160, 128x128","map 16, battle 19, 4 expressions",P2 Expansion,Not started,Not built
+Characters,CHR_040,Sith Empire trooper,Ferrowake,"32x48 map, 128x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
+Characters,CHR_041,Sith acolyte,Coruscant,"32x48 map, 128x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
+Characters,CHR_042,Bounty hunter,Ferrowake,"32x48 map, 128x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
+Characters,CHR_043,Raider thug,Ferrowake,"32x48 map, 128x160 battle","map 16, battle 19, 3 swaps",P1 Combat update,Not started,Not built
+Characters,CHR_044,Rogue forge droid,Ferrowake,"48x48 map, 160x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
+Characters,CHR_045,Cultist of the Crown,Verdanth,"32x48 map, 128x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
+Characters,CHR_046,Shard wraith,Verdanth,"32x48 map, 128x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
+Characters,CHR_047,Root crawler,Verdanth,"48x48 map, 160x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
+Characters,CHR_048,Mist stalker,Verdanth,"48x32 map, 160x128 battle","map 16, battle 19",P1 Combat update,Not started,Not built
+Characters,CHR_049,Ancient sentinel,Verdanth,"48x64 map, 160x192 battle","map 16, battle 19",P1 Combat update,Not started,Not built
+Characters,CHR_050,"Boss, fallen Jedi champion",Coruscant,"48x64 map, 192x224 battle","map 16, battle 25",P1 Combat update,Not started,Not built
+Characters,CHR_051,"Boss, foundry core warden",Ferrowake,"64x96 map, 256x256 battle","map 16, battle 25",P1 Combat update,Not started,Not built
+Characters,CHR_052,"Boss, temple heart guardian",Verdanth,"64x96 map, 256x256 battle","map 16, battle 25",P1 Combat update,Not started,Not built
+Characters,CHR_053,"Boss, the Crown Wraith",All,"64x96 map, 256x288 battle","map 16, battle 30",P2 Expansion,Not started,Not built
+Characters,CHR_054,"Ambient life, Coruscant",Coruscant,16x16,4 frames each,P2 Expansion,Not started,Not built
+Characters,CHR_055,"Ambient life, Ferrowake",Ferrowake,16x16,4 frames each,P2 Expansion,Not started,Not built
+Characters,CHR_056,"Ambient life, Verdanth",Verdanth,16x16,4 frames each,P2 Expansion,Not started,Not built
+Ships,SHP_001,"Player ship, side view",All,256x128,idle 4 frames,P0 Current game,Not started,Not built
+Ships,SHP_002,"Player ship, top view",All,64x96,"1 sprite, 8 rotations",P0 Current game,Not started,Not built
+Ships,SHP_003,Landing and takeoff sequence,All,128x128,10 frames each way,P1 Combat update,Not started,Not built
+Ships,SHP_004,Ship interior map,All,20x14 tiles,1 map,P1 Combat update,Not started,Not built
+Ships,SHP_005,Ship interior tileset,All,32x32,about 60 tiles,P1 Combat update,Not started,Not built
+Ships,SHP_006,Cockpit and star chart table,All,256x128,6 frames,P1 Combat update,Not started,Not built
+Ships,SHP_007,Ship upgrade looks,All,256x128,3 variants,P2 Expansion,Not started,Not built
+Ships,SHP_008,Ship paint schemes,All,256x128,4 swaps,P2 Expansion,Not started,Not built
+Ships,SHP_009,Hyperspace tunnel loop,All,256x256,8 frames looping,P0 Current game,Not started,Not built
+Ships,SHP_010,Jump in and out flash,All,512x288,"12 departure, 6 arrival frames",P0 Current game,Not started,Not built
+Ships,SHP_011,Starfield parallax,All,512x512,"3 layers, tileable",P0 Current game,Not started,Not built
+Ships,SHP_012,"Orbit backdrop, Coruscant",Coruscant,512x512,"1 sprite, 6 light frames",P0 Current game,Not started,Not built
+Ships,SHP_013,"Orbit backdrop, Ferrowake",Ferrowake,512x512,"1 sprite, 6 glow frames",P0 Current game,Not started,Not built
+Ships,SHP_014,"Orbit backdrop, Verdanth",Verdanth,512x512,"1 sprite, 6 cloud frames",P0 Current game,Not started,Not built
+Ships,SHP_015,Republic cruiser,Coruscant,256x128,1 sprite,P1 Combat update,Not started,Not built
+Ships,SHP_016,Republic courier shuttle,Coruscant,96x48,1 sprite,P1 Combat update,Not started,Not built
+Ships,SHP_017,Sith Empire warship,All,256x128,1 sprite,P1 Combat update,Not started,Not built
+Ships,SHP_018,Smuggler freighters,All,128x64,3 variants,P1 Combat update,Not started,Not built
+Ships,SHP_019,Forge tug and cargo barge,Ferrowake,128x64,2 variants,P1 Combat update,Not started,Not built
+Ships,SHP_020,Pirate raider,All,128x64,1 sprite,P1 Combat update,Not started,Not built
+Ships,SHP_021,Civilian speeders,Coruscant,24x12,6 types x 3 colors,P0 Current game,Not started,SVG placeholder
+Ships,SHP_022,Taxi and patrol speeders,Coruscant,24x12,2 types x 4 frames,P1 Combat update,Not started,Not built
+Ships,SHP_023,Heavy cargo hauler,Coruscant,64x24,1 sprite,P1 Combat update,Not started,Not built
+Ships,SHP_024,Orbital dock station,All,512x256,"1 sprite, 8 light frames",P2 Expansion,Not started,Not built
+Ships,SHP_025,Space combat player ship,All,64x64,8 rotations,P2 Expansion,Not started,Not built
+Ships,SHP_026,Space combat enemy fighters,All,48x48,3 types x 8 rotations,P2 Expansion,Not started,Not built
+Ships,SHP_027,Space combat projectiles and explosions,All,16x16 to 96x96,4 types,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_001,Lightsaber hilts,All,"32x32 icon, 8x24 in hand",5 designs,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_002,Lightsaber blade colors,All,8x48,6 swaps,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_003,Lightsaber ignition and hum,All,16x64,"6 ignite, 4 idle frames",P1 Combat update,Not started,Not built
+Weapons and Gear,GER_004,Vibroblades,All,32x32,3 designs x 2,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_005,Force pike and staff,All,32x32,2 designs,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_006,Training sword,Coruscant,32x32,1 sprite,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_007,Relic blade,Verdanth,32x32,"1 sprite, 6 glow frames",P2 Expansion,Not started,Not built
+Weapons and Gear,GER_008,Sidearm blaster,All,32x32,2 states,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_009,Heavy pistol and hold out blaster,All,32x32,2 designs,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_010,Blaster rifle and carbine,All,32x32,3 designs,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_011,Sniper rifle,All,32x32,1 sprite,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_012,Scatter gun,All,32x32,1 sprite,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_013,Bolt caster,All,32x32,1 sprite,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_014,Thermal detonator and grenades,All,32x32,4 types,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_015,Stun baton,All,32x32,"1 sprite, 4 glow frames",P2 Expansion,Not started,Not built
+Weapons and Gear,GER_016,"Worn layer, tunic and vest",Player,32x48,all body frames,P0 Current game,Not started,SVG placeholder
+Weapons and Gear,GER_017,"Worn layer, trousers and boots",Player,32x48,all body frames,P0 Current game,Not started,SVG placeholder
+Weapons and Gear,GER_018,"Worn layer, belt and holster",Player,32x48,all body frames,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_019,"Worn layer, traveler cloak",Player,32x48,all body frames x 2,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_020,"Worn layer, smuggler jacket",Player,32x48,all body frames,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_021,"Worn layer, Republic officer uniform",Player,32x48,all body frames,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_022,"Worn layer, Jedi style robes",Player,32x48,all body frames,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_023,"Worn layer, Sith style robes",Player,32x48,all body frames,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_024,"Worn layer, padded armor",Player,32x48,all body frames,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_025,"Worn layer, heavy plate armor",Player,32x48,all body frames,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_026,"Worn layer, helmets and masks",Player,32x48,4 designs x all body frames,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_027,"Worn layer, goggles and visor",Player,32x48,all body frames,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_028,"Worn layer, gloves and bracers",Player,32x48,all body frames,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_029,"Worn layer, backpack and satchel",Player,32x48,all body frames,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_030,"Worn layer, energy shield belt",Player,32x48,"all body frames, 4 glow frames",P2 Expansion,Not started,Not built
+Weapons and Gear,GER_031,Medpac,All,32x32,3 icons,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_032,Stim injector,All,32x32,2 icons,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_033,Field rations,All,32x32,1 icon,P0 Current game,Not started,Not built
+Weapons and Gear,GER_034,Repair kit and energy cell,All,32x32,2 icons,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_035,Security spike and slicing kit,All,32x32,2 icons,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_036,Comlink,All,32x32,1 icon,P0 Current game,Not started,Not built
+Weapons and Gear,GER_037,Datapad and datachips,All,32x32,2 icons,P0 Current game,Not started,Not built
+Weapons and Gear,GER_038,Holocrons,All,32x32,"2 designs, 4 glow frames",P2 Expansion,Not started,Not built
+Weapons and Gear,GER_039,Access passes and keys,All,32x32,3 icons,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_040,Kyber crystals and raw ore,All,32x32,6 colors,P2 Expansion,Not started,Not built
+Weapons and Gear,GER_041,"Crown shard 1, Temple archive",Coruscant,"32x32, 64x64, 128x128",idle glow 6 frames,P0 Current game,Not started,SVG placeholder
+Weapons and Gear,GER_042,"Crown shard 2, foundry",Ferrowake,"32x32, 64x64, 128x128",idle glow 6 frames,P0 Current game,Not started,SVG placeholder
+Weapons and Gear,GER_043,"Crown shard 3, temple heart",Verdanth,"32x32, 64x64, 128x128",idle glow 6 frames,P0 Current game,Not started,SVG placeholder
+Weapons and Gear,GER_044,"Sundered Crown, assembled",All,128x128,4 states,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_045,Credit chip and stack,All,32x32,2 sprites,P0 Current game,Not started,Not built
+Weapons and Gear,GER_046,Loot containers,All,32x32,4 types x 6 frames,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_047,Loot bag drop,All,32x32,4 frames,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_048,Item rarity frames,All,32x32,5 frames,P1 Combat update,Not started,Not built
+Weapons and Gear,GER_049,"Item icons, full set",All,32x32 and 64x64,about 40 icons,P0 Current game,Not started,Not built
+UI and Menus,UI_001,Game logo,All,1024x256,"1 logo, 1 glow variant",P1 Combat update,Not started,Not built
+UI and Menus,UI_002,Title screen key art,All,1920x1080,1 illustration,P1 Combat update,Not started,Not built
+UI and Menus,UI_003,Pixel fonts,All,font files,3 fonts,P0 Current game,Not started,CSS placeholder
+UI and Menus,UI_004,Window frames,All,48x48,3 themes,P0 Current game,Not started,CSS placeholder
+UI and Menus,UI_005,Buttons,All,3 sizes,4 states,P0 Current game,Not started,CSS placeholder
+UI and Menus,UI_006,Header bar,All,1024x48,3 themes,P0 Current game,Not started,CSS placeholder
+UI and Menus,UI_007,Alignment panel,All,256x48,marker 4 frames,P0 Current game,Not started,CSS placeholder
+UI and Menus,UI_008,Faction emblems,All,32x32,3 emblems,P0 Current game,Not started,CSS placeholder
+UI and Menus,UI_009,Dialogue box,All,nine slice,"3 themes, arrow 4 frames",P0 Current game,Not started,CSS placeholder
+UI and Menus,UI_010,Portrait frames,All,144x144,2 sides x 3 themes,P0 Current game,Not started,Not built
+UI and Menus,UI_011,Dialogue choice tags,All,16x16,6 icons,P0 Current game,Not started,Not built
+UI and Menus,UI_012,Travel manifest,All,160x200,3 cards x 3 states,P0 Current game,Not started,CSS placeholder
+UI and Menus,UI_013,Galaxy map,All,1024x768,"1 screen, 8 route frames",P1 Combat update,Not started,Not built
+UI and Menus,UI_014,Planet icons,All,64x64,9 icons,P1 Combat update,Not started,Not built
+UI and Menus,UI_015,Inventory grid,All,32x32 slot,4 states,P1 Combat update,Not started,CSS placeholder
+UI and Menus,UI_016,Equipment screen,All,512x384,"1 screen, 10 slot icons",P1 Combat update,Not started,Not built
+UI and Menus,UI_017,Item tooltip,All,nine slice,5 tints,P1 Combat update,Not started,Not built
+UI and Menus,UI_018,Skill icons,All,16x16,6 icons,P1 Combat update,Not started,Not built
+UI and Menus,UI_019,Skill tree nodes,All,32x32,3 states,P2 Expansion,Not started,Not built
+UI and Menus,UI_020,Quest journal,All,512x384,"1 screen, 6 icons",P1 Combat update,Not started,Not built
+UI and Menus,UI_021,Message log frame,All,nine slice,6 icons,P0 Current game,Not started,CSS placeholder
+UI and Menus,UI_022,Notification toast,All,256x32,3 styles,P0 Current game,Not started,Not built
+UI and Menus,UI_023,Interaction prompt,All,16x16,3 icons x 4 frames,P0 Current game,Not started,Not built
+UI and Menus,UI_024,Map markers,All,16x16,4 icons,P1 Combat update,Not started,Not built
+UI and Menus,UI_025,Minimap,All,128x128,1 frame,P2 Expansion,Not started,Not built
+UI and Menus,UI_026,Cursors,All,32x32,5 cursors,P1 Combat update,Not started,Not built
+UI and Menus,UI_027,Input glyphs,All,16x16,about 20 glyphs,P1 Combat update,Not started,Not built
+UI and Menus,UI_028,Combat turn order bar,All,512x64,"1 bar, 4 states",P1 Combat update,Not started,Not built
+UI and Menus,UI_029,Combat action icons,All,24x24,6 icons x 3 states,P1 Combat update,Not started,Not built
+UI and Menus,UI_030,Combat health and shield bars,All,96x12,2 types,P1 Combat update,Not started,Not built
+UI and Menus,UI_031,Damage numbers,All,8x12 per glyph,4 styles,P1 Combat update,Not started,Not built
+UI and Menus,UI_032,Status effect icons,All,16x16,8 icons,P1 Combat update,Not started,Not built
+UI and Menus,UI_033,Target reticle,All,48x48,6 frames,P1 Combat update,Not started,Not built
+UI and Menus,UI_034,"Victory, defeat and loot screens",All,512x288,3 screens,P1 Combat update,Not started,Not built
+UI and Menus,UI_035,Pause and settings menu,All,384x384,1 screen,P1 Combat update,Not started,Not built
+UI and Menus,UI_036,Save and load screen,All,384x96,3 slots,P1 Combat update,Not started,Not built
+UI and Menus,UI_037,Game over screen,All,1024x576,1 screen,P1 Combat update,Not started,Not built
+UI and Menus,UI_038,Loading screen,All,256x64,8 spinner frames,P2 Expansion,Not started,Not built
+UI and Menus,UI_039,Credits screen,All,1024x576,1 screen,P2 Expansion,Not started,Not built
+UI and Menus,UI_040,Tutorial hint bubbles,All,nine slice,3 hints,P1 Combat update,Not started,Not built
+UI and Menus,UI_041,Planet title card,All,1024x256,3 cards x 12 frames,P1 Combat update,Not started,Not built
+UI and Menus,UI_042,Favicon and app icon,All,32x32 and 512x512,2 sizes,P1 Combat update,Not started,Not built
+UI and Menus,UI_043,Social preview and store banner,All,1200x630,1 banner,P2 Expansion,Not started,Not built
+UI and Menus,UI_044,Screenshot frame,All,1920x1080,1 template,P2 Expansion,Not started,Not built
+FX and Animation,FX_001,"Ambient, speeder traffic",Coruscant,64x16,6 frames looping,P0 Current game,Not started,CSS placeholder
+FX and Animation,FX_002,"Ambient, forge embers",Ferrowake,8x8,4 sizes x 4 frames,P0 Current game,Not started,CSS placeholder
+FX and Animation,FX_003,"Ambient, jungle mist",Verdanth,128x64,"tileable, 2 layers",P0 Current game,Not started,CSS placeholder
+FX and Animation,FX_004,"Ambient, falling ash",Ferrowake,8x8,4 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_005,"Ambient, spore motes",Verdanth,8x8,6 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_006,"Ambient, rain",Verdanth,32x32,6 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_007,"Ambient, steam vents",Coruscant,16x32,8 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_008,"Ambient, dust motes in sunbeams",Coruscant,64x128,6 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_009,"Ambient, holo flicker",All,32x32,4 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_010,"Ambient, neon sign buzz",Coruscant,32x16,4 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_011,"Ambient, lava glow pulse",Ferrowake,32x32,6 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_012,"Ambient, fireflies and bugs",Verdanth,8x8,6 frames,P2 Expansion,Not started,Not built
+FX and Animation,FX_013,Day and night tint,All,full screen,4 tints x 3 planets,P2 Expansion,Not started,Not built
+FX and Animation,FX_014,Vignette and light cones,All,full screen,3 overlays,P1 Combat update,Not started,Not built
+FX and Animation,FX_015,Screen shake and flash presets,All,full screen,3 presets,P1 Combat update,Not started,Not built
+FX and Animation,FX_016,"Idle, sway and blink",All,32x48,4 to 6 frames each,P0 Current game,Not started,CSS placeholder
+FX and Animation,FX_017,"Idle, Warden tail flick",Ferrowake,32x48,6 frames,P0 Current game,Not started,CSS placeholder
+FX and Animation,FX_018,Player walk dust,All,16x16,4 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_019,Footstep splash,Verdanth,16x16,4 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_020,Interact highlight,All,32x32,6 frames,P0 Current game,Not started,CSS placeholder
+FX and Animation,FX_021,Shard pickup burst,All,96x96,12 frames,P0 Current game,Not started,Not built
+FX and Animation,FX_022,Shard glow aura,All,64x64,3 colors x 6 frames,P0 Current game,Not started,Not built
+FX and Animation,FX_023,Alignment shift flash,All,full screen,"2 overlays, 8 frames",P0 Current game,Not started,Not built
+FX and Animation,FX_024,Credits gain sparkle,All,32x32,6 frames,P0 Current game,Not started,Not built
+FX and Animation,FX_025,Blaster bolt,All,16x8,3 colors x 4 parts,P1 Combat update,Not started,Not built
+FX and Animation,FX_026,Lightsaber swing arcs,All,64x64,6 colors x 6 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_027,Lightsaber clash,All,48x48,6 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_028,Force push,All,96x96,8 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_029,Force pull,All,96x96,8 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_030,Force lightning style power,All,128x64,8 frames,P2 Expansion,Not started,Not built
+FX and Animation,FX_031,Force heal,All,64x96,8 frames,P2 Expansion,Not started,Not built
+FX and Animation,FX_032,Mind influence,All,64x64,8 frames,P2 Expansion,Not started,Not built
+FX and Animation,FX_033,Force barrier,All,96x96,8 frames,P2 Expansion,Not started,Not built
+FX and Animation,FX_034,Explosions,All,32x32 to 96x96,3 sizes x 10 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_035,Hit sparks and impact marks,All,16x16,3 types x 4 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_036,Stun and ion effects,All,32x32,6 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_037,Smoke grenade cloud,All,64x64,8 frames,P2 Expansion,Not started,Not built
+FX and Animation,FX_038,Death and defeat dissolve,All,32x48,8 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_039,Level up burst,All,96x96,10 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_040,Door open and close,All,32x32,3 styles x 6 frames,P1 Combat update,Not started,Not built
+FX and Animation,FX_041,Hyperspace streaks,All,full screen,8 frames looping,P0 Current game,Not started,Not built
+FX and Animation,FX_042,Planet arrival transition,All,full screen,3 transitions x 12 frames,P0 Current game,Not started,Not built
+FX and Animation,FX_043,Scene fade and iris wipes,All,full screen,2 transitions,P1 Combat update,Not started,Not built
+FX and Animation,FX_044,Dialogue text effects,All,code plus overlay,3 effects,P1 Combat update,Not started,Not built
+FX and Animation,FX_045,Crown assembly cinematic,All,full screen,30 frames,P2 Expansion,Not started,Not built
+Audio,AUD_001,"Music, title theme",All,2 to 3 min loop,1 track,P1 Combat update,Not started,Not built
+Audio,AUD_002,"Music, Coruscant exploration",Coruscant,2 to 4 min loop,1 track,P0 Current game,Not started,Not built
+Audio,AUD_003,"Music, Ferrowake exploration",Ferrowake,2 to 4 min loop,1 track,P0 Current game,Not started,Not built
+Audio,AUD_004,"Music, Verdanth exploration",Verdanth,2 to 4 min loop,1 track,P0 Current game,Not started,Not built
+Audio,AUD_005,"Music, hyperspace travel",All,1 min loop,1 track,P0 Current game,Not started,Not built
+Audio,AUD_006,"Music, tense dialogue",All,1 to 2 min loop,1 track,P1 Combat update,Not started,Not built
+Audio,AUD_007,"Music, standard combat",All,2 min loop,1 track,P1 Combat update,Not started,Not built
+Audio,AUD_008,"Music, boss combat",All,2 min loop,4 tracks,P1 Combat update,Not started,Not built
+Audio,AUD_009,"Music, victory and defeat stingers",All,5 to 10 sec,2 stingers,P1 Combat update,Not started,Not built
+Audio,AUD_010,"Music, light and dark alignment themes",All,1 min loop,2 layers,P2 Expansion,Not started,Not built
+Audio,AUD_011,"Music, Crown climax",All,3 min,1 track,P2 Expansion,Not started,Not built
+Audio,AUD_012,Ambience beds,All,30 sec loops,5 loops,P0 Current game,Not started,Not built
+Audio,AUD_013,Footsteps by surface,All,short,6 surfaces x 4 variants,P0 Current game,Not started,Not built
+Audio,AUD_014,UI sounds,All,short,8 sounds,P0 Current game,Not started,Not built
+Audio,AUD_015,Dialogue blips,All,short,6 blip sets,P1 Combat update,Not started,Not built
+Audio,AUD_016,Shard sounds,All,short,3 sets,P0 Current game,Not started,Not built
+Audio,AUD_017,Alignment shift stingers,All,1 to 2 sec,2 stingers,P0 Current game,Not started,Not built
+Audio,AUD_018,Ship sounds,All,short to medium,5 sounds,P0 Current game,Not started,Not built
+Audio,AUD_019,Door and machinery sounds,All,short,8 sounds,P1 Combat update,Not started,Not built
+Audio,AUD_020,Lightsaber sounds,All,short,5 sounds,P1 Combat update,Not started,Not built
+Audio,AUD_021,Blaster sounds,All,short,about 10 sounds,P1 Combat update,Not started,Not built
+Audio,AUD_022,Force power sounds,All,short,5 sounds,P1 Combat update,Not started,Not built
+Audio,AUD_023,Creature and droid sounds,All,short,about 12 sounds,P1 Combat update,Not started,Not built
+Audio,AUD_024,Combat hits and deaths,All,short,about 8 sounds,P1 Combat update,Not started,Not built
+Audio,AUD_025,Loot and credits sounds,All,short,4 sounds,P1 Combat update,Not started,Not built
+Audio,AUD_026,Level up and quest complete,All,2 to 3 sec,2 stingers,P1 Combat update,Not started,Not built
