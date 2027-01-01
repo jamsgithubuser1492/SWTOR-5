@@ -89,3 +89,7 @@ Tips for usable sheets:
 ## Delivered and wired (2027-01-01)
 
 Raw sheets live in `assets/source/`. `python3 .claude/art/cut_sheets.py` mattes and cuts them into `assets/sprites/` (atlases plus `manifest.json`). Character atlases are 12 columns by 4 rows (down, up, left, right). Player: 4 idle then 8 walk frames. Droids and guard: 4 idle, 2 talk, 6 walk. In code: `SPRITE_SHEETS`, `FLOOR_ART`, `FLOOR_SETS`, `npcSpriteSheet()` and `SpriteActor` in `star-wars-rpg.jsx`. Coruscant zones use the 8 tile floor strip, chosen by zone ambient in 4 by 4 tile blocks. Bump `ASSET_V` and the `?v=` in `index.html` when art files change.
+
+## Environment sheets wired (2027-01-01, batch 2)
+
+`python3 .claude/art/cut_env.py` cuts wall faces (4 lit panels), the rim plate colour, door states (closed, opening, open), console frames (4) and the crate stack into `assets/sprites/`. In code: `coruscantWall()` (Coruscant textured zones only: a wall with open ground to its south shows a lit face, the row above is the rim plate, deep wall masses are void), `DoorSprite` and `doorState()` (opens as the player approaches, locked doors stay closed), `EnvConsoleSprite` and `EnvCrateSprite` (used by `PropConsole` and `PropCrateStack` for every variant, switch off with `ART_PNG_PROPS`). The ENV_002 sheet was another floor variant, so it is parked in `assets/source/` unused. Snapshots must be written inside the repo (`--out .`) so image paths resolve.

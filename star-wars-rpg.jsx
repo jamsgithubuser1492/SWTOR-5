@@ -7343,7 +7343,8 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101a';
+const ASSET_V = '20270101b';
+const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
   droid_dark:   { src: 'assets/sprites/chr_droid_dark.png',   cw: 92, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
@@ -7352,6 +7353,10 @@ const SPRITE_SHEETS = {
 };
 const SPRITE_ROWS = { down: 0, up: 1, left: 2, right: 3 };
 const FLOOR_ART = { src: 'assets/sprites/env_floor_coruscant.png', tile: 64, count: 8 };
+const WALL_ART = { faces: 'assets/sprites/env_wall_faces.png', count: 4, cap: '#2d3140', rim: '#7d86a0', void: '#0d0f18' };
+const DOOR_ART = { src: 'assets/sprites/env_door.png', cw: 64, ch: 72 };
+const CONSOLE_ART = { src: 'assets/sprites/env_console.png', frames: 4 };
+const CRATE_ART = { src: 'assets/sprites/env_crate_stack.png' };
 // Tile indexes into the floor strip: 0 plate, 1 stone mosaic, 2 circuit conduit, 3 grate, 4 gold trim, 5 hazard panel, 6 glass holo, 7 trim band.
 // Each zone ambient picks a main tile and three supporting tiles. Regions of 4 by 4 tiles share a choice so rooms read as zoned floors.
 const FLOOR_SETS = {
@@ -7372,6 +7377,7 @@ function npcSpriteSheet(npc) {
 }
 function stepDir(dx, dy) { return dy < 0 ? 'up' : dy > 0 ? 'down' : dx < 0 ? 'left' : 'right'; }
 if (typeof Image !== 'undefined') {
+  [WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, CRATE_ART.src].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
   Object.values(SPRITE_SHEETS).forEach((sh) => { const im = new Image(); im.src = sh.src + '?v=' + ASSET_V; });
   const fi = new Image(); fi.src = FLOOR_ART.src + '?v=' + ASSET_V;
 }
@@ -7400,6 +7406,54 @@ function SpriteActor({ sheet, moveRef, dirRef, talking }) {
       <div style={{ width: w, height: h, backgroundImage: `url(${S.src}?v=${ASSET_V})`, backgroundRepeat: 'no-repeat', backgroundSize: `${w * 12}px ${h * 4}px`, backgroundPosition: `${-frame * w}px ${-row * h}px` }} />
     </div>
   );
+}
+
+// Coruscant walls: a wall tile with open ground to its south shows a lit front face; the tile row above a face is the rim plate;
+// walls deeper inside a mass fade to void. Returns { bg, shadow, face }.
+function coruscantWall(map, x, y) {
+  const at = (tx, ty) => { const t = map[ty] && map[ty][tx]; return t ? t.type : 'wall'; };
+  const open = (tx, ty) => at(tx, ty) !== 'wall';
+  if (y + 1 < map.length && open(x, y + 1)) {
+    const r = hash(x + 5, y + 5);
+    const i = r < 35 ? 0 : r < 60 ? 1 : r < 85 ? 2 : 3;
+    return { face: true, bg: `url(${WALL_ART.faces}?v=${ASSET_V}) ${-i * 32}px 0 / ${WALL_ART.count * 32}px 32px ${WALL_ART.cap}` };
+  }
+  let near = false;
+  for (let dy = -1; dy <= 1 && !near; dy++) for (let dx = -1; dx <= 1; dx++) { if ((dx || dy) && open(x + dx, y + dy)) { near = true; break; } }
+  if (!near && !open(x, y + 2)) return { face: false, bg: WALL_ART.void };
+  const rim = [];
+  if (open(x, y - 1)) rim.push(`inset 0 2px 0 ${WALL_ART.rim}`);
+  if (open(x - 1, y)) rim.push(`inset 2px 0 0 ${WALL_ART.rim}`);
+  if (open(x + 1, y)) rim.push(`inset -2px 0 0 ${WALL_ART.rim}`);
+  return { face: false, bg: WALL_ART.cap, shadow: rim.join(',') };
+}
+
+// Door tile art: closed, opening (player within 2 tiles) or open (player adjacent). Locked doors stay closed.
+function DoorSprite({ state }) {
+  const h = Math.round(TILE * DOOR_ART.ch / DOOR_ART.cw);
+  return (
+    <div style={{ position:'absolute', left:0, bottom:0, width:TILE, height:h, pointerEvents:'none', zIndex:2,
+      backgroundImage:`url(${DOOR_ART.src}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:`${TILE * 3}px ${h}px`, backgroundPosition:`${-state * TILE}px 0` }} />
+  );
+}
+function doorState(door, questFlags, pos) {
+  if (!door) return 0;
+  if (door.requiresFlag && !questFlags[door.requiresFlag]) return 0;
+  if (door.requiresAnyFlag && !door.requiresAnyFlag.some((f) => questFlags[f])) return 0;
+  const d = Math.max(Math.abs(pos.x - door.x), Math.abs(pos.y - door.y));
+  return d <= 1 ? 2 : d === 2 ? 1 : 0;
+}
+
+// Console: four frame holo screen loop (steady frames with an occasional glitch and an alternate readout).
+function EnvConsoleSprite() {
+  const [, setTick] = React.useState(0);
+  React.useEffect(() => { const id = setInterval(() => setTick((t) => (t + 1) % 1000000), 240); return () => clearInterval(id); }, []);
+  const seq = [0, 0, 1, 0, 0, 3, 3, 0, 2, 0];
+  const f = seq[Math.floor(Date.now() / 240) % seq.length];
+  return <div style={{ position:'absolute', inset:0, backgroundImage:`url(${CONSOLE_ART.src}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:`${CONSOLE_ART.frames * 100}% 100%`, backgroundPosition:`${f * 100 / (CONSOLE_ART.frames - 1)}% 0` }} />;
+}
+function EnvCrateSprite() {
+  return <div style={{ position:'absolute', inset:0, backgroundImage:`url(${CRATE_ART.src}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:'contain', backgroundPosition:'center bottom' }} />;
 }
 
 function floorBackground(zone, x, y) {
@@ -13718,6 +13772,7 @@ const CONSOLE_CFG = {
 };
 
 function PropConsole({ variant }) {
+  if (ART_PNG_PROPS) return <EnvConsoleSprite />;
   const c = CONSOLE_CFG[variant] || CONSOLE_CFG.customs;
   const s = SCR[c.scr], B = c.body, S = ART.signal, has = (k) => c.d.includes(k);
   const seed = (variant || 'x').length * 7 + 3;
@@ -14538,6 +14593,7 @@ function CrateBox({ x, y, w, h, c = 'dark', hz = true, k = 1.6, cols, rows }) {
 }
 
 function PropCrateStack({ variant }) {
+  if (ART_PNG_PROPS) return <EnvCrateSprite />;
   const S = ART.signal;
   let body = null;
   if (variant === 'agri') {
@@ -25571,18 +25627,19 @@ function StarWarsRPG() {
 
                   let bg = zone.wallDark;
                   if (tile.type === 'floor') bg = floorBackground(zone, tx, ty);
-                  if (tile.type === 'wall') bg = wallBackground(zone, tx, ty);
+                  const cw = tile.type === 'wall' && zone.textureId === 'coruscant' ? coruscantWall(map, tx, ty) : null;
+                  if (tile.type === 'wall') bg = cw ? cw.bg : wallBackground(zone, tx, ty);
                   const inShip = tile.type === 'ship_hull' && !!shipAtTile(zone, tx, ty);
                   if (tile.type === 'ship_hull') bg = inShip ? floorBackground(zone, tx, ty) : 'linear-gradient(135deg, #2A2A3A, #1A1A26)';
                   if (tile.type === 'ship_ramp') bg = 'repeating-linear-gradient(45deg, #2C2C3C, #2C2C3C 4px, #383848 4px, #383848 8px)';
-                  if (tile.type === 'door') bg = `radial-gradient(circle, ${zone.accentDim}88, #0D0E16)`;
+                  if (tile.type === 'door') bg = floorBackground(zone, tx, ty);
                   if (tile.type === 'lava') bg = 'radial-gradient(circle at 40% 40%, #FF5500, #AA2000)';
                   if (tile.type === 'water') bg = 'radial-gradient(circle at 60% 60%, #1A4A8A, #0A1E3A)';
                   if (npcHere || collectibleHere) bg = floorBackground(zone, tx, ty);
 
                   return (
-                    <div key={tx} style={{ width:TILE,height:TILE,position:'relative',background:bg,display:'flex',alignItems:'center',justifyContent:'center',boxShadow:isPlayer?`inset 0 0 0 1.5px ${zone.accent}`:'none',flexShrink:0 }}>
-                      {tile.type === 'wall' && wallDecorFor(zone, tx, ty) && <DecorIcon kind={wallDecorFor(zone, tx, ty)} accent={zone.accent} />}
+                    <div key={tx} style={{ width:TILE,height:TILE,position:'relative',background:bg,display:'flex',alignItems:'center',justifyContent:'center',boxShadow:isPlayer?`inset 0 0 0 1.5px ${zone.accent}`:(cw && cw.shadow) || 'none',flexShrink:0 }}>
+                      {tile.type === 'wall' && (!cw || cw.face) && wallDecorFor(zone, tx, ty) && <DecorIcon kind={wallDecorFor(zone, tx, ty)} accent={zone.accent} />}
                       {tile.type === 'floor' && zone.floorPattern && <FloorTilePattern kind={zone.floorPattern} />}
                       {tile.type === 'floor' && !isPlayer && !npcHere && !collectibleHere && decorFor(zone, tx, ty, map) && <DecorIcon kind={decorFor(zone, tx, ty, map)} accent={zone.accent} />}
                       {tile.type === 'ship_hull' && !inShip && (
@@ -25597,6 +25654,7 @@ function StarWarsRPG() {
                       {tile.type === 'ship_ramp' && (
                         <div style={{ fontSize:8,color:zone.accent,opacity:0.7,textAlign:'center',lineHeight:1.2 }}>▼<br/>EXIT</div>
                       )}
+                      {tile.type === 'door' && <DoorSprite state={doorState(doorHere, questFlags, pos)} />}
                       {tile.type === 'door' && (
                         <div style={{ position:'absolute',top:0,left:0,right:0,height:'3px',background:zone.accent,opacity:0.7,borderRadius:'1px 1px 0 0' }} />
                       )}
