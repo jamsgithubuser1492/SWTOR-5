@@ -1,5 +1,5 @@
 Category,ID,Asset,Scope,Size,Frames,Priority,Status,In code today,Used in
-Environment,ENV_001,"Floor tiles, Coruscant city metal and stone",Coruscant,32x32,"8 variants, seamless",P0 Current game,Not started,CSS placeholder,"spaceport, market, apartments, plaza, commercial, speeder1 and 23 more"
+Environment,ENV_001,"Floor tiles, Coruscant city metal and stone",Coruscant,32x32,"8 variants, seamless",P0 Current game,Done (wired),CSS placeholder,"spaceport, market, apartments, plaza, commercial, speeder1 and 23 more"
 Environment,ENV_002,"Floor edge shadow and trim pieces, Coruscant city metal and stone",Coruscant,32x32,8 pieces,P0 Current game,Not started,Not built,"spaceport, market, apartments, plaza, commercial, speeder1 and 23 more"
 Environment,ENV_003,"Wall autotile, Coruscant city metal and stone",Coruscant,32x32,47 tile set,P0 Current game,Not started,CSS placeholder,"spaceport, market, apartments, plaza, commercial, speeder1 and 23 more"
 Environment,ENV_004,"Door tile states, Coruscant city metal and stone",Coruscant,32x32 to 32x48,"closed, opening, open",P0 Current game,Not started,CSS placeholder,"spaceport, market, apartments, plaza, commercial, speeder1 and 23 more"
@@ -248,7 +248,7 @@ Environment,ENV_246,"Prop, warden prime",Kuat,96x96 (3x3 tiles),"1 sprite, add i
 Environment,ENV_247,"Prop, wayfinding plaque",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
 Environment,ENV_248,"Prop, weapon bench",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in bador_main_base
 Environment,ENV_249,"Prop, welding rig",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
-Characters,CHR_001,Player base body,Player,32x48,4 directions,P0 Current game,Not started,SVG placeholder (PlayerSprite 20x32),Player
+Characters,CHR_001,Player base body,Player,32x48,4 directions,P0 Current game,Done (wired),SVG placeholder (PlayerSprite 20x32),Player
 Characters,CHR_002,Player idle,Player,32x48,4 frames x 4 dirs,P0 Current game,Not started,SVG placeholder (PlayerSprite 20x32),Player
 Characters,CHR_003,Player walk cycle,Player,32x48,8 frames x 4 dirs,P0 Current game,Not started,Not built,Player
 Characters,CHR_004,Player interact and pickup,Player,32x48,4 frames x 3 actions x 4 dirs,P0 Current game,Not started,Not built,Player
@@ -263,9 +263,9 @@ Characters,CHR_012,Player portrait,Player,128x128,5 expressions,P0 Current game,
 Characters,CHR_013,"Player portrait, alignment stages",Player,128x128,3 light and 3 dark stages,P2 Expansion,Not started,Not built,Player
 Characters,CHR_014,"NPC map sprite, mechanic",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"13 NPCs: ""Fixer"" Corin, ""Greasy"" Vond — Scrap and Salvage, Chief Specialist Vance Crankshaft"
 Characters,CHR_015,"NPC portrait, mechanic",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"""Fixer"" Corin, ""Greasy"" Vond — Scrap and Salvage, Chief Specialist Vance Crankshaft"
-Characters,CHR_016,"NPC map sprite, droid",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"12 NPCs: AST-4 Security Droid, AirTaxi Droid AT-11, AirTaxi Droid AT-9"
-Characters,CHR_017,"NPC portrait, droid",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"AST-4 Security Droid, AirTaxi Droid AT-11, AirTaxi Droid AT-9"
-Characters,CHR_018,"NPC map sprite, republic guard",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"10 NPCs: CSF Customs Officer Rael, Checkpoint Officer Drel, Detective Talo Voren"
+Characters,CHR_016,"NPC map sprite, droid",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Done (wired),SVG placeholder,"12 NPCs: AST-4 Security Droid, AirTaxi Droid AT-11, AirTaxi Droid AT-9"
+Characters,CHR_017,"NPC portrait, droid",All,128x128,4 expressions,P0 Current game,Done (wired),SVG placeholder,"AST-4 Security Droid, AirTaxi Droid AT-11, AirTaxi Droid AT-9"
+Characters,CHR_018,"NPC map sprite, republic guard",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Done (wired),SVG placeholder,"10 NPCs: CSF Customs Officer Rael, Checkpoint Officer Drel, Detective Talo Voren"
 Characters,CHR_019,"NPC portrait, republic guard",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"CSF Customs Officer Rael, Checkpoint Officer Drel, Detective Talo Voren"
 Characters,CHR_020,"NPC map sprite, smuggler",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"10 NPCs: ""Slick"" Marlo, ""The Ghost"" Kaelen, Anxious Tenant"
 Characters,CHR_021,"NPC portrait, smuggler",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"""Slick"" Marlo, ""The Ghost"" Kaelen, Anxious Tenant"

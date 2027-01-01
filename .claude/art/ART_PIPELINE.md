@@ -84,3 +84,8 @@ Tips for usable sheets:
 5. Check tiles by placing a 3x3 copy. Check characters at 1x beside the current player.
 6. Keep the asset ID in every file name, for example `CHR_001_player_base_walk_down.png`, so Claude can match files to the list.
 7. If a generator adds outlines, glow or gradients, remove them. The engine adds its own and doubling them looks wrong.
+
+
+## Delivered and wired (2027-01-01)
+
+Raw sheets live in `assets/source/`. `python3 .claude/art/cut_sheets.py` mattes and cuts them into `assets/sprites/` (atlases plus `manifest.json`). Character atlases are 12 columns by 4 rows (down, up, left, right). Player: 4 idle then 8 walk frames. Droids and guard: 4 idle, 2 talk, 6 walk. In code: `SPRITE_SHEETS`, `FLOOR_ART`, `FLOOR_SETS`, `npcSpriteSheet()` and `SpriteActor` in `star-wars-rpg.jsx`. Coruscant zones use the 8 tile floor strip, chosen by zone ambient in 4 by 4 tile blocks. Bump `ASSET_V` and the `?v=` in `index.html` when art files change.

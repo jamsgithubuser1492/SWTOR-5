@@ -9,6 +9,7 @@ function GlobalAnimations() {
       @keyframes tail-flick { 0%,100%{transform:rotate(0deg);}50%{transform:rotate(9deg);} }
       @keyframes lekku-sway-l { 0%,100%{transform:rotate(0deg);}50%{transform:rotate(-5deg);} }
       @keyframes lekku-sway-r { 0%,100%{transform:rotate(0deg);}50%{transform:rotate(5deg);} }
+      @keyframes sprite-step { from{transform:translate(var(--sx,0px),var(--sy,0px));}to{transform:translate(0,0);} }
       @keyframes player-bob { 0%,100%{transform:translateY(0);}50%{transform:translateY(-1.5px);} }
       @keyframes ring-spin { from{transform:rotate(0deg);}to{transform:rotate(360deg);} }
       @keyframes collectible-bob { 0%,100%{transform:translateY(0);filter:drop-shadow(0 0 2px rgba(232,201,122,0.4));}50%{transform:translateY(-2px);filter:drop-shadow(0 0 5px rgba(232,201,122,0.85));} }
@@ -7336,13 +7337,79 @@ const PLANETS = {
 
 function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 
+
+// ============================================================================
+// SPRITE ART (PNG sheets cut by .claude/art/cut_sheets.py, manifest in assets/sprites/manifest.json)
+// Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
+// manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
+// ============================================================================
+const ASSET_V = '20270101a';
+const SPRITE_SHEETS = {
+  player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
+  droid_dark:   { src: 'assets/sprites/chr_droid_dark.png',   cw: 92, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  droid_orange: { src: 'assets/sprites/chr_droid_orange.png', cw: 90, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  guard:        { src: 'assets/sprites/chr_guard.png',        cw: 90, ch: 96, idle: [0, 1, 2, 1],       sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+};
+const SPRITE_ROWS = { down: 0, up: 1, left: 2, right: 3 };
+const FLOOR_ART = { src: 'assets/sprites/env_floor_coruscant.png', tile: 64, count: 8 };
+// Tile indexes into the floor strip: 0 plate, 1 stone mosaic, 2 circuit conduit, 3 grate, 4 gold trim, 5 hazard panel, 6 glass holo, 7 trim band.
+// Each zone ambient picks a main tile and three supporting tiles. Regions of 4 by 4 tiles share a choice so rooms read as zoned floors.
+const FLOOR_SETS = {
+  traffic:   [0, 4, 3, 1],
+  sky_high:  [4, 0, 1, 6],
+  neon_haze: [1, 4, 0, 7],
+  lounge:    [4, 1, 7, 0],
+  embers:    [0, 3, 2, 5],
+  steam:     [3, 0, 5, 2],
+  datastream:[2, 0, 6, 3],
+};
+// Droids that read as security or archive units use the dark frame; everything else uses the orange utility frame.
+const DARK_DROIDS = new Set(['ast4_security_droid', 'unit_7n4', 'oza2', 'echo7_npc', 'echo7_prime', 'ph_concierge', 'cavern_unit_8x']);
+function npcSpriteSheet(npc) {
+  if (npc.kind === 'republic_guard') return 'guard';
+  if (npc.kind === 'droid') return DARK_DROIDS.has(npc.id) ? 'droid_dark' : 'droid_orange';
+  return null;
+}
+function stepDir(dx, dy) { return dy < 0 ? 'up' : dy > 0 ? 'down' : dx < 0 ? 'left' : 'right'; }
+if (typeof Image !== 'undefined') {
+  Object.values(SPRITE_SHEETS).forEach((sh) => { const im = new Image(); im.src = sh.src + '?v=' + ASSET_V; });
+  const fi = new Image(); fi.src = FLOOR_ART.src + '?v=' + ASSET_V;
+}
+
+// Animated sprite actor. It reads the shared clock, so frames stay in phase when React remounts it on each tile step.
+// moveRef holds { t, dx, dy, dir } for the last tile step. dirRef (optional) forces the facing, used by the player.
+function SpriteActor({ sheet, moveRef, dirRef, talking }) {
+  const [, setTick] = React.useState(0);
+  React.useEffect(() => { const id = setInterval(() => setTick((t) => (t + 1) % 1000000), 90); return () => clearInterval(id); }, []);
+  const S = SPRITE_SHEETS[sheet];
+  const now = Date.now();
+  const mv = moveRef ? moveRef.current : null;
+  const slide = React.useRef(mv && mv.t && now - mv.t < 150 ? mv : null);
+  if (!S) return null;
+  const dir = (dirRef && dirRef.current) || (mv && mv.dir) || 'down';
+  const walking = !!(mv && mv.t && now - mv.t < 260);
+  let row = SPRITE_ROWS[dir] ?? 0;
+  let frame;
+  if (talking) { row = 0; frame = S.talk[Math.floor(now / 280) % S.talk.length]; }
+  else if (walking) { frame = S.walk[Math.floor(now / 85) % S.walk.length]; }
+  else { const seq = (dir === 'left' || dir === 'right') ? S.sideIdle : S.idle; frame = seq[Math.floor(now / 300) % seq.length]; }
+  const w = S.cw / 2, h = S.ch / 2;
+  const sl = slide.current;
+  return (
+    <div style={{ width: w, height: h, pointerEvents: 'none', '--sx': sl ? `${-sl.dx * TILE}px` : '0px', '--sy': sl ? `${-sl.dy * TILE}px` : '0px', animation: sl ? 'sprite-step 140ms linear' : 'none' }}>
+      <div style={{ width: w, height: h, backgroundImage: `url(${S.src}?v=${ASSET_V})`, backgroundRepeat: 'no-repeat', backgroundSize: `${w * 12}px ${h * 4}px`, backgroundPosition: `${-frame * w}px ${-row * h}px` }} />
+    </div>
+  );
+}
+
 function floorBackground(zone, x, y) {
   const h = hash(x, y);
   if (zone.textureId === 'coruscant') {
-    if (h < 10) return `linear-gradient(180deg, ${zone.accentDim}55, ${zone.floorColor})`;
-    if (h < 20) return `linear-gradient(90deg, ${zone.floorAlt}, ${zone.floorColor})`;
-    if (h < 26) return `linear-gradient(45deg, ${zone.floorColor} 46%, #E8C97A55 48%, #E8C97A55 50%, ${zone.floorColor} 52%)`;
-    return zone.floorColor;
+    const set = FLOOR_SETS[zone.ambient] || FLOOR_SETS.traffic;
+    const r = hash(x >> 2, y >> 2);
+    const idx = r < 55 ? set[0] : r < 80 ? set[1] : r < 94 ? set[2] : set[3];
+    const tint = zone.floorColor + '55';
+    return `linear-gradient(${tint}, ${tint}), url(${FLOOR_ART.src}?v=${ASSET_V}) ${-idx * 32}px 0 / ${FLOOR_ART.count * 32}px 32px ${zone.floorColor}`;
   }
   if (zone.textureId === 'kuati') {
     if (h < 14) return `linear-gradient(135deg, ${zone.floorAlt}, ${zone.floorColor})`;
@@ -24840,6 +24907,27 @@ function StarWarsRPG() {
   const encStepsRef = React.useRef(0);
   const patrolRef = React.useRef({});
   const [npcPositions, setNpcPositions] = useState({});
+  // Sprite animation bookkeeping (refs only, no extra renders): last tile step for the player and for each moving NPC.
+  const playerDirRef = React.useRef('down');
+  const playerMoveRef = React.useRef({ t: 0, dx: 0, dy: 0 });
+  const playerPrevRef = React.useRef({ x: pos.x, y: pos.y, z: zoneId });
+  const npcMoveRef = React.useRef({});
+  const npcPrevRef = React.useRef({});
+  {
+    const pp = playerPrevRef.current;
+    if (pp.z === zoneId && Math.abs(pos.x - pp.x) + Math.abs(pos.y - pp.y) === 1) {
+      playerMoveRef.current = { t: Date.now(), dx: pos.x - pp.x, dy: pos.y - pp.y };
+    }
+    playerPrevRef.current = { x: pos.x, y: pos.y, z: zoneId };
+    Object.keys(npcPositions).forEach((id) => {
+      const p = npcPositions[id], q = npcPrevRef.current[id];
+      if (q && (q.x !== p.x || q.y !== p.y)) {
+        const dx = p.x - q.x, dy = p.y - q.y;
+        npcMoveRef.current[id] = { t: Date.now(), dx, dy, dir: stepDir(dx, dy) };
+      }
+      npcPrevRef.current[id] = p;
+    });
+  }
   const [suspicionMeter, setSuspicionMeter] = useState(0);
   const [choiceFeedback, setChoiceFeedback] = useState(null);
   const [activeMinigame, setActiveMinigame] = useState(null);
@@ -25234,10 +25322,10 @@ function StarWarsRPG() {
       if (e.key === 'c' || e.key === 'C') { setShowCodex(v => !v); return; }
       let { x, y } = pos;
       let newFacing = facing;
-      if (e.key === 'w' || e.key === 'ArrowUp') y -= 1;
-      else if (e.key === 's' || e.key === 'ArrowDown') y += 1;
-      else if (e.key === 'a' || e.key === 'ArrowLeft') { x -= 1; newFacing = -1; }
-      else if (e.key === 'd' || e.key === 'ArrowRight') { x += 1; newFacing = 1; }
+      if (e.key === 'w' || e.key === 'ArrowUp') { y -= 1; playerDirRef.current = 'up'; }
+      else if (e.key === 's' || e.key === 'ArrowDown') { y += 1; playerDirRef.current = 'down'; }
+      else if (e.key === 'a' || e.key === 'ArrowLeft') { x -= 1; newFacing = -1; playerDirRef.current = 'left'; }
+      else if (e.key === 'd' || e.key === 'ArrowRight') { x += 1; newFacing = 1; playerDirRef.current = 'right'; }
       else return;
 
       e.preventDefault();
@@ -25534,9 +25622,15 @@ function StarWarsRPG() {
                       {npcHere && !isPlayer && (
                         <React.Fragment>
                           <div style={ACTOR_SHADOW} />
+                          {npcSpriteSheet(npcHere) ? (
+                            <div style={{ position:'absolute',bottom:0,left:'50%',transform:'translateX(-50%)',zIndex:5,filter:(npcDone?'grayscale(0.6) brightness(0.7) ':'') + spriteFx(zone.accent) }}>
+                              <SpriteActor sheet={npcSpriteSheet(npcHere)} moveRef={{ get current() { return npcMoveRef.current[npcHere.id]; } }} talking={!!activeDialogue && activeDialogue.id === npcHere.id} />
+                            </div>
+                          ) : (
                           <div style={{ position:'absolute',bottom:0,left:'50%',zIndex:5,animation:'npc-sway 4.2s ease-in-out infinite',filter:(npcDone?'grayscale(0.6) brightness(0.7) ':'') + spriteFx(zone.accent) }}>
                             <NpcPortrait kind={npcHere.kind} accent={zone.accent} />
                           </div>
+                          )}
                         </React.Fragment>
                       )}
                       {collectibleHere && !isPlayer && (
@@ -25548,7 +25642,7 @@ function StarWarsRPG() {
                         <React.Fragment>
                           <div style={{ ...ACTOR_SHADOW, zIndex:5 }} />
                           <div style={{ position:'absolute',bottom:0,left:'50%',transform:'translateX(-50%)',zIndex:6,filter:spriteFx(zone.accent) }}>
-                            <PlayerMarker accent={zone.accent} facing={facing} />
+                            <SpriteActor sheet="player" moveRef={playerMoveRef} dirRef={playerDirRef} />
                           </div>
                         </React.Fragment>
                       )}

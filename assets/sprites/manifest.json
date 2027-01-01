@@ -1,0 +1,39 @@
+{
+  "characters": {
+    "chr_player": {
+      "file": "chr_player.png",
+      "cellW": 70,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_droid_dark": {
+      "file": "chr_droid_dark.png",
+      "cellW": 92,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_droid_orange": {
+      "file": "chr_droid_orange.png",
+      "cellW": 90,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_guard": {
+      "file": "chr_guard.png",
+      "cellW": 90,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    }
+  },
+  "floors": {
+    "coruscant": {
+      "file": "env_floor_coruscant.png",
+      "tile": 64,
+      "count": 8
+    }
+  }
+}
