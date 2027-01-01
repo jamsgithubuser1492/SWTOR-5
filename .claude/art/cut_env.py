@@ -116,6 +116,20 @@ tx = premul_resize(tx, (tw, th))
 tx.save(OUT + 'env_airtaxi.png')
 manifest['airtaxi'] = {'w': tw, 'h': th}
 
+# ---- Muted floor: same tiles with bevels, glow and colour pulled toward each tile's average ----
+fl = np.array(Image.open(OUT + 'env_floor_coruscant.png').convert('RGB')).astype(float)
+muted = fl.copy()
+STRENGTH = [0.42, 0.42, 0.30, 0.38, 0.34, 0.30, 0.40, 0.34]  # detail kept per tile (glowing tiles are pulled hardest)
+for i in range(8):
+    t = fl[:, i * 64:(i + 1) * 64]
+    mean = np.median(t.reshape(-1, 3), 0)
+    o = mean + (t - mean) * STRENGTH[i]
+    lum = o.mean(2, keepdims=True)
+    o = lum + (o - lum) * 0.6  # drop saturation so blue glow stops popping
+    muted[:, i * 64:(i + 1) * 64] = o
+Image.fromarray(np.clip(muted, 0, 255).astype(np.uint8), 'RGB').save(OUT + 'env_floor_muted.png')
+manifest['floor_muted'] = {'tile': 64, 'count': 8}
+
 old = json.load(open(OUT + 'manifest.json'))
 old['env'] = manifest
 json.dump(old, open(OUT + 'manifest.json', 'w'), indent=1)

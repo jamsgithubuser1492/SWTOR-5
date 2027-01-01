@@ -7343,7 +7343,7 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101d';
+const ASSET_V = '20270101e';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
@@ -7353,7 +7353,7 @@ const SPRITE_SHEETS = {
   guard:        { src: 'assets/sprites/chr_guard.png',        cw: 90, ch: 96, idle: [0, 1, 2, 1],       sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
 };
 const SPRITE_ROWS = { down: 0, up: 1, left: 2, right: 3 };
-const FLOOR_ART = { src: 'assets/sprites/env_floor_coruscant.png', tile: 64, count: 8 };
+const FLOOR_ART = { src: 'assets/sprites/env_floor_muted.png', tile: 64, count: 8 };
 const WALL_ART = { faces: 'assets/sprites/env_wall_faces.png', count: 4, cap: '#2d3140', rim: '#7d86a0', void: '#0d0f18' };
 const DOOR_ART = { src: 'assets/sprites/env_door.png', cw: 64, ch: 72 };
 const CONSOLE_ART = { src: 'assets/sprites/env_console.png', frames: 4 };
@@ -7467,8 +7467,8 @@ function floorBackground(zone, x, y) {
   if (zone.textureId === 'coruscant') {
     const set = FLOOR_SETS[zone.ambient] || FLOOR_SETS.traffic;
     const r = hash(x >> 2, y >> 2);
-    const idx = r < 55 ? set[0] : r < 80 ? set[1] : r < 94 ? set[2] : set[3];
-    const tint = zone.floorColor + '55';
+    const idx = r < 68 ? set[0] : r < 90 ? set[1] : r < 98 ? set[2] : set[3];
+    const tint = zone.floorColor + '40';
     return `linear-gradient(${tint}, ${tint}), url(${FLOOR_ART.src}?v=${ASSET_V}) ${-idx * 32}px 0 / ${FLOOR_ART.count * 32}px 32px ${zone.floorColor}`;
   }
   if (zone.textureId === 'kuati') {

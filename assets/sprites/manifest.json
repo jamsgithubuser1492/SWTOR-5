@@ -66,6 +66,10 @@
   "airtaxi": {
    "w": 81,
    "h": 88
+  },
+  "floor_muted": {
+   "tile": 64,
+   "count": 8
   }
  }
 }
