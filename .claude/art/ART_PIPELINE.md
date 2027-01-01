@@ -5,12 +5,14 @@ Owner: James (orchestrator). Claude writes sprites into the game when James supp
 ## Files
 | File | Purpose |
 |---|---|
-| `.claude/art/asset_list.csv` | The full list: 343 assets in 7 categories (Environment, Characters, Ships, Weapons and Gear, UI and Menus, FX and Animation, Audio), each with priority and Status (Not started, In progress, Done) |
-| `.claude/art/build_csv.py` | Generates the CSV. Edit it, then run `python3 .claude/art/build_csv.py` from the repo root |
+| `.claude/art/asset_list.csv` | The full list: 690 assets in 7 categories, built from the live game. Columns: Category, ID, Asset, Scope, Size, Frames, Priority, Status (Not started, In progress, Done), In code today, Used in |
+| `.claude/art/build_asset_list.py` | Regenerates the CSV by reading `star-wars-rpg.jsx` (zones, props, NPC kinds, enemies, ships, items). Run `python3 .claude/art/build_asset_list.py` from the repo root after the game changes. Status values are reset by a rerun, so record progress before regenerating |
+| `.claude/art/asset_list_prototype.csv` | The earlier Sundered Crown prototype list (343 assets). Kept for reference and as the source of generic UI, FX, audio and player rig rows |
 | `assets/sprites/` | Where finished PNG sheets and JSON frame maps go |
-| Google Sheet | Same list with a full art direction column and live counts: https://claude.ai/artifact/12FJumaWeC8JniionehoBr |
 
-Priorities: P0 current game (122), P1 combat update (174), P2 expansion (47).
+The Google Sheet from the first pass covers only the prototype list. The CSV is now the source of truth.
+
+Priorities: P0 current game (164), P1 combat update (351), P2 expansion (175). P0 means it appears in the first hour zones (spaceport, market, plaza, apartments, sky market, shadow town, penthouse) or is used six or more times.
 
 ## How handover works
 1. James drops PNG files (and optional JSON) into `assets/sprites/` or sends them to Claude in chat.
@@ -28,19 +30,18 @@ Priorities: P0 current game (122), P1 combat update (174), P2 expansion (47).
 - AI image tools do not output clean pixel grids. Use them for concepts, then clean up and snap to the grid in Aseprite or LibreSprite.
 
 ## Top 5 sprites to create first
-Chosen because each proves a different pipeline path and is on screen constantly.
+Chosen from the live game because each proves a different pipeline path and is on screen constantly.
 
-1. **Player character** (CHR_001, CHR_002, CHR_003): 32x48, 4 directions, idle 4 frames, walk 8 frames. Plain clothes traveler: tan tunic, dark vest, trousers, boots, short brown hair. On screen every second, and the engine currently draws it from SVG only facing left or right.
-2. **Coruscant durasteel deck plate floor** (ENV_003): 32x32, 4 variants that tile with no visible seam. Proves floor tiling and covers the most common surface of the starting spaceport area. Check the spaceport zone first and match its real floor look.
-3. **Coruscant landing pad** (ENV_016): 64x64 (2x2 tiles), 8 frame chasing ring light loop. The player arrives here every game and it is the first set piece a new player sees.
-4. **Jedi Archivist map sprite** (CHR_014): 32x48, idle 4, talk 4, walk 8 in 4 directions. Human woman in layered temple robes with a hood, belt and a lightsaber hilt. Proves the NPC path and the shared character rig.
-5. **Crown shard 1** (GER_041): pale blue white crystal in a broken archive case. Sizes 32x32 (world), 64x64 (icon), 128x128 (large view), idle glow 6 frames. Proves the prop and item path and is the centre of the story.
+1. **Player character** (CHR_001, CHR_002, CHR_003): 32x48, 4 directions, idle 4 frames, walk 8 frames. Plain clothes traveler. Currently a 20x32 SVG that only faces left or right.
+2. **Coruscant floor tiles** (ENV_001): 32x32, 8 variants, seamless. Used in 29 zones. Match the spaceport floor (`#242840`, alt `#2E3350`) and let the engine tint per zone.
+3. **Coruscant wall autotile** (ENV_003): 47 piece set. Proves the autotile path on the darkest, most common surface (`#0D0E16`, `#181B2C`).
+4. **Console prop** (`console`, 64x64, 2x2 tiles): the most used prop in the game with 49 placements, for example the Customs Terminal at spawn. One sprite plus a screen flicker loop.
+5. **Republic guard NPC map sprite** (CHR_018): 32x48, idle 4, talk 4, walk 8 in 4 directions. Ten NPCs use this kind and Officer Vane greets you at the spaceport. Proves the NPC path and the shared character rig.
 
-## Known mismatch: list versus live game
-The asset list was designed around an earlier prototype (the Sundered Crown mystery on Coruscant, Ferrowake and Verdanth). CLAUDE.md describes the live game as a crime lord story that starts in `shadow_town` on Coruscant, with Kuat and Bador as later worlds, a syndicate, Conquest mode and 27 plus zones. Before any of the top 5 is drawn, James decides one of:
-1. Keep the Crown story as a new storyline and keep the list as is.
-2. Re-target the list to the live game: its zones, its NPC kinds (see the list in CLAUDE.md) and its three tiers (sky, mid levels, undercity). The Characters, Environment and Gear tabs would be regenerated from the zone data.
-Items that hold either way: the player character, 4 direction rig, floor and wall autotiles, generic props, UI, FX, audio and the format rules in this document.
+Note: the CSV prop rows have no fixed ID order guarantee after a rebuild. Match by asset name and size.
+
+## Story note
+The live game is a crime lord story on Coruscant, extended to Kuat and Bador. The earlier Sundered Crown prototype (Ferrowake and Verdanth as main worlds) is no longer the target. Ferrowake and Verdanth remain in the code as one zone stubs and as floor textures used on Bador.
 
 ## Camera angle and perspective rules
 Confirmed in STYLE_GUIDE.md: ships and landing pads are plan view (top down). Light comes from the upper left. Inferred from the current code (PlayerSprite, prop art, tile renderer), so confirm on first delivery: characters and props are a front elevation, slightly high, standing on a top down tile grid.

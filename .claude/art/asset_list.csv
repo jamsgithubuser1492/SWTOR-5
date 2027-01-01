@@ -1,344 +1,691 @@
-Category,ID,Asset,Scope,Size,Frames,Priority,Status,In code today
-Environment,ENV_001,"Floor, temple marble",Coruscant,32x32,6 variants,P0 Current game,Not started,CSS placeholder
-Environment,ENV_002,"Floor, gold mosaic inlay",Coruscant,32x32,9 pieces,P0 Current game,Not started,CSS placeholder
-Environment,ENV_003,"Floor, durasteel deck plate",Coruscant,32x32,4 variants,P0 Current game,Not started,CSS placeholder
-Environment,ENV_004,"Floor, data conduit strips",Coruscant,32x32,4 shapes x 4 frames,P1 Combat update,Not started,Not built
-Environment,ENV_005,"Floor, edge shadow pieces",Coruscant,32x32,8 pieces,P0 Current game,Not started,Not built
-Environment,ENV_006,Stairs and ramps,Coruscant,32x32,4 pieces,P1 Combat update,Not started,Not built
-Environment,ENV_007,"Wall, temple stone autotile",Coruscant,32x32,47 tile set,P0 Current game,Not started,CSS placeholder
-Environment,ENV_008,"Wall, carved relief panels",Coruscant,32x32,4 variants,P0 Current game,Not started,Not built
-Environment,ENV_009,"Wall, archive shelf recess",Coruscant,32x48,2 variants x 4 frames,P0 Current game,Not started,SVG placeholder
-Environment,ENV_010,"Wall, skyline viewport",Coruscant,32x48,3 variants x 6 frames,P1 Combat update,Not started,Not built
-Environment,ENV_011,"Wall, carved medallion",Coruscant,32x32,3 variants,P0 Current game,Not started,SVG placeholder
-Environment,ENV_012,"Wall, Republic service bulkhead",Coruscant,32x32,47 tile set,P1 Combat update,Not started,Not built
-Environment,ENV_013,Temple column,Coruscant,32x96,2 variants,P0 Current game,Not started,SVG placeholder
-Environment,ENV_014,"Doorway, temple arch",Coruscant,64x64,1 piece,P0 Current game,Not started,Not built
-Environment,ENV_015,"Door, sliding blast door",Coruscant,32x48,2 states x 6 frames,P1 Combat update,Not started,Not built
-Environment,ENV_016,Landing pad,Coruscant,64x64,8 frames,P0 Current game,Not started,SVG placeholder
-Environment,ENV_017,Meditation brazier,Coruscant,32x48,6 frames,P0 Current game,Not started,SVG placeholder
-Environment,ENV_018,Temple garden planter,Coruscant,32x32,3 variants x 4 frames,P0 Current game,Not started,SVG placeholder
-Environment,ENV_019,Archive terminal,Coruscant,32x32,2 states x 4 frames,P0 Current game,Not started,Not built
-Environment,ENV_020,Holo projector table,Coruscant,32x32,8 frames,P1 Combat update,Not started,Not built
-Environment,ENV_021,Bench and meditation seat,Coruscant,32x32,3 variants,P1 Combat update,Not started,Not built
-Environment,ENV_022,Fountain,Coruscant,64x64,8 frames,P1 Combat update,Not started,Not built
-Environment,ENV_023,Hanging banner,Coruscant,32x64,2 variants x 6 frames,P1 Combat update,Not started,Not built
-Environment,ENV_024,Cargo crate stack,Coruscant,32x32,4 variants,P0 Current game,Not started,Not built
-Environment,ENV_025,Wall sconce lamp,Coruscant,32x32,4 frames,P1 Combat update,Not started,Not built
-Environment,ENV_026,Light shaft overlay,Coruscant,64x128,2 variants,P1 Combat update,Not started,Not built
-Environment,ENV_027,Floor inlay insignia,Coruscant,32x32,3 variants,P0 Current game,Not started,SVG placeholder
-Environment,ENV_028,"Backdrop, far skyline",Coruscant,1024x256,tileable,P0 Current game,Not started,SVG placeholder
-Environment,ENV_029,"Backdrop, mid skyline",Coruscant,1024x256,tileable,P0 Current game,Not started,SVG placeholder
-Environment,ENV_030,"Backdrop, Jedi Temple silhouette",Coruscant,512x256,1 sprite,P0 Current game,Not started,SVG placeholder
-Environment,ENV_031,"Backdrop, sky and time of day",Coruscant,1024x256,3 variants,P1 Combat update,Not started,CSS placeholder
-Environment,ENV_032,"Backdrop, twinkling stars",Coruscant,512x128,6 frames,P1 Combat update,Not started,SVG placeholder
-Environment,ENV_033,"Floor, scorched grating",Ferrowake,32x32,4 variants,P0 Current game,Not started,CSS placeholder
-Environment,ENV_034,"Floor, cracked slag ground",Ferrowake,32x32,6 variants,P0 Current game,Not started,CSS placeholder
-Environment,ENV_035,"Floor, molten channel",Ferrowake,32x32,4 shapes x 6 frames,P0 Current game,Not started,CSS placeholder
-Environment,ENV_036,"Floor, cooled obsidian crust",Ferrowake,32x32,3 variants,P1 Combat update,Not started,Not built
-Environment,ENV_037,"Floor, hazard stripe plating",Ferrowake,32x32,6 pieces,P1 Combat update,Not started,Not built
-Environment,ENV_038,"Floor, edge shadow pieces",Ferrowake,32x32,8 pieces,P0 Current game,Not started,Not built
-Environment,ENV_039,"Wall, riveted furnace plate autotile",Ferrowake,32x32,47 tile set,P0 Current game,Not started,CSS placeholder
-Environment,ENV_040,"Wall, refractory brick",Ferrowake,32x32,16 tile set,P1 Combat update,Not started,Not built
-Environment,ENV_041,"Wall, pipe bank",Ferrowake,32x32,3 variants x 4 frames,P0 Current game,Not started,SVG placeholder
-Environment,ENV_042,"Wall, glowing fissure",Ferrowake,32x32,2 variants x 6 frames,P1 Combat update,Not started,Not built
-Environment,ENV_043,"Door, blast shutter",Ferrowake,32x48,6 frames,P1 Combat update,Not started,Not built
-Environment,ENV_044,Cargo lift platform,Ferrowake,64x64,8 frames,P1 Combat update,Not started,Not built
-Environment,ENV_045,Landing pad,Ferrowake,64x64,8 frames,P0 Current game,Not started,SVG placeholder
-Environment,ENV_046,Pipe junction and run,Ferrowake,32x32,6 pieces,P0 Current game,Not started,SVG placeholder
-Environment,ENV_047,Girder and truss,Ferrowake,32x32,4 pieces,P0 Current game,Not started,SVG placeholder
-Environment,ENV_048,Slag pool,Ferrowake,32x32,6 frames,P0 Current game,Not started,SVG placeholder
-Environment,ENV_049,Smelter furnace,Ferrowake,64x64,8 frames,P1 Combat update,Not started,Not built
-Environment,ENV_050,Crane arm,Ferrowake,64x96,8 frames,P1 Combat update,Not started,Not built
-Environment,ENV_051,Press machine,Ferrowake,64x64,8 frames,P1 Combat update,Not started,Not built
-Environment,ENV_052,Conveyor belt,Ferrowake,32x32,4 dirs x 4 frames,P1 Combat update,Not started,Not built
-Environment,ENV_053,Ore cart and rails,Ferrowake,32x32,6 pieces,P1 Combat update,Not started,Not built
-Environment,ENV_054,Coolant tanks and barrels,Ferrowake,32x32,5 variants,P0 Current game,Not started,Not built
-Environment,ENV_055,Tainted ore vein,Ferrowake,32x32,3 variants x 6 frames,P0 Current game,Not started,Not built
-Environment,ENV_056,Worker bunks and lockers,Ferrowake,32x32,4 variants,P1 Combat update,Not started,Not built
-Environment,ENV_057,"Backdrop, forge sky",Ferrowake,1024x256,tileable,P0 Current game,Not started,Not built
-Environment,ENV_058,"Backdrop, foundry spires",Ferrowake,1024x256,"tileable, 6 smoke frames",P0 Current game,Not started,Not built
-Environment,ENV_059,Furnace glow light,Ferrowake,32 to 128,3 sizes,P1 Combat update,Not started,Not built
-Environment,ENV_060,"Floor, mossy flagstone",Verdanth,32x32,6 variants,P0 Current game,Not started,CSS placeholder
-Environment,ENV_061,"Floor, root laced earth",Verdanth,32x32,6 variants,P0 Current game,Not started,CSS placeholder
-Environment,ENV_062,"Floor, shallow water",Verdanth,32x32,8 pieces x 6 frames,P1 Combat update,Not started,Not built
-Environment,ENV_063,"Floor, glyph plates",Verdanth,32x32,4 variants x 6 frames,P0 Current game,Not started,Not built
-Environment,ENV_064,"Floor, leaf litter overlay",Verdanth,32x32,4 variants,P1 Combat update,Not started,Not built
-Environment,ENV_065,"Floor, edge shadow pieces",Verdanth,32x32,8 pieces,P0 Current game,Not started,Not built
-Environment,ENV_066,"Wall, overgrown ruin stone autotile",Verdanth,32x32,47 tile set,P0 Current game,Not started,CSS placeholder
-Environment,ENV_067,"Wall, carved ruin relief",Verdanth,32x32,4 variants,P1 Combat update,Not started,Not built
-Environment,ENV_068,"Wall, vine curtain",Verdanth,32x48,3 variants x 6 frames,P1 Combat update,Not started,Not built
-Environment,ENV_069,"Wall, collapsed section",Verdanth,32x32,3 variants,P1 Combat update,Not started,Not built
-Environment,ENV_070,Tree trunk border,Verdanth,32x64,4 variants,P0 Current game,Not started,Not built
-Environment,ENV_071,"Door, sealed temple door",Verdanth,64x64,8 frames,P1 Combat update,Not started,Not built
-Environment,ENV_072,Landing pad,Verdanth,64x64,8 frames,P0 Current game,Not started,SVG placeholder
-Environment,ENV_073,Root tangle,Verdanth,32x32,4 variants,P0 Current game,Not started,SVG placeholder
-Environment,ENV_074,Moss and fungus clump,Verdanth,32x32,4 variants x 4 frames,P0 Current game,Not started,SVG placeholder
-Environment,ENV_075,Rubble pile,Verdanth,32x32,4 variants,P0 Current game,Not started,SVG placeholder
-Environment,ENV_076,Ancient statue,Verdanth,32x64,3 variants,P1 Combat update,Not started,Not built
-Environment,ENV_077,Glyph standing stone,Verdanth,32x64,6 frames,P1 Combat update,Not started,Not built
-Environment,ENV_078,Shrine altar,Verdanth,32x32,2 variants,P1 Combat update,Not started,Not built
-Environment,ENV_079,Relic pedestal,Verdanth,32x32,2 states,P0 Current game,Not started,Not built
-Environment,ENV_080,Hanging vines and canopy,Verdanth,64x64,3 variants x 6 frames,P1 Combat update,Not started,Not built
-Environment,ENV_081,"Backdrop, canopy layers",Verdanth,1024x256,"3 layers, tileable",P0 Current game,Not started,Not built
-Environment,ENV_082,"Backdrop, sunken ziggurat",Verdanth,512x256,1 sprite,P0 Current game,Not started,Not built
-Environment,ENV_083,Interaction highlight,All,32x32,6 frames,P0 Current game,Not started,Not built
-Environment,ENV_084,Wall bump flash,All,32x32,4 frames,P0 Current game,Not started,Not built
-Environment,ENV_085,Shard glow base,All,32x32,6 frames,P0 Current game,Not started,Not built
-Environment,ENV_086,Character shadow,All,32x16,1 piece,P0 Current game,Not started,Not built
-Environment,ENV_087,Darkness and fog mask,All,32x32,16 pieces,P2 Expansion,Not started,Not built
-Environment,ENV_088,"Map layout, Temple District hub",Coruscant,32x24 tiles,1 map,P0 Current game,Not started,Not built
-Environment,ENV_089,"Map layout, Jedi Archive interior",Coruscant,24x20 tiles,1 map,P0 Current game,Not started,Not built
-Environment,ENV_090,"Map layout, Lower levels",Coruscant,28x22 tiles,1 map,P1 Combat update,Not started,Not built
-Environment,ENV_091,"Map layout, Outer foundries hub",Ferrowake,32x24 tiles,1 map,P0 Current game,Not started,Not built
-Environment,ENV_092,"Map layout, Smelter core",Ferrowake,28x24 tiles,1 map,P0 Current game,Not started,Not built
-Environment,ENV_093,"Map layout, Black market deck",Ferrowake,20x16 tiles,1 map,P1 Combat update,Not started,Not built
-Environment,ENV_094,"Map layout, Jungle landing path",Verdanth,32x24 tiles,1 map,P0 Current game,Not started,Not built
-Environment,ENV_095,"Map layout, Sunken temple exterior",Verdanth,28x24 tiles,1 map,P0 Current game,Not started,Not built
-Environment,ENV_096,"Map layout, Temple heart",Verdanth,24x24 tiles,1 map,P0 Current game,Not started,Not built
-Characters,CHR_001,Player base body,Player,32x48,4 directions,P0 Current game,Not started,SVG placeholder
-Characters,CHR_002,Player idle,Player,32x48,4 frames x 4 dirs,P0 Current game,Not started,SVG placeholder
-Characters,CHR_003,Player walk cycle,Player,32x48,8 frames x 4 dirs,P0 Current game,Not started,Not built
-Characters,CHR_004,Player interact and pickup,Player,32x48,4 frames x 3 actions x 4 dirs,P0 Current game,Not started,Not built
-Characters,CHR_005,Player hurt and down,Player,32x48,"3 hurt, 6 down frames",P1 Combat update,Not started,Not built
-Characters,CHR_006,Player combat poses on the map,Player,32x48,5 poses x 4 frames,P1 Combat update,Not started,Not built
-Characters,CHR_007,Player battle sprite,Player,128x160,"idle 4, attack 6, cast 6, hurt 3, down 6",P1 Combat update,Not started,Not built
-Characters,CHR_008,Player Force poses,Player,32x48 and 128x160,4 poses x 6 frames,P2 Expansion,Not started,Not built
-Characters,CHR_009,"Creator, skin tones",Player,32x48,6 swaps,P1 Combat update,Not started,Not built
-Characters,CHR_010,"Creator, hair",Player,32x48,8 styles x 8 colors,P1 Combat update,Not started,Not built
-Characters,CHR_011,"Creator, facial hair and marks",Player,32x48,6 variants,P2 Expansion,Not started,Not built
-Characters,CHR_012,Player portrait,Player,128x128,5 expressions,P0 Current game,Not started,Not built
-Characters,CHR_013,"Player portrait, alignment stages",Player,128x128,3 light and 3 dark stages,P2 Expansion,Not started,Not built
-Characters,CHR_014,"Jedi Archivist, map sprite",Coruscant,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder
-Characters,CHR_015,"Jedi Archivist, portrait",Coruscant,128x128,4 expressions,P0 Current game,Not started,Not built
-Characters,CHR_016,"Foundry Broker, map sprite",Ferrowake,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder
-Characters,CHR_017,"Foundry Broker, portrait",Ferrowake,128x128,4 expressions,P0 Current game,Not started,Not built
-Characters,CHR_018,"Relic Warden, map sprite",Verdanth,32x64,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder
-Characters,CHR_019,"Relic Warden, portrait",Verdanth,128x128,4 expressions,P0 Current game,Not started,Not built
-Characters,CHR_020,Corrupt Senator,Coruscant,32x48 and 128x128,"idle 4, talk 4, walk 8, 4 expressions",P1 Combat update,Not started,Not built
-Characters,CHR_021,Jedi Council Master,Coruscant,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
-Characters,CHR_022,Republic trooper guard,Coruscant,32x48,"idle 4, walk 8 x 4 dirs, 3 swaps",P1 Combat update,Not started,Not built
-Characters,CHR_023,Temple student,Coruscant,32x40,"idle 4, walk 8 x 4 dirs",P1 Combat update,Not started,Not built
-Characters,CHR_024,Lower levels fixer,Coruscant,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
-Characters,CHR_025,Street vendor,Coruscant,48x48,"idle 6, talk 4",P1 Combat update,Not started,Not built
-Characters,CHR_026,Foundry foreman,Ferrowake,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
-Characters,CHR_027,Sleepless worker,Ferrowake,32x48,3 bodies x idle 6,P1 Combat update,Not started,Not built
-Characters,CHR_028,Smuggler bartender,Ferrowake,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
-Characters,CHR_029,Sith Empire envoy,Ferrowake,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
-Characters,CHR_030,Republic field scholar,Verdanth,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
-Characters,CHR_031,Verdanth hermit,Verdanth,32x48 and 128x128,"idle 4, talk 4, 4 expressions",P1 Combat update,Not started,Not built
-Characters,CHR_032,Crowd bodies,All,32x48,"idle 4, walk 8 x 4 dirs",P1 Combat update,Not started,Not built
-Characters,CHR_033,Archive droid,Coruscant,32x48,"idle 4, glide 6 x 4 dirs",P1 Combat update,Not started,Not built
-Characters,CHR_034,Protocol style droid,Coruscant,32x48,"idle 4, walk 8 x 4 dirs",P1 Combat update,Not started,Not built
-Characters,CHR_035,Utility droid,All,32x32,"idle 4, roll 6 x 4 dirs",P1 Combat update,Not started,Not built
-Characters,CHR_036,Forge worker droid,Ferrowake,48x48,"idle 4, walk 8 x 4 dirs",P1 Combat update,Not started,Not built
-Characters,CHR_037,"Companion, repair droid",All,32x32,"idle 4, walk 6 x 4 dirs",P2 Expansion,Not started,Not built
-Characters,CHR_038,"Companion, veteran mercenary",All,"32x48, 128x160, 128x128","map 16, battle 19, 4 expressions",P2 Expansion,Not started,Not built
-Characters,CHR_039,"Companion, Force sensitive exile",All,"32x48, 128x160, 128x128","map 16, battle 19, 4 expressions",P2 Expansion,Not started,Not built
-Characters,CHR_040,Sith Empire trooper,Ferrowake,"32x48 map, 128x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
-Characters,CHR_041,Sith acolyte,Coruscant,"32x48 map, 128x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
-Characters,CHR_042,Bounty hunter,Ferrowake,"32x48 map, 128x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
-Characters,CHR_043,Raider thug,Ferrowake,"32x48 map, 128x160 battle","map 16, battle 19, 3 swaps",P1 Combat update,Not started,Not built
-Characters,CHR_044,Rogue forge droid,Ferrowake,"48x48 map, 160x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
-Characters,CHR_045,Cultist of the Crown,Verdanth,"32x48 map, 128x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
-Characters,CHR_046,Shard wraith,Verdanth,"32x48 map, 128x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
-Characters,CHR_047,Root crawler,Verdanth,"48x48 map, 160x160 battle","map 16, battle 19",P1 Combat update,Not started,Not built
-Characters,CHR_048,Mist stalker,Verdanth,"48x32 map, 160x128 battle","map 16, battle 19",P1 Combat update,Not started,Not built
-Characters,CHR_049,Ancient sentinel,Verdanth,"48x64 map, 160x192 battle","map 16, battle 19",P1 Combat update,Not started,Not built
-Characters,CHR_050,"Boss, fallen Jedi champion",Coruscant,"48x64 map, 192x224 battle","map 16, battle 25",P1 Combat update,Not started,Not built
-Characters,CHR_051,"Boss, foundry core warden",Ferrowake,"64x96 map, 256x256 battle","map 16, battle 25",P1 Combat update,Not started,Not built
-Characters,CHR_052,"Boss, temple heart guardian",Verdanth,"64x96 map, 256x256 battle","map 16, battle 25",P1 Combat update,Not started,Not built
-Characters,CHR_053,"Boss, the Crown Wraith",All,"64x96 map, 256x288 battle","map 16, battle 30",P2 Expansion,Not started,Not built
-Characters,CHR_054,"Ambient life, Coruscant",Coruscant,16x16,4 frames each,P2 Expansion,Not started,Not built
-Characters,CHR_055,"Ambient life, Ferrowake",Ferrowake,16x16,4 frames each,P2 Expansion,Not started,Not built
-Characters,CHR_056,"Ambient life, Verdanth",Verdanth,16x16,4 frames each,P2 Expansion,Not started,Not built
-Ships,SHP_001,"Player ship, side view",All,256x128,idle 4 frames,P0 Current game,Not started,Not built
-Ships,SHP_002,"Player ship, top view",All,64x96,"1 sprite, 8 rotations",P0 Current game,Not started,Not built
-Ships,SHP_003,Landing and takeoff sequence,All,128x128,10 frames each way,P1 Combat update,Not started,Not built
-Ships,SHP_004,Ship interior map,All,20x14 tiles,1 map,P1 Combat update,Not started,Not built
-Ships,SHP_005,Ship interior tileset,All,32x32,about 60 tiles,P1 Combat update,Not started,Not built
-Ships,SHP_006,Cockpit and star chart table,All,256x128,6 frames,P1 Combat update,Not started,Not built
-Ships,SHP_007,Ship upgrade looks,All,256x128,3 variants,P2 Expansion,Not started,Not built
-Ships,SHP_008,Ship paint schemes,All,256x128,4 swaps,P2 Expansion,Not started,Not built
-Ships,SHP_009,Hyperspace tunnel loop,All,256x256,8 frames looping,P0 Current game,Not started,Not built
-Ships,SHP_010,Jump in and out flash,All,512x288,"12 departure, 6 arrival frames",P0 Current game,Not started,Not built
-Ships,SHP_011,Starfield parallax,All,512x512,"3 layers, tileable",P0 Current game,Not started,Not built
-Ships,SHP_012,"Orbit backdrop, Coruscant",Coruscant,512x512,"1 sprite, 6 light frames",P0 Current game,Not started,Not built
-Ships,SHP_013,"Orbit backdrop, Ferrowake",Ferrowake,512x512,"1 sprite, 6 glow frames",P0 Current game,Not started,Not built
-Ships,SHP_014,"Orbit backdrop, Verdanth",Verdanth,512x512,"1 sprite, 6 cloud frames",P0 Current game,Not started,Not built
-Ships,SHP_015,Republic cruiser,Coruscant,256x128,1 sprite,P1 Combat update,Not started,Not built
-Ships,SHP_016,Republic courier shuttle,Coruscant,96x48,1 sprite,P1 Combat update,Not started,Not built
-Ships,SHP_017,Sith Empire warship,All,256x128,1 sprite,P1 Combat update,Not started,Not built
-Ships,SHP_018,Smuggler freighters,All,128x64,3 variants,P1 Combat update,Not started,Not built
-Ships,SHP_019,Forge tug and cargo barge,Ferrowake,128x64,2 variants,P1 Combat update,Not started,Not built
-Ships,SHP_020,Pirate raider,All,128x64,1 sprite,P1 Combat update,Not started,Not built
-Ships,SHP_021,Civilian speeders,Coruscant,24x12,6 types x 3 colors,P0 Current game,Not started,SVG placeholder
-Ships,SHP_022,Taxi and patrol speeders,Coruscant,24x12,2 types x 4 frames,P1 Combat update,Not started,Not built
-Ships,SHP_023,Heavy cargo hauler,Coruscant,64x24,1 sprite,P1 Combat update,Not started,Not built
-Ships,SHP_024,Orbital dock station,All,512x256,"1 sprite, 8 light frames",P2 Expansion,Not started,Not built
-Ships,SHP_025,Space combat player ship,All,64x64,8 rotations,P2 Expansion,Not started,Not built
-Ships,SHP_026,Space combat enemy fighters,All,48x48,3 types x 8 rotations,P2 Expansion,Not started,Not built
-Ships,SHP_027,Space combat projectiles and explosions,All,16x16 to 96x96,4 types,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_001,Lightsaber hilts,All,"32x32 icon, 8x24 in hand",5 designs,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_002,Lightsaber blade colors,All,8x48,6 swaps,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_003,Lightsaber ignition and hum,All,16x64,"6 ignite, 4 idle frames",P1 Combat update,Not started,Not built
-Weapons and Gear,GER_004,Vibroblades,All,32x32,3 designs x 2,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_005,Force pike and staff,All,32x32,2 designs,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_006,Training sword,Coruscant,32x32,1 sprite,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_007,Relic blade,Verdanth,32x32,"1 sprite, 6 glow frames",P2 Expansion,Not started,Not built
-Weapons and Gear,GER_008,Sidearm blaster,All,32x32,2 states,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_009,Heavy pistol and hold out blaster,All,32x32,2 designs,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_010,Blaster rifle and carbine,All,32x32,3 designs,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_011,Sniper rifle,All,32x32,1 sprite,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_012,Scatter gun,All,32x32,1 sprite,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_013,Bolt caster,All,32x32,1 sprite,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_014,Thermal detonator and grenades,All,32x32,4 types,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_015,Stun baton,All,32x32,"1 sprite, 4 glow frames",P2 Expansion,Not started,Not built
-Weapons and Gear,GER_016,"Worn layer, tunic and vest",Player,32x48,all body frames,P0 Current game,Not started,SVG placeholder
-Weapons and Gear,GER_017,"Worn layer, trousers and boots",Player,32x48,all body frames,P0 Current game,Not started,SVG placeholder
-Weapons and Gear,GER_018,"Worn layer, belt and holster",Player,32x48,all body frames,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_019,"Worn layer, traveler cloak",Player,32x48,all body frames x 2,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_020,"Worn layer, smuggler jacket",Player,32x48,all body frames,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_021,"Worn layer, Republic officer uniform",Player,32x48,all body frames,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_022,"Worn layer, Jedi style robes",Player,32x48,all body frames,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_023,"Worn layer, Sith style robes",Player,32x48,all body frames,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_024,"Worn layer, padded armor",Player,32x48,all body frames,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_025,"Worn layer, heavy plate armor",Player,32x48,all body frames,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_026,"Worn layer, helmets and masks",Player,32x48,4 designs x all body frames,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_027,"Worn layer, goggles and visor",Player,32x48,all body frames,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_028,"Worn layer, gloves and bracers",Player,32x48,all body frames,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_029,"Worn layer, backpack and satchel",Player,32x48,all body frames,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_030,"Worn layer, energy shield belt",Player,32x48,"all body frames, 4 glow frames",P2 Expansion,Not started,Not built
-Weapons and Gear,GER_031,Medpac,All,32x32,3 icons,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_032,Stim injector,All,32x32,2 icons,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_033,Field rations,All,32x32,1 icon,P0 Current game,Not started,Not built
-Weapons and Gear,GER_034,Repair kit and energy cell,All,32x32,2 icons,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_035,Security spike and slicing kit,All,32x32,2 icons,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_036,Comlink,All,32x32,1 icon,P0 Current game,Not started,Not built
-Weapons and Gear,GER_037,Datapad and datachips,All,32x32,2 icons,P0 Current game,Not started,Not built
-Weapons and Gear,GER_038,Holocrons,All,32x32,"2 designs, 4 glow frames",P2 Expansion,Not started,Not built
-Weapons and Gear,GER_039,Access passes and keys,All,32x32,3 icons,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_040,Kyber crystals and raw ore,All,32x32,6 colors,P2 Expansion,Not started,Not built
-Weapons and Gear,GER_041,"Crown shard 1, Temple archive",Coruscant,"32x32, 64x64, 128x128",idle glow 6 frames,P0 Current game,Not started,SVG placeholder
-Weapons and Gear,GER_042,"Crown shard 2, foundry",Ferrowake,"32x32, 64x64, 128x128",idle glow 6 frames,P0 Current game,Not started,SVG placeholder
-Weapons and Gear,GER_043,"Crown shard 3, temple heart",Verdanth,"32x32, 64x64, 128x128",idle glow 6 frames,P0 Current game,Not started,SVG placeholder
-Weapons and Gear,GER_044,"Sundered Crown, assembled",All,128x128,4 states,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_045,Credit chip and stack,All,32x32,2 sprites,P0 Current game,Not started,Not built
-Weapons and Gear,GER_046,Loot containers,All,32x32,4 types x 6 frames,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_047,Loot bag drop,All,32x32,4 frames,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_048,Item rarity frames,All,32x32,5 frames,P1 Combat update,Not started,Not built
-Weapons and Gear,GER_049,"Item icons, full set",All,32x32 and 64x64,about 40 icons,P0 Current game,Not started,Not built
-UI and Menus,UI_001,Game logo,All,1024x256,"1 logo, 1 glow variant",P1 Combat update,Not started,Not built
-UI and Menus,UI_002,Title screen key art,All,1920x1080,1 illustration,P1 Combat update,Not started,Not built
-UI and Menus,UI_003,Pixel fonts,All,font files,3 fonts,P0 Current game,Not started,CSS placeholder
-UI and Menus,UI_004,Window frames,All,48x48,3 themes,P0 Current game,Not started,CSS placeholder
-UI and Menus,UI_005,Buttons,All,3 sizes,4 states,P0 Current game,Not started,CSS placeholder
-UI and Menus,UI_006,Header bar,All,1024x48,3 themes,P0 Current game,Not started,CSS placeholder
-UI and Menus,UI_007,Alignment panel,All,256x48,marker 4 frames,P0 Current game,Not started,CSS placeholder
-UI and Menus,UI_008,Faction emblems,All,32x32,3 emblems,P0 Current game,Not started,CSS placeholder
-UI and Menus,UI_009,Dialogue box,All,nine slice,"3 themes, arrow 4 frames",P0 Current game,Not started,CSS placeholder
-UI and Menus,UI_010,Portrait frames,All,144x144,2 sides x 3 themes,P0 Current game,Not started,Not built
-UI and Menus,UI_011,Dialogue choice tags,All,16x16,6 icons,P0 Current game,Not started,Not built
-UI and Menus,UI_012,Travel manifest,All,160x200,3 cards x 3 states,P0 Current game,Not started,CSS placeholder
-UI and Menus,UI_013,Galaxy map,All,1024x768,"1 screen, 8 route frames",P1 Combat update,Not started,Not built
-UI and Menus,UI_014,Planet icons,All,64x64,9 icons,P1 Combat update,Not started,Not built
-UI and Menus,UI_015,Inventory grid,All,32x32 slot,4 states,P1 Combat update,Not started,CSS placeholder
-UI and Menus,UI_016,Equipment screen,All,512x384,"1 screen, 10 slot icons",P1 Combat update,Not started,Not built
-UI and Menus,UI_017,Item tooltip,All,nine slice,5 tints,P1 Combat update,Not started,Not built
-UI and Menus,UI_018,Skill icons,All,16x16,6 icons,P1 Combat update,Not started,Not built
-UI and Menus,UI_019,Skill tree nodes,All,32x32,3 states,P2 Expansion,Not started,Not built
-UI and Menus,UI_020,Quest journal,All,512x384,"1 screen, 6 icons",P1 Combat update,Not started,Not built
-UI and Menus,UI_021,Message log frame,All,nine slice,6 icons,P0 Current game,Not started,CSS placeholder
-UI and Menus,UI_022,Notification toast,All,256x32,3 styles,P0 Current game,Not started,Not built
-UI and Menus,UI_023,Interaction prompt,All,16x16,3 icons x 4 frames,P0 Current game,Not started,Not built
-UI and Menus,UI_024,Map markers,All,16x16,4 icons,P1 Combat update,Not started,Not built
-UI and Menus,UI_025,Minimap,All,128x128,1 frame,P2 Expansion,Not started,Not built
-UI and Menus,UI_026,Cursors,All,32x32,5 cursors,P1 Combat update,Not started,Not built
-UI and Menus,UI_027,Input glyphs,All,16x16,about 20 glyphs,P1 Combat update,Not started,Not built
-UI and Menus,UI_028,Combat turn order bar,All,512x64,"1 bar, 4 states",P1 Combat update,Not started,Not built
-UI and Menus,UI_029,Combat action icons,All,24x24,6 icons x 3 states,P1 Combat update,Not started,Not built
-UI and Menus,UI_030,Combat health and shield bars,All,96x12,2 types,P1 Combat update,Not started,Not built
-UI and Menus,UI_031,Damage numbers,All,8x12 per glyph,4 styles,P1 Combat update,Not started,Not built
-UI and Menus,UI_032,Status effect icons,All,16x16,8 icons,P1 Combat update,Not started,Not built
-UI and Menus,UI_033,Target reticle,All,48x48,6 frames,P1 Combat update,Not started,Not built
-UI and Menus,UI_034,"Victory, defeat and loot screens",All,512x288,3 screens,P1 Combat update,Not started,Not built
-UI and Menus,UI_035,Pause and settings menu,All,384x384,1 screen,P1 Combat update,Not started,Not built
-UI and Menus,UI_036,Save and load screen,All,384x96,3 slots,P1 Combat update,Not started,Not built
-UI and Menus,UI_037,Game over screen,All,1024x576,1 screen,P1 Combat update,Not started,Not built
-UI and Menus,UI_038,Loading screen,All,256x64,8 spinner frames,P2 Expansion,Not started,Not built
-UI and Menus,UI_039,Credits screen,All,1024x576,1 screen,P2 Expansion,Not started,Not built
-UI and Menus,UI_040,Tutorial hint bubbles,All,nine slice,3 hints,P1 Combat update,Not started,Not built
-UI and Menus,UI_041,Planet title card,All,1024x256,3 cards x 12 frames,P1 Combat update,Not started,Not built
-UI and Menus,UI_042,Favicon and app icon,All,32x32 and 512x512,2 sizes,P1 Combat update,Not started,Not built
-UI and Menus,UI_043,Social preview and store banner,All,1200x630,1 banner,P2 Expansion,Not started,Not built
-UI and Menus,UI_044,Screenshot frame,All,1920x1080,1 template,P2 Expansion,Not started,Not built
-FX and Animation,FX_001,"Ambient, speeder traffic",Coruscant,64x16,6 frames looping,P0 Current game,Not started,CSS placeholder
-FX and Animation,FX_002,"Ambient, forge embers",Ferrowake,8x8,4 sizes x 4 frames,P0 Current game,Not started,CSS placeholder
-FX and Animation,FX_003,"Ambient, jungle mist",Verdanth,128x64,"tileable, 2 layers",P0 Current game,Not started,CSS placeholder
-FX and Animation,FX_004,"Ambient, falling ash",Ferrowake,8x8,4 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_005,"Ambient, spore motes",Verdanth,8x8,6 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_006,"Ambient, rain",Verdanth,32x32,6 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_007,"Ambient, steam vents",Coruscant,16x32,8 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_008,"Ambient, dust motes in sunbeams",Coruscant,64x128,6 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_009,"Ambient, holo flicker",All,32x32,4 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_010,"Ambient, neon sign buzz",Coruscant,32x16,4 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_011,"Ambient, lava glow pulse",Ferrowake,32x32,6 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_012,"Ambient, fireflies and bugs",Verdanth,8x8,6 frames,P2 Expansion,Not started,Not built
-FX and Animation,FX_013,Day and night tint,All,full screen,4 tints x 3 planets,P2 Expansion,Not started,Not built
-FX and Animation,FX_014,Vignette and light cones,All,full screen,3 overlays,P1 Combat update,Not started,Not built
-FX and Animation,FX_015,Screen shake and flash presets,All,full screen,3 presets,P1 Combat update,Not started,Not built
-FX and Animation,FX_016,"Idle, sway and blink",All,32x48,4 to 6 frames each,P0 Current game,Not started,CSS placeholder
-FX and Animation,FX_017,"Idle, Warden tail flick",Ferrowake,32x48,6 frames,P0 Current game,Not started,CSS placeholder
-FX and Animation,FX_018,Player walk dust,All,16x16,4 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_019,Footstep splash,Verdanth,16x16,4 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_020,Interact highlight,All,32x32,6 frames,P0 Current game,Not started,CSS placeholder
-FX and Animation,FX_021,Shard pickup burst,All,96x96,12 frames,P0 Current game,Not started,Not built
-FX and Animation,FX_022,Shard glow aura,All,64x64,3 colors x 6 frames,P0 Current game,Not started,Not built
-FX and Animation,FX_023,Alignment shift flash,All,full screen,"2 overlays, 8 frames",P0 Current game,Not started,Not built
-FX and Animation,FX_024,Credits gain sparkle,All,32x32,6 frames,P0 Current game,Not started,Not built
-FX and Animation,FX_025,Blaster bolt,All,16x8,3 colors x 4 parts,P1 Combat update,Not started,Not built
-FX and Animation,FX_026,Lightsaber swing arcs,All,64x64,6 colors x 6 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_027,Lightsaber clash,All,48x48,6 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_028,Force push,All,96x96,8 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_029,Force pull,All,96x96,8 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_030,Force lightning style power,All,128x64,8 frames,P2 Expansion,Not started,Not built
-FX and Animation,FX_031,Force heal,All,64x96,8 frames,P2 Expansion,Not started,Not built
-FX and Animation,FX_032,Mind influence,All,64x64,8 frames,P2 Expansion,Not started,Not built
-FX and Animation,FX_033,Force barrier,All,96x96,8 frames,P2 Expansion,Not started,Not built
-FX and Animation,FX_034,Explosions,All,32x32 to 96x96,3 sizes x 10 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_035,Hit sparks and impact marks,All,16x16,3 types x 4 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_036,Stun and ion effects,All,32x32,6 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_037,Smoke grenade cloud,All,64x64,8 frames,P2 Expansion,Not started,Not built
-FX and Animation,FX_038,Death and defeat dissolve,All,32x48,8 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_039,Level up burst,All,96x96,10 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_040,Door open and close,All,32x32,3 styles x 6 frames,P1 Combat update,Not started,Not built
-FX and Animation,FX_041,Hyperspace streaks,All,full screen,8 frames looping,P0 Current game,Not started,Not built
-FX and Animation,FX_042,Planet arrival transition,All,full screen,3 transitions x 12 frames,P0 Current game,Not started,Not built
-FX and Animation,FX_043,Scene fade and iris wipes,All,full screen,2 transitions,P1 Combat update,Not started,Not built
-FX and Animation,FX_044,Dialogue text effects,All,code plus overlay,3 effects,P1 Combat update,Not started,Not built
-FX and Animation,FX_045,Crown assembly cinematic,All,full screen,30 frames,P2 Expansion,Not started,Not built
-Audio,AUD_001,"Music, title theme",All,2 to 3 min loop,1 track,P1 Combat update,Not started,Not built
-Audio,AUD_002,"Music, Coruscant exploration",Coruscant,2 to 4 min loop,1 track,P0 Current game,Not started,Not built
-Audio,AUD_003,"Music, Ferrowake exploration",Ferrowake,2 to 4 min loop,1 track,P0 Current game,Not started,Not built
-Audio,AUD_004,"Music, Verdanth exploration",Verdanth,2 to 4 min loop,1 track,P0 Current game,Not started,Not built
-Audio,AUD_005,"Music, hyperspace travel",All,1 min loop,1 track,P0 Current game,Not started,Not built
-Audio,AUD_006,"Music, tense dialogue",All,1 to 2 min loop,1 track,P1 Combat update,Not started,Not built
-Audio,AUD_007,"Music, standard combat",All,2 min loop,1 track,P1 Combat update,Not started,Not built
-Audio,AUD_008,"Music, boss combat",All,2 min loop,4 tracks,P1 Combat update,Not started,Not built
-Audio,AUD_009,"Music, victory and defeat stingers",All,5 to 10 sec,2 stingers,P1 Combat update,Not started,Not built
-Audio,AUD_010,"Music, light and dark alignment themes",All,1 min loop,2 layers,P2 Expansion,Not started,Not built
-Audio,AUD_011,"Music, Crown climax",All,3 min,1 track,P2 Expansion,Not started,Not built
-Audio,AUD_012,Ambience beds,All,30 sec loops,5 loops,P0 Current game,Not started,Not built
-Audio,AUD_013,Footsteps by surface,All,short,6 surfaces x 4 variants,P0 Current game,Not started,Not built
-Audio,AUD_014,UI sounds,All,short,8 sounds,P0 Current game,Not started,Not built
-Audio,AUD_015,Dialogue blips,All,short,6 blip sets,P1 Combat update,Not started,Not built
-Audio,AUD_016,Shard sounds,All,short,3 sets,P0 Current game,Not started,Not built
-Audio,AUD_017,Alignment shift stingers,All,1 to 2 sec,2 stingers,P0 Current game,Not started,Not built
-Audio,AUD_018,Ship sounds,All,short to medium,5 sounds,P0 Current game,Not started,Not built
-Audio,AUD_019,Door and machinery sounds,All,short,8 sounds,P1 Combat update,Not started,Not built
-Audio,AUD_020,Lightsaber sounds,All,short,5 sounds,P1 Combat update,Not started,Not built
-Audio,AUD_021,Blaster sounds,All,short,about 10 sounds,P1 Combat update,Not started,Not built
-Audio,AUD_022,Force power sounds,All,short,5 sounds,P1 Combat update,Not started,Not built
-Audio,AUD_023,Creature and droid sounds,All,short,about 12 sounds,P1 Combat update,Not started,Not built
-Audio,AUD_024,Combat hits and deaths,All,short,about 8 sounds,P1 Combat update,Not started,Not built
-Audio,AUD_025,Loot and credits sounds,All,short,4 sounds,P1 Combat update,Not started,Not built
-Audio,AUD_026,Level up and quest complete,All,2 to 3 sec,2 stingers,P1 Combat update,Not started,Not built
+Category,ID,Asset,Scope,Size,Frames,Priority,Status,In code today,Used in
+Environment,ENV_001,"Floor tiles, Coruscant city metal and stone",Coruscant,32x32,"8 variants, seamless",P0 Current game,Not started,CSS placeholder,"spaceport, market, apartments, plaza, commercial, speeder1 and 23 more"
+Environment,ENV_002,"Floor edge shadow and trim pieces, Coruscant city metal and stone",Coruscant,32x32,8 pieces,P0 Current game,Not started,Not built,"spaceport, market, apartments, plaza, commercial, speeder1 and 23 more"
+Environment,ENV_003,"Wall autotile, Coruscant city metal and stone",Coruscant,32x32,47 tile set,P0 Current game,Not started,CSS placeholder,"spaceport, market, apartments, plaza, commercial, speeder1 and 23 more"
+Environment,ENV_004,"Door tile states, Coruscant city metal and stone",Coruscant,32x32 to 32x48,"closed, opening, open",P0 Current game,Not started,CSS placeholder,"spaceport, market, apartments, plaza, commercial, speeder1 and 23 more"
+Environment,ENV_005,"Floor tiles, Ferrowake industrial and Bador forge",Kuat and Bador,32x32,"8 variants, seamless",P1 Combat update,Not started,CSS placeholder,"outer_foundry, kuat_private_suites, kdy_landing_bay, kdy_briefing_area, kdy_lounge_market, bador_main_base and 5 more"
+Environment,ENV_006,"Floor edge shadow and trim pieces, Ferrowake industrial and Bador forge",Kuat and Bador,32x32,8 pieces,P1 Combat update,Not started,Not built,"outer_foundry, kuat_private_suites, kdy_landing_bay, kdy_briefing_area, kdy_lounge_market, bador_main_base and 5 more"
+Environment,ENV_007,"Wall autotile, Ferrowake industrial and Bador forge",Kuat and Bador,32x32,47 tile set,P1 Combat update,Not started,CSS placeholder,"outer_foundry, kuat_private_suites, kdy_landing_bay, kdy_briefing_area, kdy_lounge_market, bador_main_base and 5 more"
+Environment,ENV_008,"Door tile states, Ferrowake industrial and Bador forge",Kuat and Bador,32x32 to 32x48,"closed, opening, open",P1 Combat update,Not started,CSS placeholder,"outer_foundry, kuat_private_suites, kdy_landing_bay, kdy_briefing_area, kdy_lounge_market, bador_main_base and 5 more"
+Environment,ENV_009,"Floor tiles, Verdanth ruin and cavern",Kuat and Bador,32x32,"8 variants, seamless",P1 Combat update,Not started,CSS placeholder,"sunken_temples, deep_caverns"
+Environment,ENV_010,"Floor edge shadow and trim pieces, Verdanth ruin and cavern",Kuat and Bador,32x32,8 pieces,P1 Combat update,Not started,Not built,"sunken_temples, deep_caverns"
+Environment,ENV_011,"Wall autotile, Verdanth ruin and cavern",Kuat and Bador,32x32,47 tile set,P1 Combat update,Not started,CSS placeholder,"sunken_temples, deep_caverns"
+Environment,ENV_012,"Door tile states, Verdanth ruin and cavern",Kuat and Bador,32x32 to 32x48,"closed, opening, open",P1 Combat update,Not started,CSS placeholder,"sunken_temples, deep_caverns"
+Environment,ENV_013,"Floor tiles, Kuati noble alabaster and gold",Kuat and Bador,32x32,"8 variants, seamless",P1 Combat update,Not started,CSS placeholder,bador_hq_interior
+Environment,ENV_014,"Floor edge shadow and trim pieces, Kuati noble alabaster and gold",Kuat and Bador,32x32,8 pieces,P1 Combat update,Not started,Not built,bador_hq_interior
+Environment,ENV_015,"Wall autotile, Kuati noble alabaster and gold",Kuat and Bador,32x32,47 tile set,P1 Combat update,Not started,CSS placeholder,bador_hq_interior
+Environment,ENV_016,"Door tile states, Kuati noble alabaster and gold",Kuat and Bador,32x32 to 32x48,"closed, opening, open",P1 Combat update,Not started,CSS placeholder,bador_hq_interior
+Environment,ENV_017,"Special tile type, ship_hull",All,32x32,autotile 16,P1 Combat update,Not started,CSS placeholder,Solid footprint under ship sprites
+Environment,ENV_018,"Special tile type, ship_ramp",All,32x32,4 pieces,P1 Combat update,Not started,CSS placeholder,Ship boarding ramp
+Environment,ENV_019,"Special tile type, lava",All,32x32,8 frames,P1 Combat update,Not started,CSS placeholder,Slag and lava hazard
+Environment,ENV_020,"Special tile type, water",All,32x32,"8 frames, 16 edge pieces",P1 Combat update,Not started,CSS placeholder,Water and coolant
+Environment,ENV_021,"Floor decor, archive",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_022,"Floor decor, banner",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_023,"Floor decor, barrel",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_024,"Floor decor, brazier",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_025,"Floor decor, cable bundle",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_026,"Floor decor, cargo crate",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_027,"Floor decor, crate",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_028,"Floor decor, girder",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_029,"Floor decor, hazard stripe",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_030,"Floor decor, lamp",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_031,"Floor decor, moss",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_032,"Floor decor, neon",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_033,"Floor decor, neon sign",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_034,"Floor decor, panel",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_035,"Floor decor, pillar",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_036,"Floor decor, pipe",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_037,"Floor decor, plant",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_038,"Floor decor, root",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_039,"Floor decor, rubble",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_040,"Floor decor, scan arch",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_041,"Floor decor, slag",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_042,"Floor decor, vent",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_043,"Floor decor, warning beacon",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_044,"Prop, console","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"49 placements in apartments, bador_manufacturing, city_outskirts_bador, cooling_ducts, csf_academy and 21 more"
+Environment,ENV_045,"Prop, crate stack","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"26 placements in bador_main_base, bador_manufacturing, city_outskirts_bador, deep_caverns, drainage_pipes and 10 more"
+Environment,ENV_046,"Prop, airtaxi",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"23 placements in catwalk_underdeck, cooling_ducts, csf_academy, drainage_pipes, extraction_vault and 18 more"
+Environment,ENV_047,"Prop, board","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"20 placements in bador_manufacturing, csf_academy, deep_caverns, extraction_vault, fueling_depot and 8 more"
+Environment,ENV_048,"Prop, datapad table","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"10 placements in bador_main_base, csf_academy, deep_caverns, freight_hub, level_1313_subvault and 4 more"
+Environment,ENV_049,"Prop, kdy barricade",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"10 placements in city_outskirts_bador, deep_caverns, outpost_7"
+Environment,ENV_050,"Prop, archive cabinet","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"8 placements in bador_manufacturing, deep_caverns, senate_district, zora_iv_wreckage"
+Environment,ENV_051,"Prop, kiosk","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"8 placements in kdy_lounge_market, level_1313_subvault, senate_district, sky_customs, sky_market and 2 more"
+Environment,ENV_052,"Prop, server stack","Coruscant, Kuat",64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"8 placements in bador_manufacturing, deep_caverns, kdy_briefing_area, level_1313_subvault, senate_district and 2 more"
+Environment,ENV_053,"Prop, shanty hovel",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,8 placements in city_outskirts_bador
+Environment,ENV_054,"Prop, cav spore pod",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,7 placements in deep_caverns
+Environment,ENV_055,"Prop, drum array","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"7 placements in bador_main_base, bador_manufacturing, deep_caverns, fueling_depot, kdy_landing_bay and 1 more"
+Environment,ENV_056,"Prop, repulsor barricade",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"7 placements in city_outskirts_bador, outpost_7"
+Environment,ENV_057,"Prop, valve wheel",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"7 placements in bador_manufacturing, engine_wastes"
+Environment,ENV_058,"Prop, workbench","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"7 placements in bador_main_base, bador_manufacturing, speeder2, undercity_outskirts"
+Environment,ENV_059,"Backdrop, basalt vista",Kuat,768x160 (24x5 tiles),"1 sprite, tileable or layered",P0 Current game,Not started,SVG set piece,"6 placements in city_outskirts_bador, engine_wastes, outpost_7"
+Environment,ENV_060,"Prop, booth",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"6 placements in heat_sink_slums, senatorial_lounges, sky_customs, sky_market"
+Environment,ENV_061,"Prop, cargo container","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"6 placements in bador_main_base, bador_manufacturing, deep_caverns, speeder2, zora_iv_wreckage"
+Environment,ENV_062,"Prop, catwalk post",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"6 placements in city_outskirts_bador, deep_caverns, outpost_7, zora_iv_wreckage"
+Environment,ENV_063,"Prop, cav guardian chassis",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,6 placements in deep_caverns
+Environment,ENV_064,"Prop, facility sign",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"6 placements in bador_main_base, bador_manufacturing"
+Environment,ENV_065,"Prop, kuati banner",Kuat,64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,6 placements in bador_hq_interior
+Environment,ENV_066,"Prop, sanctum holo",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"6 placements in bador_hq_interior, city_outskirts_bador, outpost_7, zora_iv_wreckage"
+Environment,ENV_067,"Prop, scrap bin","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"6 placements in bador_main_base, bador_manufacturing, deep_caverns, kdy_landing_bay, market"
+Environment,ENV_068,"Backdrop, skyline vista",Coruscant,1216x160 (38x5 tiles),"1 sprite, tileable or layered",P0 Current game,Not started,SVG set piece,"6 placements in penthouse, senatorial_lounges"
+Environment,ENV_069,"Prop, wall marks",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"6 placements in catwalk_underdeck, drainage_pipes, plaza, shadow_town, slicer_alleyway"
+Environment,ENV_070,"Backdrop, bvista 20x5",Kuat,640x160 (20x5 tiles),"1 sprite, tileable or layered",P1 Combat update,Not started,SVG set piece,"5 placements in bador_main_base, kdy_lounge_market, kuat_private_suites"
+Environment,ENV_071,"Prop, cav stalactite",Kuat,64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,5 placements in deep_caverns
+Environment,ENV_072,"Prop, comm relay","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"5 placements in bador_main_base, kdy_briefing_area, sky_market, syndicate_command, the_works"
+Environment,ENV_073,"Prop, conversation pit",Coruscant,128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"5 placements in penthouse, senatorial_lounges"
+Environment,ENV_074,"Prop, guard post","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"5 placements in bador_main_base, bador_manufacturing, senate_district, slicer_alleyway"
+Environment,ENV_075,"Prop, junction box","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"5 placements in bador_manufacturing, catwalk_underdeck, drainage_pipes, mag_rail_corridor, sky_market"
+Environment,ENV_076,"Prop, piston tower",Kuat,96x160 (3x5 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"5 placements in bador_manufacturing, engine_wastes"
+Environment,ENV_077,"Prop, steam vent pipe",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"5 placements in bador_manufacturing, engine_wastes"
+Environment,ENV_078,"Prop, access hatch",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"4 placements in cooling_ducts, level_1313_subvault, senate_district, shadow_town"
+Environment,ENV_079,"Prop, art pedestal","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"4 placements in kuat_private_suites, penthouse"
+Environment,ENV_080,"Prop, auto turret",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"4 placements in city_outskirts_bador, deep_caverns"
+Environment,ENV_081,"Prop, brass register",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,4 placements in senatorial_lounges
+Environment,ENV_082,"Prop, burning wreck",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,4 placements in city_outskirts_bador
+Environment,ENV_083,"Prop, container stack","Coruscant, Kuat",128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"4 placements in bador_manufacturing, deep_caverns, kdy_landing_bay, mag_rail_corridor"
+Environment,ENV_084,"Prop, landing beacon","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"4 placements in bador_main_base, kdy_landing_bay, sky_market"
+Environment,ENV_085,"Prop, leaking pipe","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"4 placements in bador_manufacturing, cooling_ducts, deep_caverns, the_works"
+Environment,ENV_086,"Prop, mfg conveyor",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,4 placements in bador_manufacturing
+Environment,ENV_087,"Prop, model case","Coruscant, Kuat",128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"4 placements in kuat_private_suites, penthouse, senatorial_lounges"
+Environment,ENV_088,"Prop, monitor wall","Coruscant, Kuat",128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"4 placements in bador_main_base, bador_manufacturing, kdy_briefing_area, penthouse"
+Environment,ENV_089,"Prop, news column",Coruscant,64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,4 placements in senatorial_lounges
+Environment,ENV_090,"Prop, pressure valve",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"4 placements in spice_refining_vaults, the_works"
+Environment,ENV_091,"Backdrop, repulsor chandelier","Coruscant, Kuat",128x128 (4x4 tiles),"1 sprite, tileable or layered",P1 Combat update,Not started,SVG set piece,"4 placements in kuat_private_suites, senatorial_lounges"
+Environment,ENV_092,"Prop, sabacc table","Coruscant, Kuat",96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"4 placements in heat_sink_slums, kdy_lounge_market, senatorial_lounges"
+Environment,ENV_093,"Prop, steam grate",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,4 placements in outpost_7
+Environment,ENV_094,"Prop, terrarium","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"4 placements in kuat_private_suites, senatorial_lounges"
+Environment,ENV_095,"Prop, vendor stall","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"4 placements in kdy_lounge_market, sky_customs, sky_market"
+Environment,ENV_096,"Prop, apt door",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"3 placements in apartments, commercial"
+Environment,ENV_097,"Prop, bacta pod",Kuat,64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_main_base, city_outskirts_bador"
+Environment,ENV_098,"Prop, cav crystal pylon",Kuat,64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,3 placements in deep_caverns
+Environment,ENV_099,"Prop, cav survey beacon",Kuat,64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,3 placements in deep_caverns
+Environment,ENV_100,"Prop, decanter pedestal",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"3 placements in penthouse, senatorial_lounges"
+Environment,ENV_101,"Prop, eweb turret",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in deep_caverns, outpost_7"
+Environment,ENV_102,"Prop, hab block","Coruscant, Kuat",128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_main_base, heat_sink_slums"
+Environment,ENV_103,"Prop, holo table",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in kdy_briefing_area, kuat_private_suites, zora_iv_wreckage"
+Environment,ENV_104,"Prop, kyber cluster","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in deep_caverns, level_1313_subvault"
+Environment,ENV_105,"Prop, maglev crane",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_manufacturing, deep_caverns, zora_iv_wreckage"
+Environment,ENV_106,"Prop, medic crate","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"3 placements in bador_main_base, bador_manufacturing, shadow_town"
+Environment,ENV_107,"Prop, power tap","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_manufacturing, catwalk_underdeck, senatorial_lounges"
+Environment,ENV_108,"Prop, rebreather rack",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_hq_interior, outpost_7, zora_iv_wreckage"
+Environment,ENV_109,"Prop, robotics bench",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_main_base, engine_wastes, zora_iv_wreckage"
+Environment,ENV_110,"Prop, scanner arch","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_manufacturing, mag_rail_corridor, sky_customs"
+Environment,ENV_111,"Prop, scout walker",Kuat,128x128 (4x4 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in city_outskirts_bador, outpost_7"
+Environment,ENV_112,"Prop, security gate","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_manufacturing, freight_hub, level_1313_subvault"
+Environment,ENV_113,"Prop, sentinel droid",Kuat,64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in deep_caverns, zora_iv_wreckage"
+Environment,ENV_114,"Prop, steam vent","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"3 placements in bador_manufacturing, sky_market"
+Environment,ENV_115,"Prop, survey marker","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in deep_caverns, level_1313_subvault"
+Environment,ENV_116,"Prop, tactical table",Coruscant,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"3 placements in csf_academy, penthouse"
+Environment,ENV_117,"Prop, terminal",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in kdy_briefing_area, kuat_private_suites"
+Environment,ENV_118,"Prop, terminal bank",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_hq_interior, kdy_briefing_area"
+Environment,ENV_119,"Prop, vectis",Kuat,64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,3 placements in kdy_landing_bay
+Environment,ENV_120,"Prop, wall art","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"3 placements in kuat_private_suites, penthouse"
+Environment,ENV_121,"Prop, weapon rack","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"3 placements in bador_main_base, shadow_town, syndicate_command"
+Environment,ENV_122,"Prop, armory locker",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_main_base, kdy_briefing_area"
+Environment,ENV_123,"Prop, boiler hull",Kuat,128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_manufacturing, engine_wastes"
+Environment,ENV_124,"Prop, brig cell",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in outpost_7
+Environment,ENV_125,"Backdrop, bvista 24x5",Kuat,768x160 (24x5 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,2 placements in zora_iv_wreckage
+Environment,ENV_126,"Prop, capacitor bank",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in engine_wastes
+Environment,ENV_127,"Prop, cargo lift","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_manufacturing, extraction_vault"
+Environment,ENV_128,"Prop, catwalk junction","Coruscant, Kuat",96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"2 placements in bador_manufacturing, sky_market"
+Environment,ENV_129,"Backdrop, cav gate shutter",Kuat,64x128 (2x4 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,2 placements in deep_caverns
+Environment,ENV_130,"Prop, cav mining rig",Kuat,128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in deep_caverns
+Environment,ENV_131,"Prop, command board",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_main_base, city_outskirts_bador"
+Environment,ENV_132,"Prop, crane arm","Coruscant, Kuat",128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"2 placements in bador_manufacturing, sky_market"
+Environment,ENV_133,"Prop, field desk",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_manufacturing, outpost_7"
+Environment,ENV_134,"Prop, floor grate","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"2 placements in bador_manufacturing, sky_market"
+Environment,ENV_135,"Prop, fuel conduit",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in city_outskirts_bador
+Environment,ENV_136,"Prop, fuel diag terminal",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_main_base, engine_wastes"
+Environment,ENV_137,"Prop, fusion lever",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in outpost_7
+Environment,ENV_138,"Prop, garden planter",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,2 placements in penthouse
+Environment,ENV_139,"Prop, governor socket",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in engine_wastes
+Environment,ENV_140,"Prop, holo fountain",Coruscant,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in senatorial_lounges
+Environment,ENV_141,"Prop, holo projector",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in kdy_briefing_area, zora_iv_wreckage"
+Environment,ENV_142,"Prop, kuati terminal",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in bador_main_base
+Environment,ENV_143,"Prop, landspeeder depot",Kuat,160x96 (5x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in city_outskirts_bador
+Environment,ENV_144,"Backdrop, lounge rug","Coruscant, Kuat",160x96 (5x3 tiles),"1 sprite, tileable or layered",P0 Current game,Not started,SVG set piece,"2 placements in kuat_private_suites, penthouse"
+Environment,ENV_145,"Prop, macro binocular",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in senatorial_lounges
+Environment,ENV_146,"Prop, mfg cradle",Kuat,160x128 (5x4 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in bador_manufacturing
+Environment,ENV_147,"Prop, obsidian bar",Coruscant,192x64 (6x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"2 placements in penthouse, senatorial_lounges"
+Environment,ENV_148,"Prop, panoramic viewport",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_hq_interior, kuat_private_suites"
+Environment,ENV_149,"Prop, pit gate",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"2 placements in shadow_town, spice_refining_vaults"
+Environment,ENV_150,"Prop, secure locker",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_hq_interior, kdy_briefing_area"
+Environment,ENV_151,"Prop, shopfront",Coruscant,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in commercial
+Environment,ENV_152,"Prop, sign array",Coruscant,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"2 placements in heat_sink_slums, sky_market"
+Environment,ENV_153,"Prop, skyline",Coruscant,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,2 placements in sky_market
+Environment,ENV_154,"Prop, speeder bay",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in mag_rail_corridor, senatorial_lounges"
+Environment,ENV_155,"Prop, tint console",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"2 placements in penthouse, senatorial_lounges"
+Environment,ENV_156,"Prop, transit pod","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in kdy_landing_bay, mag_rail_corridor"
+Environment,ENV_157,"Prop, trophy wall",Coruscant,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,2 placements in penthouse
+Environment,ENV_158,"Prop, vault door","Coruscant, Kuat",96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_manufacturing, extraction_vault"
+Environment,ENV_159,"Prop, wst blast doors",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in engine_wastes
+Environment,ENV_160,"Prop, arena ring",Coruscant,160x128 (5x4 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in shadow_town
+Environment,ENV_161,"Prop, base cure bench",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in bador_main_base
+Environment,ENV_162,"Prop, blast panel",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
+Environment,ENV_163,"Prop, bridge console",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in zora_iv_wreckage
+Environment,ENV_164,"Prop, bronze mural",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kuat_private_suites
+Environment,ENV_165,"Backdrop, bvista 30x3",Kuat,960x96 (30x3 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in bador_hq_interior
+Environment,ENV_166,"Backdrop, bvista 32x5",Kuat,1024x160 (32x5 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
+Environment,ENV_167,"Backdrop, bvista 36x5",Kuat,1152x160 (36x5 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in kdy_briefing_area
+Environment,ENV_168,"Backdrop, bvista 44x5",Kuat,1408x160 (44x5 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in bador_manufacturing
+Environment,ENV_169,"Backdrop, bvista 48x5",Kuat,1536x160 (48x5 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in deep_caverns
+Environment,ENV_170,"Prop, cable truss",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_briefing_area
+Environment,ENV_171,"Backdrop, camo netting",Kuat,256x128 (8x4 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in outpost_7
+Environment,ENV_172,"Prop, ceiling tap",Coruscant,64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in slicer_alleyway
+Environment,ENV_173,"Prop, ceremony dais",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in csf_academy
+Environment,ENV_174,"Prop, containment seal",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in level_1313_subvault
+Environment,ENV_175,"Prop, coolant pipe",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_briefing_area
+Environment,ENV_176,"Prop, crater glass",Kuat,128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in engine_wastes
+Environment,ENV_177,"Prop, crawler port",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_178,"Backdrop, crest inlay",Coruscant,160x160 (5x5 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in senatorial_lounges
+Environment,ENV_179,"Prop, czerka terminal",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_180,"Prop, damper array",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in catwalk_underdeck
+Environment,ENV_181,"Prop, design console",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in penthouse
+Environment,ENV_182,"Prop, drain channel",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in drainage_pipes
+Environment,ENV_183,"Prop, drive cradle",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_184,"Prop, drop shaft",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in catwalk_underdeck
+Environment,ENV_185,"Prop, drop speeder",Kuat,128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in outpost_7
+Environment,ENV_186,"Prop, duel ring",Coruscant,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in penthouse
+Environment,ENV_187,"Prop, elevator door",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in sky_market
+Environment,ENV_188,"Prop, enc array",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in outpost_7
+Environment,ENV_189,"Prop, evidence locker",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in sky_market
+Environment,ENV_190,"Prop, executive safe",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kuat_private_suites
+Environment,ENV_191,"Backdrop, exhaust cathedral",Kuat,256x224 (8x7 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in engine_wastes
+Environment,ENV_192,"Prop, exo socket",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in outpost_7
+Environment,ENV_193,"Prop, fighter altar",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in shadow_town
+Environment,ENV_194,"Backdrop, floor inlay",Kuat,160x160 (5x5 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in bador_hq_interior
+Environment,ENV_195,"Prop, fluid slick",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in sky_market
+Environment,ENV_196,"Prop, forge bar",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_197,"Prop, foundry hatch",Kuat,160x128 (5x4 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in engine_wastes
+Environment,ENV_198,"Prop, fountain",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in plaza
+Environment,ENV_199,"Prop, fuel hose",Coruscant,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in spaceport
+Environment,ENV_200,"Prop, fuel rack",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_201,"Prop, fuel rig",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
+Environment,ENV_202,"Prop, glass overhang",Coruscant,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in senatorial_lounges
+Environment,ENV_203,"Prop, gorg spit",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in heat_sink_slums
+Environment,ENV_204,"Prop, holo theater",Coruscant,128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in penthouse
+Environment,ENV_205,"Backdrop, hq dome",Kuat,448x352 (14x11 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in bador_main_base
+Environment,ENV_206,"Prop, hypercore",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in zora_iv_wreckage
+Environment,ENV_207,"Prop, impound door",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
+Environment,ENV_208,"Prop, intercept wall",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_briefing_area
+Environment,ENV_209,"Prop, interrogation rig",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in csf_academy
+Environment,ENV_210,"Prop, keel frame",Kuat,288x160 (9x5 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in zora_iv_wreckage
+Environment,ENV_211,"Backdrop, landing pad",Kuat,384x256 (12x8 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in bador_main_base
+Environment,ENV_212,"Prop, lux skiff",Coruscant,128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in senatorial_lounges
+Environment,ENV_213,"Prop, manifest terminal",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
+Environment,ENV_214,"Prop, market stall",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_215,"Prop, memorial plinth",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in zora_iv_wreckage
+Environment,ENV_216,"Prop, mfg forge",Kuat,128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in bador_manufacturing
+Environment,ENV_217,"Prop, mfg glass",Kuat,160x64 (5x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in bador_manufacturing
+Environment,ENV_218,"Prop, mfg keel",Kuat,160x96 (5x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in bador_manufacturing
+Environment,ENV_219,"Prop, mortar pit",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in city_outskirts_bador
+Environment,ENV_220,"Prop, observatory telescope",Coruscant,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in penthouse
+Environment,ENV_221,"Prop, orbital viewport",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
+Environment,ENV_222,"Prop, ordnance crates",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_briefing_area
+Environment,ENV_223,"Prop, outcast camp",Coruscant,128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in undercity_outskirts
+Environment,ENV_224,"Prop, protocol droid",Kuat,32x64 (1x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kuat_private_suites
+Environment,ENV_225,"Prop, radiator",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in heat_sink_slums
+Environment,ENV_226,"Prop, rail run",Coruscant,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in shadow_town
+Environment,ENV_227,"Prop, republic terminal",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_228,"Prop, repulsor crane",Kuat,160x96 (5x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in bador_main_base
+Environment,ENV_229,"Prop, rivet hopper",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_230,"Prop, roster wall",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in penthouse
+Environment,ENV_231,"Prop, ruin stone",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in undercity_outskirts
+Environment,ENV_232,"Prop, scan wreck",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in engine_wastes
+Environment,ENV_233,"Prop, scorch wall",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in freight_hub
+Environment,ENV_234,"Prop, sentry post",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in cooling_ducts
+Environment,ENV_235,"Prop, shift board",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_236,"Prop, shipyard viewport",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kuat_private_suites
+Environment,ENV_237,"Prop, soak pool",Coruscant,128x96 (4x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in penthouse
+Environment,ENV_238,"Prop, speeder wreck",Coruscant,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in apartments
+Environment,ENV_239,"Prop, storage alcoves",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in freight_hub
+Environment,ENV_240,"Prop, support pillar",Coruscant,64x96 (2x3 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in sky_market
+Environment,ENV_241,"Prop, surveillance node",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_242,"Prop, target range",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in bador_main_base
+Environment,ENV_243,"Prop, tether lockers",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
+Environment,ENV_244,"Backdrop, thoroughfare",Kuat,448x192 (14x6 tiles),"1 sprite, tileable or layered",P2 Expansion,Not started,SVG set piece,1 placements in bador_main_base
+Environment,ENV_245,"Prop, union bulletin",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
+Environment,ENV_246,"Prop, warden prime",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in zora_iv_wreckage
+Environment,ENV_247,"Prop, wayfinding plaque",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
+Environment,ENV_248,"Prop, weapon bench",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in bador_main_base
+Environment,ENV_249,"Prop, welding rig",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
+Characters,CHR_001,Player base body,Player,32x48,4 directions,P0 Current game,Not started,SVG placeholder (PlayerSprite 20x32),Player
+Characters,CHR_002,Player idle,Player,32x48,4 frames x 4 dirs,P0 Current game,Not started,SVG placeholder (PlayerSprite 20x32),Player
+Characters,CHR_003,Player walk cycle,Player,32x48,8 frames x 4 dirs,P0 Current game,Not started,Not built,Player
+Characters,CHR_004,Player interact and pickup,Player,32x48,4 frames x 3 actions x 4 dirs,P0 Current game,Not started,Not built,Player
+Characters,CHR_005,Player hurt and down,Player,32x48,"3 hurt, 6 down frames",P1 Combat update,Not started,Not built,Player
+Characters,CHR_006,Player combat poses on the map,Player,32x48,5 poses x 4 frames,P1 Combat update,Not started,Not built,Player
+Characters,CHR_007,Player battle sprite,Player,128x160,"idle 4, attack 6, cast 6, hurt 3, down 6",P1 Combat update,Not started,Not built,Player
+Characters,CHR_008,Player Force poses,Player,32x48 and 128x160,4 poses x 6 frames,P2 Expansion,Not started,Not built,Player
+Characters,CHR_009,"Creator, skin tones",Player,32x48,6 swaps,P1 Combat update,Not started,Not built,Player
+Characters,CHR_010,"Creator, hair",Player,32x48,8 styles x 8 colors,P1 Combat update,Not started,Not built,Player
+Characters,CHR_011,"Creator, facial hair and marks",Player,32x48,6 variants,P2 Expansion,Not started,Not built,Player
+Characters,CHR_012,Player portrait,Player,128x128,5 expressions,P0 Current game,Not started,Not built,Player
+Characters,CHR_013,"Player portrait, alignment stages",Player,128x128,3 light and 3 dark stages,P2 Expansion,Not started,Not built,Player
+Characters,CHR_014,"NPC map sprite, mechanic",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"13 NPCs: ""Fixer"" Corin, ""Greasy"" Vond — Scrap and Salvage, Chief Specialist Vance Crankshaft"
+Characters,CHR_015,"NPC portrait, mechanic",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"""Fixer"" Corin, ""Greasy"" Vond — Scrap and Salvage, Chief Specialist Vance Crankshaft"
+Characters,CHR_016,"NPC map sprite, droid",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"12 NPCs: AST-4 Security Droid, AirTaxi Droid AT-11, AirTaxi Droid AT-9"
+Characters,CHR_017,"NPC portrait, droid",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"AST-4 Security Droid, AirTaxi Droid AT-11, AirTaxi Droid AT-9"
+Characters,CHR_018,"NPC map sprite, republic guard",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"10 NPCs: CSF Customs Officer Rael, Checkpoint Officer Drel, Detective Talo Voren"
+Characters,CHR_019,"NPC portrait, republic guard",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"CSF Customs Officer Rael, Checkpoint Officer Drel, Detective Talo Voren"
+Characters,CHR_020,"NPC map sprite, smuggler",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"10 NPCs: ""Slick"" Marlo, ""The Ghost"" Kaelen, Anxious Tenant"
+Characters,CHR_021,"NPC portrait, smuggler",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"""Slick"" Marlo, ""The Ghost"" Kaelen, Anxious Tenant"
+Characters,CHR_022,"NPC map sprite, broker",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"9 NPCs: ""Slick"" Marlo, Foundry Broker, Garrok"
+Characters,CHR_023,"NPC portrait, broker",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"""Slick"" Marlo, Foundry Broker, Garrok"
+Characters,CHR_024,"NPC map sprite, cantina owner",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"7 NPCs: High-Society Patron Sevra, Madame Vex, Marla — Sub-Level Foreman"
+Characters,CHR_025,"NPC portrait, cantina owner",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"High-Society Patron Sevra, Madame Vex, Marla — Sub-Level Foreman"
+Characters,CHR_026,"NPC map sprite, crime boss",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"7 NPCs: ""Rook"", Jon, Krell — Black Market Arms"
+Characters,CHR_027,"NPC portrait, crime boss",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"""Rook"", Jon, Krell — Black Market Arms"
+Characters,CHR_028,"NPC map sprite, medic",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"5 NPCs: Dr. Tessa (Chief Medical Officer), KDY Combat Medic Tessin, Orderly Pell (Medical Stores)"
+Characters,CHR_029,"NPC portrait, medic",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"Dr. Tessa (Chief Medical Officer), KDY Combat Medic Tessin, Orderly Pell (Medical Stores)"
+Characters,CHR_030,"NPC map sprite, kdy pilot",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"4 NPCs: Pilot Dax Veyr (KDY Shuttle), Pilot Iro Salk (KDY Shuttle), Pilot Maren Ketz (KDY Shuttle)"
+Characters,CHR_031,"NPC portrait, kdy pilot",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"Pilot Dax Veyr (KDY Shuttle), Pilot Iro Salk (KDY Shuttle), Pilot Maren Ketz (KDY Shuttle)"
+Characters,CHR_032,"NPC map sprite, swoop gang",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"4 NPCs: Black Sun Informant ""Kaelen"", Kaelen ""Breaker"" Voss, Swoop Gang Informant"
+Characters,CHR_033,"NPC portrait, swoop gang",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"Black Sun Informant ""Kaelen"", Kaelen ""Breaker"" Voss, Swoop Gang Informant"
+Characters,CHR_034,"NPC map sprite, archivist",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"3 NPCs: Dax, Scrap-Seer Lora, Tamsin Ro, Fine Art and Fixtures"
+Characters,CHR_035,"NPC portrait, archivist",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"Dax, Scrap-Seer Lora, Tamsin Ro, Fine Art and Fixtures"
+Characters,CHR_036,"NPC map sprite, kdy commander",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"3 NPCs: Captain Bevin, Commander Vael, Major Coop"
+Characters,CHR_037,"NPC portrait, kdy commander",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"Captain Bevin, Commander Vael, Major Coop"
+Characters,CHR_038,"NPC map sprite, kdy executive sentinel",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"3 NPCs: Captain Vaelen, Lady Kuat"
+Characters,CHR_039,"NPC portrait, kdy executive sentinel",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"Captain Vaelen, Lady Kuat"
+Characters,CHR_040,"NPC map sprite, kdy logistics officer",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"3 NPCs: Dax (Supply Logistics Chief), Dock Foreman Teska, Senior Designer Rael Thoss"
+Characters,CHR_041,"NPC portrait, kdy logistics officer",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"Dax (Supply Logistics Chief), Dock Foreman Teska, Senior Designer Rael Thoss"
+Characters,CHR_042,"NPC map sprite, the architect",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,3 NPCs: The Architect
+Characters,CHR_043,"NPC portrait, the architect",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,The Architect
+Characters,CHR_044,"NPC map sprite, bith",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,"2 NPCs: Bith Busker, Korvin — Information Broker"
+Characters,CHR_045,"NPC portrait, bith",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,"Bith Busker, Korvin — Information Broker"
+Characters,CHR_046,"NPC map sprite, cyborg mechanic",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,"2 NPCs: Commander Varek Korr, Trike (Master Mechanic)"
+Characters,CHR_047,"NPC portrait, cyborg mechanic",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,"Commander Varek Korr, Trike (Master Mechanic)"
+Characters,CHR_048,"NPC map sprite, czerka liaison",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,"2 NPCs: Boolo Tark, Home Entertainment, Hax Durenn (Czerka Corporation)"
+Characters,CHR_049,"NPC portrait, czerka liaison",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,"Boolo Tark, Home Entertainment, Hax Durenn (Czerka Corporation)"
+Characters,CHR_050,"NPC map sprite, generic",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,"2 NPCs: Officer Vaelis (KEF Logistics), Wounded KEF Insurgent"
+Characters,CHR_051,"NPC portrait, generic",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,"Officer Vaelis (KEF Logistics), Wounded KEF Insurgent"
+Characters,CHR_052,"NPC map sprite, k series droid",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,"2 NPCs: K-Series Security Automaton K-01, K-Series Security Automaton K-02"
+Characters,CHR_053,"NPC portrait, k series droid",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,"K-Series Security Automaton K-01, K-Series Security Automaton K-02"
+Characters,CHR_054,"NPC map sprite, kdy security marine",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,"2 NPCs: KDY Security Marine Hale, Squad Leader Kaelin"
+Characters,CHR_055,"NPC portrait, kdy security marine",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,"KDY Security Marine Hale, Squad Leader Kaelin"
+Characters,CHR_056,"NPC map sprite, warden",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,"2 NPCs: Relic Warden, Rianna"
+Characters,CHR_057,"NPC portrait, warden",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,"Relic Warden, Rianna"
+Characters,CHR_058,"NPC map sprite, alsakan aristocrat",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Chairman Oren Taa
+Characters,CHR_059,"NPC portrait, alsakan aristocrat",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Chairman Oren Taa
+Characters,CHR_060,"NPC map sprite, besalisk boss",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Overseer Krax
+Characters,CHR_061,"NPC portrait, besalisk boss",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Overseer Krax
+Characters,CHR_062,"NPC map sprite, black sun envoy",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Malis
+Characters,CHR_063,"NPC portrait, black sun envoy",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Malis
+Characters,CHR_064,"NPC map sprite, czerka executive",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Czerka Executive Haal
+Characters,CHR_065,"NPC portrait, czerka executive",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Czerka Executive Haal
+Characters,CHR_066,"NPC map sprite, gnk power",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Power Droid GNK-4
+Characters,CHR_067,"NPC portrait, gnk power",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Power Droid GNK-4
+Characters,CHR_068,"NPC map sprite, imperial naval liaison",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Commander Krennis
+Characters,CHR_069,"NPC portrait, imperial naval liaison",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Commander Krennis
+Characters,CHR_070,"NPC map sprite, jedi",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,1 NPCs: Jedi Archivist Sera
+Characters,CHR_071,"NPC portrait, jedi",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,Jedi Archivist Sera
+Characters,CHR_072,"NPC map sprite, kdy contractor",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Miner Teb (Patient)
+Characters,CHR_073,"NPC portrait, kdy contractor",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Miner Teb (Patient)
+Characters,CHR_074,"NPC map sprite, kdy guild overseer",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Acting Overseer Tallis
+Characters,CHR_075,"NPC portrait, kdy guild overseer",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Acting Overseer Tallis
+Characters,CHR_076,"NPC map sprite, kdy ring sec",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Captain Lyra
+Characters,CHR_077,"NPC portrait, kdy ring sec",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Captain Lyra
+Characters,CHR_078,"NPC map sprite, kdy shipwright",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Guild Shipwright Master Ossek
+Characters,CHR_079,"NPC portrait, kdy shipwright",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Guild Shipwright Master Ossek
+Characters,CHR_080,"NPC map sprite, kuati baroness",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Baroness Moira Kuat
+Characters,CHR_081,"NPC portrait, kuati baroness",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Baroness Moira Kuat
+Characters,CHR_082,"NPC map sprite, kuati officer",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Lieutenant Ardan Vane
+Characters,CHR_083,"NPC portrait, kuati officer",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Lieutenant Ardan Vane
+Characters,CHR_084,"NPC map sprite, kuati sub director",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Sub-Director Orenne Vas-Kuat
+Characters,CHR_085,"NPC portrait, kuati sub director",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Sub-Director Orenne Vas-Kuat
+Characters,CHR_086,"NPC map sprite, lux sommelier",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: LUX-4 Sommelier and Mixologist
+Characters,CHR_087,"NPC portrait, lux sommelier",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,LUX-4 Sommelier and Mixologist
+Characters,CHR_088,"NPC map sprite, nautolan engineer",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Engineer Zhaan
+Characters,CHR_089,"NPC portrait, nautolan engineer",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Engineer Zhaan
+Characters,CHR_090,"NPC map sprite, pit fighter",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,1 NPCs: Voss
+Characters,CHR_091,"NPC portrait, pit fighter",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,Voss
+Characters,CHR_092,"NPC map sprite, senator",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Undersecretary Meln
+Characters,CHR_093,"NPC portrait, senator",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Undersecretary Meln
+Characters,CHR_094,"NPC map sprite, senator horace",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Senator Horace Vane
+Characters,CHR_095,"NPC portrait, senator horace",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Senator Horace Vane
+Characters,CHR_096,"NPC map sprite, sis agent",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Agent Kaelen (SIS)
+Characters,CHR_097,"NPC portrait, sis agent",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Agent Kaelen (SIS)
+Characters,CHR_098,"NPC map sprite, slicer",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P0 Current game,Not started,SVG placeholder,1 NPCs: Reya
+Characters,CHR_099,"NPC portrait, slicer",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,Reya
+Characters,CHR_100,"NPC map sprite, trandoshan sniper",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Gharza
+Characters,CHR_101,"NPC portrait, trandoshan sniper",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Gharza
+Characters,CHR_102,"NPC map sprite, zabrak techwright",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Quartermaster Dessa
+Characters,CHR_103,"NPC portrait, zabrak techwright",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Quartermaster Dessa
+Characters,CHR_104,"NPC map sprite, assassin",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_105,"NPC portrait, assassin",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_106,"NPC map sprite, binary loader",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_107,"NPC portrait, binary loader",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_108,"NPC map sprite, deuterium specialist",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_109,"NPC portrait, deuterium specialist",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_110,"NPC map sprite, devaronian inspector",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_111,"NPC portrait, devaronian inspector",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_112,"NPC map sprite, ge3 protocol",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_113,"NPC portrait, ge3 protocol",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_114,"NPC map sprite, kuati astromech",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_115,"NPC portrait, kuati astromech",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_116,"NPC map sprite, republic navy inspector",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_117,"NPC portrait, republic navy inspector",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_118,"NPC map sprite, republic pilot",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_119,"NPC portrait, republic pilot",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_120,"NPC map sprite, sub deck slicer",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_121,"NPC portrait, sub deck slicer",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_122,"NPC map sprite, sv tray droid",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_123,"NPC portrait, sv tray droid",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_124,"NPC map sprite, sweep drone",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_125,"NPC portrait, sweep drone",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_126,"NPC map sprite, twilek diplomat",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_127,"NPC portrait, twilek diplomat",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_128,"NPC map sprite, vectis droid",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_129,"NPC portrait, vectis droid",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_130,"NPC map sprite, zero g welder",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P2 Expansion,Not started,SVG placeholder,"0 NPCs, unused so far"
+Characters,CHR_131,"NPC portrait, zero g welder",All,128x128,4 expressions,P2 Expansion,Not started,SVG placeholder,
+Characters,CHR_132,"Enemy, CSF SWAT Operative",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),csf_swat
+Characters,CHR_133,"Enemy, CSF Scout",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),csf_scout
+Characters,CHR_134,"Enemy, Black Sun Striker",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),black_sun_striker
+Characters,CHR_135,"Enemy, Black Sun Guard",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),black_sun_vigo_guard
+Characters,CHR_136,"Enemy, Exchange Bounty Hunter",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),exchange_bounty_hunter
+Characters,CHR_137,"Enemy, Anzati Assassin",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),anzati_assassin
+Characters,CHR_138,"Enemy, Malak",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),malak_enforcer
+Characters,CHR_139,"Enemy, Jon Vane",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),jon_vane
+Characters,CHR_140,"Enemy, Syndicate Thug",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),syndicate_thug
+Characters,CHR_141,"Enemy, Kesh",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),kesh_sith
+Characters,CHR_142,"Enemy, Black Sun Vigo Vanguard",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),vigo_vanguard
+Characters,CHR_143,"Enemy, Falleen Taskmaster",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),falleen_taskmaster
+Characters,CHR_144,"Enemy, Cyborg Splicer",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),cyborg_splicer
+Characters,CHR_145,"Enemy, Repulsor-Blade Drone",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),repulsor_drone
+Characters,CHR_146,"Enemy, CSF Riot Controller",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),riot_controller
+Characters,CHR_147,"Enemy, SWAT Marksman",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),swat_marksman
+Characters,CHR_148,"Enemy, Pyke Sentinel",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),pyke_sentinel
+Characters,CHR_149,"Enemy, Spice-Gorged Brute",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),spice_brute
+Characters,CHR_150,"Enemy, Gamorrean Ironclad",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),gamorrean_ironclad
+Characters,CHR_151,"Enemy, Rodian Saboteur",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),rodian_saboteur
+Characters,CHR_152,"Enemy, Mandalorian Tracker",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),mandalorian_tracker
+Characters,CHR_153,"Enemy, IG Assassin Droid",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),ig_assassin_droid
+Characters,CHR_154,"Enemy, Sewer Crawler",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),sewer_crawler
+Characters,CHR_155,"Enemy, Desperate Scrapper",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),desperate_scrapper
+Characters,CHR_156,"Enemy, Unit 8-X",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,unit_8x
+Characters,CHR_157,"Enemy, KDY Security Guard",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kdy_security_guard
+Characters,CHR_158,"Enemy, Trandoshan Hunter",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,trandoshan_hunter
+Characters,CHR_159,"Enemy, KEF Shock-Breacher",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_shock_breacher
+Characters,CHR_160,"Enemy, KEF Breach Wave",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_breach_wave
+Characters,CHR_161,"Enemy, KEF Jump-Trooper",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_jump_trooper
+Characters,CHR_162,"Enemy, KEF Mortar Specialist",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_mortar_specialist
+Characters,CHR_163,"Enemy, KEF Hunter-Killer Droid",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_hunter_killer
+Characters,CHR_164,"Enemy, KEF Convoy Guard",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_convoy_guard
+Characters,CHR_165,"Enemy, KEF Gate Guards",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_gate_guards
+Characters,CHR_166,"Enemy, KEF Gate Guards (Ambushed)",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_gate_guards_flanked
+Characters,CHR_167,"Enemy, KEF Repulsor-Sledge Tank",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_sledge_tank
+Characters,CHR_168,"Enemy, KEF Repulsor-Sledge Tank (Crippled)",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_sledge_tank_crippled
+Characters,CHR_169,"Enemy, Varek Korr and the War-Dredge",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,varek_korr
+Characters,CHR_170,"Enemy, Furnace Husk",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,furnace_husk
+Characters,CHR_171,"Enemy, Piston Sentinel",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,piston_sentinel
+Characters,CHR_172,"Enemy, The Unchained Overseer",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,unchained_overseer
+Characters,CHR_173,"Enemy, Gate Sentinel Escort",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,cav_unit_8x_guard
+Characters,CHR_174,"Enemy, Unit 8-X, Gate Warden",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,cav_unit_8x_boss
+Characters,CHR_175,"Enemy, Zora Hull Sentinels",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,zora_hull_wardens
+Characters,CHR_176,"Enemy, Warden Prime",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,ghost_keel_warden
+Characters,CHR_177,"Enemy, Gharza, Trandoshan Sniper",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,wst_gharza
+Characters,CHR_178,"Enemy, Krax\",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,mfg_enforcers
+Characters,CHR_179,"Enemy, Overseer Krax and the Loader Frame",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,mfg_krax
+Characters,CHR_180,"Enemy, Captain Vaelen",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,ring_vaelen_sentinel
+Characters,CHR_181,"Enemy, Ring-Sec Riot Squad",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,ring_sec_riot_squad
+Characters,CHR_182,"Enemy, Commander Krennis and ISB Aides",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,ring_isb_krennis
+Characters,CHR_183,"Conquest unit, Enforcer Infantry",Conquest,32x32 board and 24x24 glyph,"idle 4, attack 4, down 4",P1 Combat update,Not started,SVG placeholder (CQUnitGlyph),inf
+Characters,CHR_184,"Conquest unit, Gamorrean Bruiser",Conquest,32x32 board and 24x24 glyph,"idle 4, attack 4, down 4",P1 Combat update,Not started,SVG placeholder (CQUnitGlyph),gam
+Characters,CHR_185,"Conquest unit, Covert Marksman",Conquest,32x32 board and 24x24 glyph,"idle 4, attack 4, down 4",P1 Combat update,Not started,SVG placeholder (CQUnitGlyph),snp
+Characters,CHR_186,"Conquest unit, Field Medic",Conquest,32x32 board and 24x24 glyph,"idle 4, attack 4, down 4",P1 Combat update,Not started,SVG placeholder (CQUnitGlyph),med
+Characters,CHR_187,"Conquest unit, Speeder Cavalry",Conquest,32x32 board and 24x24 glyph,"idle 4, attack 4, down 4",P1 Combat update,Not started,SVG placeholder (CQUnitGlyph),spc
+Characters,CHR_188,"Conquest unit, Combat Droid",Conquest,32x32 board and 24x24 glyph,"idle 4, attack 4, down 4",P1 Combat update,Not started,SVG placeholder (CQUnitGlyph),drd
+Characters,CHR_189,"Conquest unit, Assault Tank",Conquest,32x32 board and 24x24 glyph,"idle 4, attack 4, down 4",P1 Combat update,Not started,SVG placeholder (CQUnitGlyph),tnk
+Characters,CHR_190,"Conquest unit, Scout Walker",Conquest,32x32 board and 24x24 glyph,"idle 4, attack 4, down 4",P1 Combat update,Not started,SVG placeholder (CQUnitGlyph),wlk
+Ships,SHP_001,"Ship, free horizon",Coruscant and Kuat,192x160 (6x5 tiles),"1 plan view sprite, engine glow 4 frames",P0 Current game,Not started,SVG set piece (ShipSprite),"plan view, see STYLE_GUIDE section 7"
+Ships,SHP_002,"Ship, republic shuttle",Coruscant and Kuat,192x128 (6x4 tiles),"1 plan view sprite, engine glow 4 frames",P0 Current game,Not started,SVG set piece (ShipSprite),"plan view, see STYLE_GUIDE section 7"
+Ships,SHP_003,"Ship, valor frame",Coruscant and Kuat,448x128 (14x4 tiles),"1 plan view sprite, engine glow 4 frames",P1 Combat update,Not started,SVG set piece (ShipSprite),"plan view, see STYLE_GUIDE section 7"
+Ships,SHP_004,"Ship, czerka hauler",Coruscant and Kuat,224x160 (7x5 tiles),"1 plan view sprite, engine glow 4 frames",P1 Combat update,Not started,SVG set piece (ShipSprite),"plan view, see STYLE_GUIDE section 7"
+Ships,SHP_005,"Ship, kuat yacht",Coruscant and Kuat,160x128 (5x4 tiles),"1 plan view sprite, engine glow 4 frames",P1 Combat update,Not started,SVG set piece (ShipSprite),"plan view, see STYLE_GUIDE section 7"
+Ships,SHP_006,"Ship, kdy shuttle",Coruscant and Kuat,192x128 (6x4 tiles),"1 plan view sprite, engine glow 4 frames",P1 Combat update,Not started,SVG set piece (ShipSprite),"plan view, see STYLE_GUIDE section 7"
+Ships,SHP_007,"Shuttle cinematic, ring to Bador and back",All,512x288,"5 second cutscene, about 30 frames",P1 Combat update,Not started,SVG and CSS,
+Ships,SHP_008,"Airlock cinematic, HQ doors",All,512x288,"in 12, out 12 frames",P1 Combat update,Not started,SVG and CSS,
+Ships,SHP_009,Hyperspace travel overlay,All,full screen,8 frames looping,P0 Current game,Not started,CSS placeholder,
+Ships,SHP_010,Starfield parallax,All,512x512,3 layers tileable,P0 Current game,Not started,SVG placeholder,
+Ships,SHP_011,"Speeder pursuit, player speeder and obstacles",All,48x32,"speeder 4, obstacles 8 types",P1 Combat update,Not started,SVG placeholder,
+Ships,SHP_012,"Sky lane evasion, speeder and lane hazards",All,48x32,"speeder 4, hazards 6 types",P1 Combat update,Not started,SVG placeholder,
+Ships,SHP_013,Airtaxi and traffic speeders for skylanes,All,24x12,6 types x 3 colors,P0 Current game,Not started,SVG placeholder,
+Weapons and Gear,GER_001,"Item icon, Pressurized Igniter",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","weapon, id pressurized_igniter"
+Weapons and Gear,GER_002,"Item icon, KEF Industrial Breaching Cutter",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","weapon, id item_kef_cutter_01"
+Weapons and Gear,GER_003,"Item icon, Crankshaft Spanner",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","weapon, id wst_vance_spanner"
+Weapons and Gear,GER_004,"Item icon, Fabricated Blaster Pistol",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","weapon, id crafted_blaster_pistol"
+Weapons and Gear,GER_005,"Item icon, Fabricated Carbine",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","weapon, id crafted_carbine"
+Weapons and Gear,GER_006,"Item icon, KDY Marine Rail Carbine",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","weapon, id ring_kdy_rail_carbine"
+Weapons and Gear,GER_007,"Item icon, Hazard Insulation Vest",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id item_thermal_gear_01"
+Weapons and Gear,GER_008,"Item icon, KEF Bypass Schematic",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""datapad"" icon","gear, id kef_bypass_schematic"
+Weapons and Gear,GER_009,"Item icon, Unit 8-X Memory Core",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""datapad"" icon","gear, id cav_8x_memory_core"
+Weapons and Gear,GER_010,"Item icon, Level Eight Escort Beacon",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""keycard"" icon","gear, id cav_8x_escort_beacon"
+Weapons and Gear,GER_011,"Item icon, Ion Capacitor Cell",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""supply"" icon","gear, id wst_capacitor_cell"
+Weapons and Gear,GER_012,"Item icon, Titan Tuning Fork",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id wst_tuning_fork"
+Weapons and Gear,GER_013,"Item icon, Pathfinder Basalt Shroud",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id front_pathfinder_shroud"
+Weapons and Gear,GER_014,"Item icon, Cavern Rebreather",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id front_cavern_rebreather"
+Weapons and Gear,GER_015,"Item icon, Besalisk Four Arm Harness",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id mfg_four_arm_harness"
+Weapons and Gear,GER_016,"Item icon, Comlink",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""tool"" icon","gear, id comlink"
+Weapons and Gear,GER_017,"Item icon, Coruscant Transit Pass",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""keycard"" icon","gear, id item_transit_pass"
+Weapons and Gear,GER_018,"Item icon, CSF Patrol Armor",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id csf_patrol_armor"
+Weapons and Gear,GER_019,"Item icon, Republic Duty Badge",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""keycard"" icon","gear, id republic_badge"
+Weapons and Gear,GER_020,"Item icon, Senate Honor Cross",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""artifact"" icon","gear, id senate_honor_cross"
+Weapons and Gear,GER_021,"Item icon, CSF Auxiliary Badge",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""keycard"" icon","gear, id csf_aux_badge"
+Weapons and Gear,GER_022,"Item icon, Modified Heavy Stun Carbine",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id csf_stun_carbine"
+Weapons and Gear,GER_023,"Item icon, Reinforced Thermal Vest",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id thermal_vest"
+Weapons and Gear,GER_024,"Item icon, Subdermal Armor Chip",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id subdermal_armor_chip"
+Weapons and Gear,GER_025,"Item icon, Ion-Charged Power Coils",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id ion_charged_coils"
+Weapons and Gear,GER_026,"Item icon, Base Squad Marker",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id base_squad_marker"
+Weapons and Gear,GER_027,"Item icon, Directorate Commendation",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""artifact"" icon","gear, id base_directorate_commendation"
+Weapons and Gear,GER_028,"Item icon, Oversight Committee Commendation",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id ring_oversight_commendation"
+Weapons and Gear,GER_029,"Item icon, Ring Safety Seal",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""keycard"" icon","gear, id ring_safety_seal"
+Weapons and Gear,GER_030,"Item icon, Navy Liaison Pin",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id ring_navy_liaison_pin"
+Weapons and Gear,GER_031,"Item icon, Deck 4 Union Token",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""keycard"" icon","gear, id ring_union_token"
+Weapons and Gear,GER_032,"Item icon, Kuat Signet Ring",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","gear, id ring_kuat_signet"
+Weapons and Gear,GER_033,"Item icon, Thermal Crystal Dust",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id thermal_crystal_dust"
+Weapons and Gear,GER_034,"Item icon, Heavy Plasma Grenades",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id plasma_grenades"
+Weapons and Gear,GER_035,"Item icon, Redoubt Field Kit",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id front_redoubt_kit"
+Weapons and Gear,GER_036,"Item icon, Resistance Field Cache",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id front_resistance_kit"
+Weapons and Gear,GER_037,"Item icon, Field Rations",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id field_rations"
+Weapons and Gear,GER_038,"Item icon, Corellian Reserve Brandy",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id item_brandy"
+Weapons and Gear,GER_039,"Item icon, EMP Grenade",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id emp_grenade"
+Weapons and Gear,GER_040,"Item icon, Alderaanian Vintage, Forty Years",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id alderaanian_vintage"
+Weapons and Gear,GER_041,"Item icon, Corellian Reserve Bottle",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id corellian_vintage"
+Weapons and Gear,GER_042,"Item icon, KDY Field Stimpack",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id kdy_stimpack"
+Weapons and Gear,GER_043,"Item icon, Broad Spectrum Antidote",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id kdy_antidote"
+Weapons and Gear,GER_044,"Item icon, Field Triage Kit",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id kdy_triage_kit"
+Weapons and Gear,GER_045,"Item icon, Vial of Kuati Brandy",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id kuati_brandy"
+Weapons and Gear,GER_046,"Item icon, Corellian Reserve Moonshine",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","consumable, id corellian_moonshine"
+Weapons and Gear,GER_047,"Item icon, Blank Code Cylinder",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""tool"" icon","tool, id item_code_cylinder"
+Weapons and Gear,GER_048,"Item icon, Forensic Slicing Suite",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""tool"" icon","tool, id forensic_slicing_suite"
+Weapons and Gear,GER_049,"Item icon, Salvaged Circuit Boards",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""gear"" icon","tool, id kdy_circuit_boards"
+Weapons and Gear,GER_050,"Item icon, Scrap Metal Bundle",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","tool, id kdy_scrap_bundle"
+Weapons and Gear,GER_051,"Item icon, Lunar Alloy Ingot",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","tool, id kdy_alloy_ingot"
+Weapons and Gear,GER_052,"Item icon, KDY Hull Plating Sheet",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","tool, id kdy_hull_plate"
+Weapons and Gear,GER_053,"Item icon, Sealed Coaxium Vial",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","tool, id kdy_coaxium_vial"
+Weapons and Gear,GER_054,"Item icon, Calibrated Hydrospanner",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""tool"" icon","tool, id calibrated_hydrospanner"
+Weapons and Gear,GER_055,"Item icon, Slicer Spike Mk.II",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""tool"" icon","tool, id slicer_spike_mk2"
+Weapons and Gear,GER_056,"Item icon, Prototype Plasma Cutter",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""tool"" icon","tool, id prototype_plasma_cutter"
+Weapons and Gear,GER_057,"Item icon, Guild Salvage Writ",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""datapad"" icon","tool, id base_salvage_writ"
+Weapons and Gear,GER_058,"Item icon, Thoss Tolerance Gauge",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""tool"" icon","tool, id ring_thoss_gauge"
+Weapons and Gear,GER_059,"Item icon, Kyber-Mutated Spore Crystal",All,"32x32 icon, 64x64 detail","1 sprite, glow 4 frames",P2 Expansion,Not started,"Generic ""artifact"" icon","artifact, id kyber_spore_crystal"
+Weapons and Gear,GER_060,"Item icon, Ruined Jedi Survey Marker",All,"32x32 icon, 64x64 detail","1 sprite, glow 4 frames",P2 Expansion,Not started,"Generic ""artifact"" icon","artifact, id ancient_force_relic"
+Weapons and Gear,GER_061,"Item icon, Glitterstim Spice Vial",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","contraband, id item_spice_vial"
+Weapons and Gear,GER_062,"Item icon, Unregistered Blaster Parts",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""gear"" icon","contraband, id item_blaster_parts"
+Weapons and Gear,GER_063,"Item icon, Fabricated Thermal Detonator",All,"32x32 icon, 64x64 detail",1 sprite,P2 Expansion,Not started,"Generic ""supply"" icon","supply, id crafted_thermal_det"
+Weapons and Gear,GER_064,"Quest item icon family, datapad (38 items)",All,32x32,8 variants + color swaps,P0 Current game,Not started,"Generic ""datapad"" icon","Scorched KDY Manifest, Scan Team Tags, Penthouse Package: Observatory Deck, Penthouse Package: Smart Glass Suite and more"
+Weapons and Gear,GER_065,"Quest item icon family, keycard (31 items)",All,32x32,8 variants + color swaps,P0 Current game,Not started,"Generic ""keycard"" icon","Landspeeder Authorization Keycard, KDY Transit Encryption Cylinder, Survey Route Chit, Underworld Passcode and more"
+Weapons and Gear,GER_066,"Quest item icon family, gear (2 items)",All,32x32,2 variants + color swaps,P0 Current game,Not started,"Generic ""gear"" icon","Catalyst Governor Valve, Recovered Droid Core and more"
+Weapons and Gear,GER_067,"Quest item icon family, artifact (6 items)",All,32x32,6 variants + color swaps,P0 Current game,Not started,"Generic ""artifact"" icon","Perimeter Citation, Operation Sundown Commendation, Sith Memory Prism, Echo-7 Data Core and more"
+Weapons and Gear,GER_068,"Quest item icon family, supply (1 items)",All,32x32,1 variants + color swaps,P0 Current game,Not started,"Generic ""supply"" icon",Resonance Antidote and more
+Weapons and Gear,GER_069,Credit chip and stack,All,32x32,2 sprites,P0 Current game,Not started,Not built,
+Weapons and Gear,GER_070,Loot container and dead drop,All,32x32,4 types x 6 frames,P1 Combat update,Not started,Not built,
+Weapons and Gear,GER_071,Item rarity and quest frames,All,32x32,5 frames,P1 Combat update,Not started,Not built,
+Weapons and Gear,GER_072,"Equipped item overlays on player (belt, vest, armor)",All,32x48,all body frames,P2 Expansion,Not started,Not built,
+UI and Menus,UI_001,"Overlay skin, Sabacc",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,SabaccOverlay
+UI and Menus,UI_002,"Overlay skin, Contraband market",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,ContrabandMarketOverlay
+UI and Menus,UI_003,"Overlay skin, Interrogation matrix",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,InterrogationMatrixOverlay
+UI and Menus,UI_004,"Overlay skin, Droid arena",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,DroidArenaOverlay
+UI and Menus,UI_005,"Overlay skin, Arms bench",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,ArmsBenchOverlay
+UI and Menus,UI_006,"Overlay skin, Protection shakedown",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,ProtectionShakedownOverlay
+UI and Menus,UI_007,"Overlay skin, Sky lane evasion",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,SkyLaneEvasionOverlay
+UI and Menus,UI_008,"Overlay skin, Signal siphon",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,SignalSiphonOverlay
+UI and Menus,UI_009,"Overlay skin, Terminal slicing",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,TerminalSlicingOverlay
+UI and Menus,UI_010,"Overlay skin, Speeder pursuit",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,SpeederPursuitOverlay
+UI and Menus,UI_011,"Overlay skin, Valve override",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,ValveOverrideOverlay
+UI and Menus,UI_012,"Overlay skin, Tactical grid combat",All,1024x576,"frame, buttons, icons",P0 Current game,Not started,CSS placeholder,TacticalGridCombatOverlay
+UI and Menus,UI_013,"Overlay skin, Syndicate management",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,SyndicateManagementOverlay
+UI and Menus,UI_014,"Overlay skin, Penthouse design console",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,PenthouseDesignOverlay
+UI and Menus,UI_015,"Overlay skin, Coruscant Conquest",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,CoruscantConquestOverlay
+UI and Menus,UI_016,"Overlay skin, Vendor",All,1024x576,"frame, buttons, icons",P0 Current game,Not started,CSS placeholder,VendorOverlay
+UI and Menus,UI_017,"Overlay skin, Dialogue",All,1024x576,"frame, buttons, icons",P0 Current game,Not started,CSS placeholder,DialogueOverlay
+UI and Menus,UI_018,"Overlay skin, Shuttle destinations",All,1024x576,"frame, buttons, icons",P1 Combat update,Not started,CSS placeholder,ShuttleOverlay
+UI and Menus,UI_019,Game logo,All,1024x256,"1 logo, 1 glow variant",P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_020,Title screen key art,All,1920x1080,1 illustration,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_021,Pixel fonts,All,font files,3 fonts,P0 Current game,Not started,CSS placeholder,generic
+UI and Menus,UI_022,Window frames,All,48x48,3 themes,P0 Current game,Not started,CSS placeholder,generic
+UI and Menus,UI_023,Buttons,All,3 sizes,4 states,P0 Current game,Not started,CSS placeholder,generic
+UI and Menus,UI_024,Header bar,All,1024x48,3 themes,P0 Current game,Not started,CSS placeholder,generic
+UI and Menus,UI_025,Alignment panel,All,256x48,marker 4 frames,P0 Current game,Not started,CSS placeholder,generic
+UI and Menus,UI_026,Faction emblems,All,32x32,3 emblems,P0 Current game,Not started,CSS placeholder,generic
+UI and Menus,UI_027,Dialogue box,All,nine slice,"3 themes, arrow 4 frames",P0 Current game,Not started,CSS placeholder,generic
+UI and Menus,UI_028,Portrait frames,All,144x144,2 sides x 3 themes,P0 Current game,Not started,Not built,generic
+UI and Menus,UI_029,Dialogue choice tags,All,16x16,6 icons,P0 Current game,Not started,Not built,generic
+UI and Menus,UI_030,Travel manifest,All,160x200,3 cards x 3 states,P0 Current game,Not started,CSS placeholder,generic
+UI and Menus,UI_031,Galaxy map,All,1024x768,"1 screen, 8 route frames",P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_032,Planet icons,All,64x64,9 icons,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_033,Inventory grid,All,32x32 slot,4 states,P1 Combat update,Not started,CSS placeholder,generic
+UI and Menus,UI_034,Equipment screen,All,512x384,"1 screen, 10 slot icons",P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_035,Item tooltip,All,nine slice,5 tints,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_036,Skill icons,All,16x16,6 icons,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_037,Skill tree nodes,All,32x32,3 states,P2 Expansion,Not started,Not built,generic
+UI and Menus,UI_038,Quest journal,All,512x384,"1 screen, 6 icons",P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_039,Message log frame,All,nine slice,6 icons,P0 Current game,Not started,CSS placeholder,generic
+UI and Menus,UI_040,Notification toast,All,256x32,3 styles,P0 Current game,Not started,Not built,generic
+UI and Menus,UI_041,Interaction prompt,All,16x16,3 icons x 4 frames,P0 Current game,Not started,Not built,generic
+UI and Menus,UI_042,Map markers,All,16x16,4 icons,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_043,Minimap,All,128x128,1 frame,P2 Expansion,Not started,Not built,generic
+UI and Menus,UI_044,Cursors,All,32x32,5 cursors,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_045,Input glyphs,All,16x16,about 20 glyphs,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_046,Combat turn order bar,All,512x64,"1 bar, 4 states",P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_047,Combat action icons,All,24x24,6 icons x 3 states,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_048,Combat health and shield bars,All,96x12,2 types,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_049,Damage numbers,All,8x12 per glyph,4 styles,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_050,Status effect icons,All,16x16,8 icons,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_051,Target reticle,All,48x48,6 frames,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_052,"Victory, defeat and loot screens",All,512x288,3 screens,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_053,Pause and settings menu,All,384x384,1 screen,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_054,Save and load screen,All,384x96,3 slots,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_055,Game over screen,All,1024x576,1 screen,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_056,Loading screen,All,256x64,8 spinner frames,P2 Expansion,Not started,Not built,generic
+UI and Menus,UI_057,Credits screen,All,1024x576,1 screen,P2 Expansion,Not started,Not built,generic
+UI and Menus,UI_058,Tutorial hint bubbles,All,nine slice,3 hints,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_059,Planet title card,All,1024x256,3 cards x 12 frames,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_060,Favicon and app icon,All,32x32 and 512x512,2 sizes,P1 Combat update,Not started,Not built,generic
+UI and Menus,UI_061,Social preview and store banner,All,1200x630,1 banner,P2 Expansion,Not started,Not built,generic
+UI and Menus,UI_062,Screenshot frame,All,1920x1080,1 template,P2 Expansion,Not started,Not built,generic
+UI and Menus,UI_063,"Conquest building icon, Black Market Relay",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_064,"Conquest building icon, Slicing Hub",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_065,"Conquest building icon, Syndicate Casino",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_066,"Conquest building icon, Spice Refinery",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_067,"Conquest building icon, Syndicate Exchange Tower",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_068,"Conquest building icon, Safehouse Network",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_069,"Conquest building icon, Power Sub-Station",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_070,"Conquest building icon, Fusion Reactor",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_071,"Conquest building icon, Enforcer Barracks",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_072,"Conquest building icon, Motor Pool",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_073,"Conquest building icon, Droid Foundry",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_074,"Conquest building icon, War College",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_075,"Conquest building icon, Command Center",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_076,"Conquest building icon, War Rally Point",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_077,"Conquest building icon, Weapons Armory",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_078,"Conquest building icon, Reinforced Bunker",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_079,"Conquest building icon, Auto Turret Nest",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_080,"Conquest building icon, Shield Generator",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_081,"Conquest building icon, Field Medical Bay",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_082,"Conquest building icon, Intelligence Hub",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_083,"Conquest building icon, Orbital Battery",Conquest,48x48 icon and 32x32 board,"1 sprite, 4 frame idle",P1 Combat update,Not started,SVG placeholder,CQ.BUILDINGS
+UI and Menus,UI_084,Conquest sector illustrations (CQScene themes),Conquest,256x144,16 scenes,P2 Expansion,Not started,SVG placeholder (CQScene),16 sector themes
+UI and Menus,UI_085,"Conquest map (layered Coruscant cross section, pennants, lanes)",Conquest,1024x576,"1 map, lane 8 frames",P1 Combat update,Not started,SVG placeholder (CQMap),
+UI and Menus,UI_086,"Faction emblems (CSF, Black Sun, Exchange, KDY, KEF, Syndicate)",All,32x32,6 emblems,P0 Current game,Not started,CSS placeholder,
+FX and Animation,FX_001,"Ambient layer, basalt mist",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,1 zones
+FX and Animation,FX_002,"Ambient layer, cavern",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,1 zones
+FX and Animation,FX_003,"Ambient layer, datastream",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,3 zones
+FX and Animation,FX_004,"Ambient layer, embers",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P0 Current game,Not started,CSS placeholder,12 zones
+FX and Animation,FX_005,"Ambient layer, forge",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,2 zones
+FX and Animation,FX_006,"Ambient layer, foundry",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,1 zones
+FX and Animation,FX_007,"Ambient layer, lounge",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,2 zones
+FX and Animation,FX_008,"Ambient layer, mist",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,1 zones
+FX and Animation,FX_009,"Ambient layer, moonbase",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,1 zones
+FX and Animation,FX_010,"Ambient layer, neon haze",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,2 zones
+FX and Animation,FX_011,"Ambient layer, ringdeck",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,1 zones
+FX and Animation,FX_012,"Ambient layer, sky high",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,1 zones
+FX and Animation,FX_013,"Ambient layer, steam",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,2 zones
+FX and Animation,FX_014,"Ambient layer, traffic",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P0 Current game,Not started,CSS placeholder,11 zones
+FX and Animation,FX_015,"Ambient layer, warzone",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,1 zones
+FX and Animation,FX_016,"Ambient layer, wreck",All,full screen overlay or 8x8 particles,6 to 12 frames looping,P1 Combat update,Not started,CSS placeholder,1 zones
+FX and Animation,FX_017,Day and night tint,All,full screen,4 tints x 3 planets,P2 Expansion,Not started,Not built,generic
+FX and Animation,FX_018,Vignette and light cones,All,full screen,3 overlays,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_019,Screen shake and flash presets,All,full screen,3 presets,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_020,"Idle, sway and blink",All,32x48,4 to 6 frames each,P0 Current game,Not started,CSS placeholder,generic
+FX and Animation,FX_021,"Idle, Warden tail flick",Ferrowake,32x48,6 frames,P0 Current game,Not started,CSS placeholder,generic
+FX and Animation,FX_022,Player walk dust,All,16x16,4 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_023,Footstep splash,Verdanth,16x16,4 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_024,Interact highlight,All,32x32,6 frames,P0 Current game,Not started,CSS placeholder,generic
+FX and Animation,FX_025,Shard pickup burst,All,96x96,12 frames,P0 Current game,Not started,Not built,generic
+FX and Animation,FX_026,Shard glow aura,All,64x64,3 colors x 6 frames,P0 Current game,Not started,Not built,generic
+FX and Animation,FX_027,Alignment shift flash,All,full screen,"2 overlays, 8 frames",P0 Current game,Not started,Not built,generic
+FX and Animation,FX_028,Credits gain sparkle,All,32x32,6 frames,P0 Current game,Not started,Not built,generic
+FX and Animation,FX_029,Blaster bolt,All,16x8,3 colors x 4 parts,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_030,Lightsaber swing arcs,All,64x64,6 colors x 6 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_031,Lightsaber clash,All,48x48,6 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_032,Force push,All,96x96,8 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_033,Force pull,All,96x96,8 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_034,Force lightning style power,All,128x64,8 frames,P2 Expansion,Not started,Not built,generic
+FX and Animation,FX_035,Force heal,All,64x96,8 frames,P2 Expansion,Not started,Not built,generic
+FX and Animation,FX_036,Mind influence,All,64x64,8 frames,P2 Expansion,Not started,Not built,generic
+FX and Animation,FX_037,Force barrier,All,96x96,8 frames,P2 Expansion,Not started,Not built,generic
+FX and Animation,FX_038,Explosions,All,32x32 to 96x96,3 sizes x 10 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_039,Hit sparks and impact marks,All,16x16,3 types x 4 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_040,Stun and ion effects,All,32x32,6 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_041,Smoke grenade cloud,All,64x64,8 frames,P2 Expansion,Not started,Not built,generic
+FX and Animation,FX_042,Death and defeat dissolve,All,32x48,8 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_043,Level up burst,All,96x96,10 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_044,Door open and close,All,32x32,3 styles x 6 frames,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_045,Hyperspace streaks,All,full screen,8 frames looping,P0 Current game,Not started,Not built,generic
+FX and Animation,FX_046,Planet arrival transition,All,full screen,3 transitions x 12 frames,P0 Current game,Not started,Not built,generic
+FX and Animation,FX_047,Scene fade and iris wipes,All,full screen,2 transitions,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_048,Dialogue text effects,All,code plus overlay,3 effects,P1 Combat update,Not started,Not built,generic
+FX and Animation,FX_049,Thermal signature meter and heat warnings (Bador),Bador,96x16,4 states,P1 Combat update,Not started,CSS placeholder,thermal_index
+FX and Animation,FX_050,"Conquest attack lanes, orbital strike and unit effects",Conquest,64x64,8 frames each,P1 Combat update,Not started,SVG and CSS,
+Audio,AUD_001,"Music, title theme",All,2 to 3 min loop,1 track,P1 Combat update,Not started,Not built,generic
+Audio,AUD_002,"Music, hyperspace travel",All,1 min loop,1 track,P0 Current game,Not started,Not built,generic
+Audio,AUD_003,"Music, tense dialogue",All,1 to 2 min loop,1 track,P1 Combat update,Not started,Not built,generic
+Audio,AUD_004,"Music, standard combat",All,2 min loop,1 track,P1 Combat update,Not started,Not built,generic
+Audio,AUD_005,"Music, boss combat",All,2 min loop,4 tracks,P1 Combat update,Not started,Not built,generic
+Audio,AUD_006,"Music, victory and defeat stingers",All,5 to 10 sec,2 stingers,P1 Combat update,Not started,Not built,generic
+Audio,AUD_007,"Music, light and dark alignment themes",All,1 min loop,2 layers,P2 Expansion,Not started,Not built,generic
+Audio,AUD_008,Ambience beds,All,30 sec loops,5 loops,P0 Current game,Not started,Not built,generic
+Audio,AUD_009,Footsteps by surface,All,short,6 surfaces x 4 variants,P0 Current game,Not started,Not built,generic
+Audio,AUD_010,UI sounds,All,short,8 sounds,P0 Current game,Not started,Not built,generic
+Audio,AUD_011,Dialogue blips,All,short,6 blip sets,P1 Combat update,Not started,Not built,generic
+Audio,AUD_012,Shard sounds,All,short,3 sets,P0 Current game,Not started,Not built,generic
+Audio,AUD_013,Alignment shift stingers,All,1 to 2 sec,2 stingers,P0 Current game,Not started,Not built,generic
+Audio,AUD_014,Ship sounds,All,short to medium,5 sounds,P0 Current game,Not started,Not built,generic
+Audio,AUD_015,Door and machinery sounds,All,short,8 sounds,P1 Combat update,Not started,Not built,generic
+Audio,AUD_016,Lightsaber sounds,All,short,5 sounds,P1 Combat update,Not started,Not built,generic
+Audio,AUD_017,Blaster sounds,All,short,about 10 sounds,P1 Combat update,Not started,Not built,generic
+Audio,AUD_018,Force power sounds,All,short,5 sounds,P1 Combat update,Not started,Not built,generic
+Audio,AUD_019,Creature and droid sounds,All,short,about 12 sounds,P1 Combat update,Not started,Not built,generic
+Audio,AUD_020,Combat hits and deaths,All,short,about 8 sounds,P1 Combat update,Not started,Not built,generic
+Audio,AUD_021,Loot and credits sounds,All,short,4 sounds,P1 Combat update,Not started,Not built,generic
+Audio,AUD_022,Level up and quest complete,All,2 to 3 sec,2 stingers,P1 Combat update,Not started,Not built,generic
+Audio,AUD_023,"Music, Coruscant sky and mid levels",All,2 to 4 min loop,1 track,P0 Current game,Not started,Not built,
+Audio,AUD_024,"Music, Coruscant undercity",All,2 to 4 min loop,1 track,P0 Current game,Not started,Not built,
+Audio,AUD_025,"Music, Syndicate penthouse",All,2 to 4 min loop,1 track,P1 Combat update,Not started,Not built,
+Audio,AUD_026,"Music, Senatorial lounges",All,2 to 4 min loop,1 track,P1 Combat update,Not started,Not built,
+Audio,AUD_027,"Music, Kuat orbit ring",All,2 to 4 min loop,1 track,P1 Combat update,Not started,Not built,
+Audio,AUD_028,"Music, Bador surface and war zones",All,2 to 4 min loop,1 track,P1 Combat update,Not started,Not built,
+Audio,AUD_029,"Music, Deep caverns and Zora IV",All,2 to 4 min loop,1 track,P1 Combat update,Not started,Not built,
+Audio,AUD_030,"Music, Conquest strategy map",All,2 to 4 min loop,1 track,P1 Combat update,Not started,Not built,
