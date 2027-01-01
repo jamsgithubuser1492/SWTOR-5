@@ -7343,7 +7343,7 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101e';
+const ASSET_V = '20270101f';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
@@ -7359,7 +7359,12 @@ const DOOR_ART = { src: 'assets/sprites/env_door.png', cw: 64, ch: 72 };
 const CONSOLE_ART = { src: 'assets/sprites/env_console.png', frames: 4 };
 const CRATE_ART = { srcs: ['assets/sprites/env_crate_stack.png', 'assets/sprites/env_crate_stack2.png'] };
 const TAXI_ART = { src: 'assets/sprites/env_airtaxi.png', shown: ['clean', 'official', 'worn'] };
-// Tile indexes into the floor strip: 0 plate, 1 stone mosaic, 2 circuit conduit, 3 grate, 4 gold trim, 5 hazard panel, 6 glass holo, 7 trim band.
+const GROUND_KINDS = { traffic: 'slab', sky_high: 'slab', neon_haze: 'deck', lounge: 'deck', embers: 'flag', steam: 'flag', datastream: 'deck' };
+function mixHex(a, b, t) {
+  const pa = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), pb = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16));
+  return '#' + pa.map((v, i) => Math.round(v + (pb[i] - v) * t).toString(16).padStart(2, '0')).join('');
+}
+// Tile indexes into the floor strip (older tile floor, kept for reference): 0 plate, 1 stone mosaic, 2 circuit conduit, 3 grate, 4 gold trim, 5 hazard panel, 6 glass holo, 7 trim band.
 // Each zone ambient picks a main tile and three supporting tiles. Regions of 4 by 4 tiles share a choice so rooms read as zoned floors.
 const FLOOR_SETS = {
   traffic:   [0, 4, 3, 1],
@@ -7381,7 +7386,7 @@ function npcSpriteSheet(npc) {
 }
 function stepDir(dx, dy) { return dy < 0 ? 'up' : dy > 0 ? 'down' : dx < 0 ? 'left' : 'right'; }
 if (typeof Image !== 'undefined') {
-  [WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, TAXI_ART.src, ...CRATE_ART.srcs].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
+  ['assets/sprites/env_ground_slab.png', 'assets/sprites/env_ground_deck.png', 'assets/sprites/env_ground_flag.png', WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, TAXI_ART.src, ...CRATE_ART.srcs].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
   Object.values(SPRITE_SHEETS).forEach((sh) => { const im = new Image(); im.src = sh.src + '?v=' + ASSET_V; });
   const fi = new Image(); fi.src = FLOOR_ART.src + '?v=' + ASSET_V;
 }
@@ -7465,11 +7470,10 @@ function EnvCrateSprite({ variant }) {
 function floorBackground(zone, x, y) {
   const h = hash(x, y);
   if (zone.textureId === 'coruscant') {
-    const set = FLOOR_SETS[zone.ambient] || FLOOR_SETS.traffic;
-    const r = hash(x >> 2, y >> 2);
-    const idx = r < 68 ? set[0] : r < 90 ? set[1] : r < 98 ? set[2] : set[3];
-    const tint = zone.floorColor + '40';
-    return `linear-gradient(${tint}, ${tint}), url(${FLOOR_ART.src}?v=${ASSET_V}) ${-idx * 32}px 0 / ${FLOOR_ART.count * 32}px 32px ${zone.floorColor}`;
+    // One continuous ground per zone: faint grain and seams laid over the zone colour, anchored to world tiles so
+    // nothing repeats or catches the light per tile.
+    const kind = GROUND_KINDS[zone.ambient] || 'slab';
+    return `url(assets/sprites/env_ground_${kind}.png?v=${ASSET_V}) ${-(x % 16) * 32}px ${-(y % 16) * 32}px / 512px 512px, ${mixHex(zone.floorColor, '#454b5e', 0.62)}`;
   }
   if (zone.textureId === 'kuati') {
     if (h < 14) return `linear-gradient(135deg, ${zone.floorAlt}, ${zone.floorColor})`;

@@ -130,6 +130,90 @@ for i in range(8):
 Image.fromarray(np.clip(muted, 0, 255).astype(np.uint8), 'RGB').save(OUT + 'env_floor_muted.png')
 manifest['floor_muted'] = {'tile': 64, 'count': 8}
 
+# ---- Ground textures: seamless 512x512 overlays (16x16 tiles) with no baked lighting ----
+# Transparent layers of dark grain and faint seams laid over each zone's own floor colour. They are positioned by
+# world tile coordinates, so a seam or stain runs straight across tile borders and nothing repeats per tile.
+G = 512
+rng = np.random.default_rng(1312)
+fx = np.fft.fftfreq(G)[:, None]
+fy = np.fft.fftfreq(G)[None, :]
+
+
+def pnoise(sigma):
+    w = rng.standard_normal((G, G))
+    f = np.fft.fft2(w) * np.exp(-2 * np.pi ** 2 * sigma ** 2 * (fx ** 2 + fy ** 2))
+    n = np.real(np.fft.ifft2(f))
+    return n / n.std()
+
+
+def torus_voronoi(cells, jitter=0.7):
+    step = G / cells
+    pts = []
+    for i in range(cells):
+        for j in range(cells):
+            pts.append(((i + 0.5 + (rng.random() - 0.5) * jitter) * step, (j + 0.5 + (rng.random() - 0.5) * jitter) * step))
+    pts = np.array(pts)
+    yy, xx = np.mgrid[0:G, 0:G].astype(float)
+    best = np.full((G, G), 1e9)
+    second = np.full((G, G), 1e9)
+    idx = np.zeros((G, G), int)
+    for k, (px, py) in enumerate(pts):
+        dx = np.abs(xx - px); dx = np.minimum(dx, G - dx)
+        dy = np.abs(yy - py); dy = np.minimum(dy, G - dy)
+        d = np.sqrt(dx * dx + dy * dy)
+        m = d < best
+        second = np.where(m, best, np.minimum(second, d))
+        idx = np.where(m, k, idx)
+        best = np.where(m, d, best)
+    return idx, second - best
+
+
+def compose(seam, cell_tone, name, seam_alpha=0.26):
+    fine, mid, large = pnoise(0.9), pnoise(7), pnoise(45)
+    v = 0.045 * fine + 0.04 * mid + 0.035 * large + 0.035 * cell_tone
+    # a few scuffs: short dark strokes, wrapped so the texture stays seamless
+    sc = np.zeros((G, G))
+    for _ in range(70):
+        x0, y0 = rng.integers(0, G, 2)
+        ln = rng.integers(6, 22)
+        ang = rng.random() * np.pi
+        for t in range(ln):
+            sc[(int(y0 + t * np.sin(ang))) % G, (int(x0 + t * np.cos(ang))) % G] = 1
+    v = v - 0.10 * sc
+    dark = np.clip(-v, 0, 0.32)
+    light = np.clip(v, 0, 0.32) * 0.55
+    dark = np.maximum(dark, seam * seam_alpha)
+    rgba = np.zeros((G, G, 4))
+    rgba[:, :, :3] = np.where((light > dark)[:, :, None], np.array([188, 196, 214]), np.array([4, 5, 10]))
+    rgba[:, :, 3] = np.maximum(dark, np.where(seam > 0.05, 0, light)) * 255
+    Image.fromarray(rgba.astype(np.uint8), 'RGBA').save(OUT + name)
+
+
+yy, xx = np.mgrid[0:G, 0:G]
+
+
+def grid_seam(w, h, offset_rows=False):
+    """Seam mask plus a tone per plate for plates of w by h pixels (running bond when offset_rows)."""
+    row = yy // h
+    xs = (xx + (row % 2) * (w // 2 if offset_rows else 0)) % G
+    col = xs // w
+    sx = np.minimum(xs % w, w - xs % w)
+    sy = np.minimum(yy % h, h - yy % h)
+    seam = ((sx < 1.0) | (sy < 1.0)).astype(float)
+    tone = rng.standard_normal((G // h + 1, G // w + 1))
+    t = tone[row, col]
+    return seam, t / 1.5
+
+
+seam, tone = grid_seam(64, 64)
+compose(seam, tone, 'env_ground_slab.png')
+seam, tone = grid_seam(128, 64, True)
+compose(seam, tone, 'env_ground_deck.png')
+cid, gap = torus_voronoi(8)
+ctone = rng.standard_normal(64)[cid] / 1.5
+compose((gap < 2.0).astype(float), ctone, 'env_ground_flag.png', 0.30)
+manifest['ground'] = {'size': G, 'kinds': ['slab', 'deck', 'flag']}
+
 old = json.load(open(OUT + 'manifest.json'))
 old['env'] = manifest
 json.dump(old, open(OUT + 'manifest.json', 'w'), indent=1)

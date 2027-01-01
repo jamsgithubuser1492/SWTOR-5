@@ -70,6 +70,14 @@
   "floor_muted": {
    "tile": 64,
    "count": 8
+  },
+  "ground": {
+   "size": 512,
+   "kinds": [
+    "slab",
+    "deck",
+    "flag"
+   ]
   }
  }
 }
