@@ -93,3 +93,7 @@ Raw sheets live in `assets/source/`. `python3 .claude/art/cut_sheets.py` mattes 
 ## Environment sheets wired (2027-01-01, batch 2)
 
 `python3 .claude/art/cut_env.py` cuts wall faces (4 lit panels), the rim plate colour, door states (closed, opening, open), console frames (4) and the crate stack into `assets/sprites/`. In code: `coruscantWall()` (Coruscant textured zones only: a wall with open ground to its south shows a lit face, the row above is the rim plate, deep wall masses are void), `DoorSprite` and `doorState()` (opens as the player approaches, locked doors stay closed), `EnvConsoleSprite` and `EnvCrateSprite` (used by `PropConsole` and `PropCrateStack` for every variant, switch off with `ART_PNG_PROPS`). The ENV_002 sheet was another floor variant, so it is parked in `assets/source/` unused. Snapshots must be written inside the repo (`--out .`) so image paths resolve.
+
+## Batch 3 (2027-01-01)
+
+Crate stack variant 2 (`env_crate_stack2.png`, chosen by variant name), the air taxi (`env_airtaxi.png`, parked on the terminal pad for the clean, official and worn variants) and the yellow AirTaxi droid sheet (`chr_droid_yellow`, used by NPC ids `at9` and `at11`). Re-run `cut_sheets.py` first and `cut_env.py` second, because the first rewrites `manifest.json`.

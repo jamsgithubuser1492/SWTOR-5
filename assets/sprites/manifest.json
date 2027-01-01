@@ -27,6 +27,13 @@
    "cellH": 96,
    "cols": 12,
    "rows": 4
+  },
+  "chr_droid_yellow": {
+   "file": "chr_droid_yellow.png",
+   "cellW": 92,
+   "cellH": 96,
+   "cols": 12,
+   "rows": 4
   }
  },
  "floors": {
@@ -53,7 +60,12 @@
   },
   "crate": {
    "w": 192,
-   "h": 128
+   "h": 128,
+   "variants": 2
+  },
+  "airtaxi": {
+   "w": 81,
+   "h": 88
   }
  }
 }

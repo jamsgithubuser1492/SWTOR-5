@@ -7343,11 +7343,12 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101b';
+const ASSET_V = '20270101c';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
   droid_dark:   { src: 'assets/sprites/chr_droid_dark.png',   cw: 92, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  droid_yellow: { src: 'assets/sprites/chr_droid_yellow.png', cw: 92, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   droid_orange: { src: 'assets/sprites/chr_droid_orange.png', cw: 90, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   guard:        { src: 'assets/sprites/chr_guard.png',        cw: 90, ch: 96, idle: [0, 1, 2, 1],       sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
 };
@@ -7356,7 +7357,8 @@ const FLOOR_ART = { src: 'assets/sprites/env_floor_coruscant.png', tile: 64, cou
 const WALL_ART = { faces: 'assets/sprites/env_wall_faces.png', count: 4, cap: '#2d3140', rim: '#7d86a0', void: '#0d0f18' };
 const DOOR_ART = { src: 'assets/sprites/env_door.png', cw: 64, ch: 72 };
 const CONSOLE_ART = { src: 'assets/sprites/env_console.png', frames: 4 };
-const CRATE_ART = { src: 'assets/sprites/env_crate_stack.png' };
+const CRATE_ART = { srcs: ['assets/sprites/env_crate_stack.png', 'assets/sprites/env_crate_stack2.png'] };
+const TAXI_ART = { src: 'assets/sprites/env_airtaxi.png', shown: ['clean', 'official', 'worn'] };
 // Tile indexes into the floor strip: 0 plate, 1 stone mosaic, 2 circuit conduit, 3 grate, 4 gold trim, 5 hazard panel, 6 glass holo, 7 trim band.
 // Each zone ambient picks a main tile and three supporting tiles. Regions of 4 by 4 tiles share a choice so rooms read as zoned floors.
 const FLOOR_SETS = {
@@ -7370,14 +7372,16 @@ const FLOOR_SETS = {
 };
 // Droids that read as security or archive units use the dark frame; everything else uses the orange utility frame.
 const DARK_DROIDS = new Set(['ast4_security_droid', 'unit_7n4', 'oza2', 'echo7_npc', 'echo7_prime', 'ph_concierge', 'cavern_unit_8x']);
+// AirTaxi pilots wear the yellow taxi livery.
+const YELLOW_DROIDS = new Set(['at9', 'at11']);
 function npcSpriteSheet(npc) {
   if (npc.kind === 'republic_guard') return 'guard';
-  if (npc.kind === 'droid') return DARK_DROIDS.has(npc.id) ? 'droid_dark' : 'droid_orange';
+  if (npc.kind === 'droid') return YELLOW_DROIDS.has(npc.id) ? 'droid_yellow' : DARK_DROIDS.has(npc.id) ? 'droid_dark' : 'droid_orange';
   return null;
 }
 function stepDir(dx, dy) { return dy < 0 ? 'up' : dy > 0 ? 'down' : dx < 0 ? 'left' : 'right'; }
 if (typeof Image !== 'undefined') {
-  [WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, CRATE_ART.src].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
+  [WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, TAXI_ART.src, ...CRATE_ART.srcs].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
   Object.values(SPRITE_SHEETS).forEach((sh) => { const im = new Image(); im.src = sh.src + '?v=' + ASSET_V; });
   const fi = new Image(); fi.src = FLOOR_ART.src + '?v=' + ASSET_V;
 }
@@ -7452,8 +7456,10 @@ function EnvConsoleSprite() {
   const f = seq[Math.floor(Date.now() / 240) % seq.length];
   return <div style={{ position:'absolute', inset:0, backgroundImage:`url(${CONSOLE_ART.src}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:`${CONSOLE_ART.frames * 100}% 100%`, backgroundPosition:`${f * 100 / (CONSOLE_ART.frames - 1)}% 0` }} />;
 }
-function EnvCrateSprite() {
-  return <div style={{ position:'absolute', inset:0, backgroundImage:`url(${CRATE_ART.src}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:'contain', backgroundPosition:'center bottom' }} />;
+function EnvCrateSprite({ variant }) {
+  // Two stack designs; the variant name picks one so each kind of crate keeps a stable look.
+  const k = (variant || '').split('').reduce((a, ch) => a + ch.charCodeAt(0), 0) % CRATE_ART.srcs.length;
+  return <div style={{ position:'absolute', inset:0, backgroundImage:`url(${CRATE_ART.srcs[k]}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:'contain', backgroundPosition:'center bottom' }} />;
 }
 
 function floorBackground(zone, x, y) {
@@ -13904,6 +13910,7 @@ function PropAirTaxi({ variant }) {
   const c = TAXI_CFG[variant] || TAXI_CFG.worn;
   const s = SCR[c.scr], S = ART.signal, B = c.body;
   return (
+    <React.Fragment>
     <svg viewBox="0 0 64 64" width="64" height="64" style={PROP_STYLE}>
       <PropShadow cx={32} cy={59} rx={28} ry={3.6} />
       {/* painted landing mark with corner lamps */}
@@ -13932,6 +13939,10 @@ function PropAirTaxi({ variant }) {
       {c.grime && <Grime x={9} y={16} w={20} h={36} seed={21} n={5} op={0.25} />}
       <Grime x={9} y={16} w={20} h={36} seed={22} n={3} op={0.12} /><Scuff x={9} y={18} w={20} h={34} seed={23} n={6} c={B} />
     </svg>
+    {TAXI_ART.shown.includes(variant) && (
+      <div style={{ position:'absolute', left:31, top:14, width:33, height:36, pointerEvents:'none', backgroundImage:`url(${TAXI_ART.src}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:'contain', backgroundPosition:'center bottom' }} />
+    )}
+    </React.Fragment>
   );
 }
 
@@ -14593,7 +14604,7 @@ function CrateBox({ x, y, w, h, c = 'dark', hz = true, k = 1.6, cols, rows }) {
 }
 
 function PropCrateStack({ variant }) {
-  if (ART_PNG_PROPS) return <EnvCrateSprite />;
+  if (ART_PNG_PROPS) return <EnvCrateSprite variant={variant} />;
   const S = ART.signal;
   let body = null;
   if (variant === 'agri') {

@@ -95,16 +95,26 @@ csheet.save(OUT + 'env_console.png')
 manifest['console'] = {'side': side, 'frames': 4}
 
 # ---- Crate stack ----
-cr = soft_matte(Image.open(SRC + 'ENV_045_prop_crate_stack_v1.jpg'))
-cr = cr.crop(bbox(cr, 2))
 cw, ch = 192, 128
-sc = min(cw / cr.width, ch / cr.height)
-nw, nh = round(cr.width * sc), round(cr.height * sc)
-cr = premul_resize(cr, (nw, nh))
-canvas = Image.new('RGBA', (cw, ch))
-canvas.paste(cr, ((cw - nw) // 2, ch - nh), cr)
-canvas.save(OUT + 'env_crate_stack.png')
-manifest['crate'] = {'w': cw, 'h': ch}
+for out_name, src_name in [('env_crate_stack.png', 'ENV_045_prop_crate_stack_v1.jpg'), ('env_crate_stack2.png', 'ENV_045_prop_crate_stack_v2.jpg')]:
+    cr = soft_matte(Image.open(SRC + src_name))
+    cr = cr.crop(bbox(cr, 2))
+    sc = min(cw / cr.width, ch / cr.height)
+    nw, nh = round(cr.width * sc), round(cr.height * sc)
+    cr = premul_resize(cr, (nw, nh))
+    canvas = Image.new('RGBA', (cw, ch))
+    canvas.paste(cr, ((cw - nw) // 2, ch - nh), cr)
+    canvas.save(OUT + out_name)
+manifest['crate'] = {'w': cw, 'h': ch, 'variants': 2}
+
+# ---- Air taxi (parked on the terminal landing mark) ----
+tx = soft_matte(Image.open(SRC + 'ENV_046_prop_airtaxi1.jpg'))
+tx = tx.crop(bbox(tx, 2))
+th = 88
+tw = round(tx.width * th / tx.height)
+tx = premul_resize(tx, (tw, th))
+tx.save(OUT + 'env_airtaxi.png')
+manifest['airtaxi'] = {'w': tw, 'h': th}
 
 old = json.load(open(OUT + 'manifest.json'))
 old['env'] = manifest
