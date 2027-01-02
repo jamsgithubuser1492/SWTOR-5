@@ -7650,7 +7650,7 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101r';
+const ASSET_V = '20270101s';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
@@ -7805,9 +7805,10 @@ function DecalLayer({ zone, map, camX, camY }) {
   );
 }
 // An air taxi passes high over the streets of the public Coruscant zones now and then. Purely visual, never blocks clicks or movement.
-const FLYBY_AMBIENTS = new Set(['traffic', 'sky_high', 'neon_haze']);
+// Only open air zones see speeders overhead: streets, plazas, bays and promenades with sky above them. Never interiors (apartments, the precinct, the penthouse), tunnels, the undercity or anywhere deep underground.
+const FLYBY_ZONES = new Set(['spaceport', 'market', 'plaza', 'commercial', 'speeder1', 'speeder2', 'sky_market', 'sky_customs', 'lower_sky_market', 'senate_district']);
 function TaxiFlyby({ zone }) {
-  if (!zone || zone.textureId !== 'coruscant' || !FLYBY_AMBIENTS.has(zone.ambient)) return null;
+  if (!zone || zone.textureId !== 'coruscant' || !FLYBY_ZONES.has(zone.id)) return null;
   let h = 0; for (const c of zone.id) h = (h * 31 + c.charCodeAt(0)) % 9973;
   // Each speeder whips across the screen in about a second, then the lane stays quiet for a few seconds. Streaks and a hard shadow sell the speed.
   const mk = (dir, top, dur, delay, w, key, arc) => {
@@ -9263,9 +9264,10 @@ function CoruscantBackdrop({ accent, accentDim }) {
   );
 }
 
-function AmbientLayer({ kind, accent }) {
+function AmbientLayer({ kind, accent, zoneId }) {
   const particles = Array.from({ length: 14 });
   if (kind === 'traffic') {
+    if (zoneId && !FLYBY_ZONES.has(zoneId)) return null;
     return (
       <div style={{ position:'absolute',inset:0,overflow:'hidden',pointerEvents:'none',opacity:0.7 }}>
         {particles.map((_,i) => {
@@ -26051,7 +26053,7 @@ function StarWarsRPG() {
     <div style={{ minHeight:'100vh',background:zone.bg,color:'#C9C5BE',fontFamily:"'IBM Plex Mono',ui-monospace,monospace",display:'flex',flexDirection:'column',gap:10,padding:'16px 16px 20px',position:'relative',overflow:'hidden',transition:'background 0.6s ease' }}>
       <GlobalAnimations />
       {zone.textureId === 'coruscant' && <CoruscantBackdrop accent={zone.accent} accentDim={zone.accentDim} />}
-      <AmbientLayer kind={zone.ambient} accent={zone.accent} />
+      <AmbientLayer kind={zone.ambient} accent={zone.accent} zoneId={zone.id} />
 
       <div style={{ display:'flex',justifyContent:'space-between',alignItems:'baseline',position:'relative',zIndex:2 }}>
         <div>
