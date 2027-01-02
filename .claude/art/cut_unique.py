@@ -32,6 +32,9 @@ FOUR = {
     'chr_horace': ('CHR_horace_vane.jpg', [0, 3, 1, 2], 13),
     'chr_reya': ('CHR_reya_slicer.jpg', [0, 3, 1, 2], 13),
     'chr_malak': ('CHR_malak_pit_boss.jpg', [0, 3, 1, 2], 13),
+    'chr_slickmarlo': ('CHR_slick_marlo.jpg', [0, 3, 1, 2], 13),
+    'chr_officervane': ('CHR_officer_vane.jpg', [0, 3, 1, 2], 13),
+    'chr_jon': ('CHR_jon.jpg', [0, 3, 1, 2], 13),
 }
 TWELVE = {
     'chr_marine': ('CHR_kdy_marine.jpg', 4, [0, 1, 2, 3]),

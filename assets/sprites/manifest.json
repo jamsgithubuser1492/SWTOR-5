@@ -188,6 +188,27 @@
       "cellH": 96,
       "cols": 12,
       "rows": 4
+    },
+    "chr_slickmarlo": {
+      "file": "chr_slickmarlo.png",
+      "cellW": 56,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_officervane": {
+      "file": "chr_officervane.png",
+      "cellW": 50,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_jon": {
+      "file": "chr_jon.png",
+      "cellW": 52,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
     }
   },
   "floors": {

@@ -147,3 +147,9 @@ Rebuild order from the repo root: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`, 
 
 Cut by `cut_unique.py` (four frame grey sheets rebuilt as 12 by 4 atlases). Malis rows run down, up, left, right. The other four run down, left, right, up and are reordered. Left and right were judged by eye from the sheets, so if a character looks backwards when walking, swap the two middle entries of its order list in `FOUR`.
 - `black_sun_vigo` (Malis), `agent_kaelen_sis` and `kaelen_twi` (Kaelen), `horace_vane`, `reya_shadow`, `malak_shadow` use them through `SPRITE_OVERRIDES`.
+
+
+## Batch 10 (Slick Marlo, Officer Vane, Jon)
+
+Cut by `cut_unique.py` (chr_slickmarlo, chr_officervane, chr_jon), all with source rows down, left, right, up. `SPRITE_OVERRIDES`: marlo, marlo_sky, marlo_1100 use `slickmarlo` (no longer the generic broker); vane, vane_sky, vane_freight, vane_academy use `officervane`; jon_spaceport, jon_apartment, jon_penthouse use `jon`.
+`ENV_003_wall_corners.jpg` is the same sheet already used for end posts and the pillar. `ENV_002_floor_edges_v2.jpg` is still too faint to read at 1x (pieces nearly the same tone as the background), so it stays parked in `assets/source/` and contact shadows remain drawn in code.
