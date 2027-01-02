@@ -153,6 +153,41 @@
       "cellH": 96,
       "cols": 12,
       "rows": 4
+    },
+    "chr_malis": {
+      "file": "chr_malis.png",
+      "cellW": 54,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_kaelen": {
+      "file": "chr_kaelen.png",
+      "cellW": 50,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_horace": {
+      "file": "chr_horace.png",
+      "cellW": 50,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_reya": {
+      "file": "chr_reya.png",
+      "cellW": 46,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_malak": {
+      "file": "chr_malak.png",
+      "cellW": 72,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
     }
   },
   "floors": {

@@ -27,6 +27,11 @@ FOUR = {
     'chr_varek': ('CHR_varek_korr.jpg', [0, 3, 1, 2], 16),
     'chr_vael': ('CHR_commander_vael.jpg', [0, 1, 2, 3], 11),
     'chr_moira': ('CHR_baroness_moira.jpg', [0, 1, 2, 3], 11),
+    'chr_malis': ('CHR_malis.jpg', [0, 1, 2, 3], 13),
+    'chr_kaelen': ('CHR_kaelen_ghost.jpg', [0, 3, 1, 2], 13),
+    'chr_horace': ('CHR_horace_vane.jpg', [0, 3, 1, 2], 13),
+    'chr_reya': ('CHR_reya_slicer.jpg', [0, 3, 1, 2], 13),
+    'chr_malak': ('CHR_malak_pit_boss.jpg', [0, 3, 1, 2], 13),
 }
 TWELVE = {
     'chr_marine': ('CHR_kdy_marine.jpg', 4, [0, 1, 2, 3]),

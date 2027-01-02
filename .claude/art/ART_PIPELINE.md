@@ -141,3 +141,9 @@ Rebuild order from the repo root: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`, 
 - Unique characters (`chr_varek`, `chr_vael`, `chr_moira`): the sheets have only 4 frames per direction on a grey background, so `cut_unique.py` rebuilds them as standard 12 by 4 atlases (idle is frame 0, talk uses frames 0 and 2, walk is the 4 frame cycle in columns 6 to 9). Varek's source rows run down, left, right, up and are reordered. Grey sheets skip the painted shadow key, which would erase dark armor.
 - KDY marine (`chr_marine`): used by every kind `kdy_security_marine` NPC. Human cantina owner (`chr_cantina_h`): forge_bartender. Alien cantina owner stays on promenade_vendor.
 - Sprite overrides in `SPRITE_OVERRIDES`: varek_korr, commander_vael, baroness_moira_kuat.
+
+
+## Batch 9 (named characters: Malis, Kaelen, Horace Vane, Reya, Malak)
+
+Cut by `cut_unique.py` (four frame grey sheets rebuilt as 12 by 4 atlases). Malis rows run down, up, left, right. The other four run down, left, right, up and are reordered. Left and right were judged by eye from the sheets, so if a character looks backwards when walking, swap the two middle entries of its order list in `FOUR`.
+- `black_sun_vigo` (Malis), `agent_kaelen_sis` and `kaelen_twi` (Kaelen), `horace_vane`, `reya_shadow`, `malak_shadow` use them through `SPRITE_OVERRIDES`.

@@ -341,7 +341,7 @@ Characters,CHR_090,"NPC map sprite, pit fighter",All,32x48,"idle 4, talk 4, walk
 Characters,CHR_091,"NPC portrait, pit fighter",All,128x128,4 expressions,P0 Current game,Not started,SVG placeholder,Voss
 Characters,CHR_092,"NPC map sprite, senator",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Undersecretary Meln
 Characters,CHR_093,"NPC portrait, senator",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Undersecretary Meln
-Characters,CHR_094,"NPC map sprite, senator horace",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Senator Horace Vane
+Characters,CHR_094,"NPC map sprite, senator horace",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Done (wired),SVG placeholder,1 NPCs: Senator Horace Vane
 Characters,CHR_095,"NPC portrait, senator horace",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Senator Horace Vane
 Characters,CHR_096,"NPC map sprite, sis agent",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,1 NPCs: Agent Kaelen (SIS)
 Characters,CHR_097,"NPC portrait, sis agent",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,Agent Kaelen (SIS)
@@ -385,7 +385,7 @@ Characters,CHR_134,"Enemy, Black Sun Striker",All,48x64 tactical and 96x128 duel
 Characters,CHR_135,"Enemy, Black Sun Guard",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),black_sun_vigo_guard
 Characters,CHR_136,"Enemy, Exchange Bounty Hunter",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),exchange_bounty_hunter
 Characters,CHR_137,"Enemy, Anzati Assassin",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),anzati_assassin
-Characters,CHR_138,"Enemy, Malak",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),malak_enforcer
+Characters,CHR_138,"Enemy, Malak",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Done (wired),SVG placeholder (EnemySprite),malak_enforcer
 Characters,CHR_139,"Enemy, Jon Vane",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),jon_vane
 Characters,CHR_140,"Enemy, Syndicate Thug",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),syndicate_thug
 Characters,CHR_141,"Enemy, Kesh",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,SVG placeholder (EnemySprite),kesh_sith
