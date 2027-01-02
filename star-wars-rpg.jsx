@@ -16,8 +16,10 @@ function GlobalAnimations() {
       @keyframes twinkle { 0%,100%{opacity:0.15;}50%{opacity:0.9;} }
       @keyframes door-pulse { 0%,100%{opacity:0.5;}50%{opacity:0.95;} }
       @keyframes steam-rise { 0%,100%{opacity:0;transform:translateY(0);}30%{opacity:0.7;}100%{transform:translateY(-10px);} }
-      @keyframes taxi-fly-r { 0%,70%{transform:translateX(-170px);opacity:0;} 72%{opacity:0.92;} 98%{opacity:0.92;} 100%{transform:translateX(700px);opacity:0;} }
-      @keyframes taxi-fly-l { 0%,70%{transform:translateX(700px);opacity:0;} 72%{opacity:0.92;} 98%{opacity:0.92;} 100%{transform:translateX(-170px);opacity:0;} }
+      @keyframes taxi-fly-r { 0%{transform:translateX(-190px);opacity:0;} 1%{opacity:0.95;} 8%{opacity:0.95;} 9%{transform:translateX(740px);opacity:0;} 100%{transform:translateX(740px);opacity:0;} }
+      @keyframes taxi-fly-l { 0%{transform:translateX(740px);opacity:0;} 1%{opacity:0.95;} 8%{opacity:0.95;} 9%{transform:translateX(-190px);opacity:0;} 100%{transform:translateX(-190px);opacity:0;} }
+      @keyframes zip-r { 0%{transform:translateX(-120px);opacity:0;} 2%{opacity:1;} 20%{opacity:1;} 22%{transform:translateX(760px);opacity:0;} 100%{transform:translateX(760px);opacity:0;} }
+      @keyframes zip-l { 0%{transform:translateX(760px);opacity:0;} 2%{opacity:1;} 20%{opacity:1;} 22%{transform:translateX(-120px);opacity:0;} 100%{transform:translateX(-120px);opacity:0;} }
       @keyframes street-hover { 0%,100%{transform:translateY(0);}50%{transform:translateY(-2px);} }
       @keyframes traffic-drift { 0%{transform:translateX(-60px);opacity:0;}12%{opacity:0.9;}88%{opacity:0.9;}100%{transform:translateX(60px);opacity:0;} }
       @keyframes embers-drift { 0%{transform:translateY(0);opacity:0;}10%{opacity:0.9;}100%{transform:translateY(-320px);opacity:0;} }
@@ -7648,7 +7650,7 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101o';
+const ASSET_V = '20270101p';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
@@ -7807,13 +7809,24 @@ const FLYBY_AMBIENTS = new Set(['traffic', 'sky_high', 'neon_haze']);
 function TaxiFlyby({ zone }) {
   if (!zone || zone.textureId !== 'coruscant' || !FLYBY_AMBIENTS.has(zone.ambient)) return null;
   let h = 0; for (const c of zone.id) h = (h * 31 + c.charCodeAt(0)) % 9973;
-  const dur = 38 + (h % 9);
-  const mk = (dir, top, delay) => (
-    <div style={{ position: 'absolute', left: 0, top, width: 86, zIndex: 8, pointerEvents: 'none', opacity: 0, animation: `taxi-fly-${dir === 'r' ? 'r' : 'l'} ${dur}s linear ${delay}s infinite`, filter: 'drop-shadow(0 18px 7px rgba(0,0,0,0.5))' }}>
-      <img alt="" draggable={false} src={`assets/sprites/env_taxi_${dir === 'r' ? 'r' : 'l'}.png?v=${ASSET_V}`} style={{ width: 86, display: 'block' }} />
-    </div>
+  // Each speeder whips across the screen in about a second, then the lane stays quiet for a few seconds. Streaks and a hard shadow sell the speed.
+  const mk = (dir, top, dur, delay, w, key) => {
+    const r = dir === 'r';
+    return (
+      <div key={key} style={{ position: 'absolute', left: 0, top, width: w, zIndex: 8, pointerEvents: 'none', opacity: 0, animation: `taxi-fly-${r ? 'r' : 'l'} ${dur}s linear ${delay}s infinite` }}>
+        <div style={{ position: 'absolute', top: '42%', height: 3, width: w * 2.4, [r ? 'right' : 'left']: '72%', background: `linear-gradient(${r ? 270 : 90}deg, rgba(255,214,150,0.0), rgba(255,214,150,0.55))`, borderRadius: 3 }} />
+        <div style={{ position: 'absolute', top: '58%', height: 2, width: w * 1.6, [r ? 'right' : 'left']: '60%', background: `linear-gradient(${r ? 270 : 90}deg, rgba(120,200,255,0.0), rgba(120,200,255,0.45))`, borderRadius: 2 }} />
+        <img alt="" draggable={false} src={`assets/sprites/env_taxi_${r ? 'r' : 'l'}.png?v=${ASSET_V}`} style={{ width: w, display: 'block', filter: 'drop-shadow(0 16px 6px rgba(0,0,0,0.5))' }} />
+      </div>
+    );
+  };
+  return (
+    <React.Fragment>
+      {mk('r', 24 + (h % 36), 7 + (h % 4), -(h % 5), 86, 'a')}
+      {mk('l', 150 + (h % 60), 9 + (h % 5), -(3 + (h % 4)), 86, 'b')}
+      {mk('r', 96 + (h % 40), 13 + (h % 5), -(8 + (h % 3)), 58, 'c')}
+    </React.Fragment>
   );
-  return <React.Fragment>{mk('r', 26 + (h % 40), -(h % 13))}{mk('l', 150 + (h % 60), -(dur / 2 + (h % 7)))}</React.Fragment>;
 }
 function stepDir(dx, dy) { return dy < 0 ? 'up' : dy > 0 ? 'down' : dx < 0 ? 'left' : 'right'; }
 if (typeof Image !== 'undefined') {
@@ -9255,15 +9268,18 @@ function AmbientLayer({ kind, accent }) {
   if (kind === 'traffic') {
     return (
       <div style={{ position:'absolute',inset:0,overflow:'hidden',pointerEvents:'none',opacity:0.7 }}>
-        {particles.map((_,i) => (
-          <div key={i} style={{ position:'absolute',left:`${(i*37)%100}%`,top:`${8+((i*13)%55)}%`,animation:`traffic-drift ${5+(i%5)}s linear ${(i%7)*0.6}s infinite` }}>
-            <svg viewBox="0 0 24 10" width="22" height="9" style={{ overflow:'visible' }}>
-              <rect x="-14" y="4" width="14" height="1.4" fill={accent} opacity="0.35" />
-              <path d="M2 5 Q6 2 12 3 L20 4 Q22 5 20 6 L12 7 Q6 8 2 5 Z" fill={accent} opacity="0.95" />
-              <circle cx="9" cy="5" r="0.8" fill="#FFFFFF" opacity="0.85" />
-            </svg>
-          </div>
-        ))}
+        {particles.map((_,i) => {
+          const left = i % 2 === 1;
+          return (
+            <div key={i} style={{ position:'absolute',left:0,top:`${6+((i*17)%60)}%`,opacity:0,animation:`zip-${left?'l':'r'} ${3.2+(i%5)*0.9}s linear ${(i%7)*0.7}s infinite` }}>
+              <svg viewBox="0 0 24 10" width="22" height="9" style={{ overflow:'visible', transform: left ? 'scaleX(-1)' : 'none' }}>
+                <rect x="-46" y="4" width="46" height="1.4" fill={accent} opacity="0.45" />
+                <path d="M2 5 Q6 2 12 3 L20 4 Q22 5 20 6 L12 7 Q6 8 2 5 Z" fill={accent} opacity="0.95" />
+                <circle cx="9" cy="5" r="0.8" fill="#FFFFFF" opacity="0.85" />
+              </svg>
+            </div>
+          );
+        })}
       </div>
     );
   }
