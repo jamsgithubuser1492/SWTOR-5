@@ -111,6 +111,13 @@
       "cellH": 96,
       "cols": 12,
       "rows": 4
+    },
+    "chr_cantina": {
+      "file": "chr_cantina.png",
+      "cellW": 60,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
     }
   },
   "floors": {
@@ -271,6 +278,43 @@
         "file": "env_street_bin.png",
         "w": 37,
         "h": 56
+      }
+    },
+    "batch7": {
+      "barricade_kdy": {
+        "file": "env_barricade_kdy.png",
+        "w": 100,
+        "h": 47
+      },
+      "barricade_kdy_dmg": {
+        "file": "env_barricade_kdy_dmg.png",
+        "w": 100,
+        "h": 46
+      },
+      "barricade_rep": {
+        "file": "env_barricade_rep.png",
+        "w": 100,
+        "h": 51
+      },
+      "barricade_rep2": {
+        "file": "env_barricade_rep2.png",
+        "w": 100,
+        "h": 51
+      },
+      "board_info": {
+        "file": "env_board_info.png",
+        "w": 84,
+        "h": 65
+      },
+      "board_cork": {
+        "file": "env_board_cork.png",
+        "w": 84,
+        "h": 65
+      },
+      "board_wanted": {
+        "file": "env_board_wanted.png",
+        "w": 84,
+        "h": 65
       }
     }
   }

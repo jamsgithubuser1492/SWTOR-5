@@ -121,3 +121,14 @@ Rebuild order from the repo root: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`, 
 - Crime thugs (`chr_thug_h` human, `chr_thug_a` Weequay): the source has only six poses per variant, so `cut_street.py` builds a standard 12 by 4 atlas, mirroring the SE walk pose to make a left walk. Walk cycles are short (two poses). Used by kind `swoop_gang` and ids starting `thug_`.
 - Street props (`env_street_*.png`): bench, planter, lamp, parked speeder, food cart, bin. Kinds `street_bench`, `street_planter`, `street_lamp` (variant `flip`), `street_speeder`, `street_cart`, `street_bin`, drawn by `EnvStreetSprite`. The second lamp from the sheet is unused because its baked light cone could not be cleanly separated, so the engine draws the glow. Placed in spaceport, market, plaza, commercial, apartments, lower_sky_market, senate_district and sky_customs.
 - 9 `thug_` NPCs in shadow_town, heat_sink_slums, freight_hub, level_1313_subvault and undercity_outskirts.
+
+
+## Batch 7 (skyline, barricades, notice boards, cantina owner)
+
+Rebuild order from the repo root: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`, `cut_decals.py`, `cut_taxi.py`, `cut_street.py`, `cut_batch7.py`.
+
+- Skyline (`env_skyline_dusk.png`, `env_skyline_night.png`): each band is squashed vertically to fit the 1216 by 138 window of the `skyline_vista` prop. The brass sill, repulsor lane and the tactical overlay are still drawn in code, and the overlay callouts were re-aimed at the new landmarks.
+- Barricades: the front view sheet is used (`env_barricade_kdy`, `_kdy_dmg`, `_rep`, `_rep2`). Variant `scrap` gives the damaged KDY barricade, variant `stage` the second repulsor field. The isometric sheet is unused.
+- Notice boards: `BOARD_PNG` maps variants wanted, warrants, prisoners, cellog to the red board, bulletin, clipboard, baylog to the cork board, analysis and faction to the blue board. Text heavy variants (departures, patrol, manifest, mfg_*) keep their code drawn boards so their text stays readable.
+- Cantina owner (`chr_cantina`): used by forge_bartender, promenade_vendor and cantina_keep_mirra through SPRITE_OVERRIDES.
+- New placements: `life_` objects (cork board in market, bounty board in the slums, warrant board in shadow town, shift display and a repulsor barricade in freight hub, a barricade in sky customs).

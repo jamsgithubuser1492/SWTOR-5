@@ -186,6 +186,7 @@ const PLANETS = {
           { x: 31, y: 11, targetZone: 'plaza', targetPos: { x: 1, y: 11 }, label: 'Plaza' },
         ],
         worldObjects: [
+          { id: 'life_market_1_board', propArt: 'board', propVariant: 'bulletin', x: 21, y: 15, label: 'Market Notice Board', description: 'Pinned slips offer rooms, repairs and lost pets. One reads: reward for the return of a very annoyed gundark.', once: false },
           { id: 'street_market_1_cart', propArt: 'street_cart', x: 20, y: 19, label: 'Food Cart', description: 'A striped awning shades a steaming food cart. The menu holo offers fruit, flasks and something called mystery skewer.', once: false },
           { id: 'street_market_2_cart', propArt: 'street_cart', x: 11, y: 12, label: 'Food Cart', description: 'The cart keeper is out of sight, but a flask still steams on the counter. The crates beneath are stacked with fruit.', once: false },
           { id: 'street_market_3_bin', propArt: 'street_bin', x: 28, y: 5, label: 'Waste Bin', description: 'A dented public waste bin with a green status light. The lid is sealed and it smells better than expected.', once: false },
@@ -1131,6 +1132,7 @@ const PLANETS = {
           { x: 35, y: 13, targetZone: 'sky_market', targetPos: { x: 1, y: 13 }, label: 'Sky-Market Promenade' },
         ],
         worldObjects: [
+          { id: 'life_sky_customs_1_repulsor_barricade', propArt: 'repulsor_barricade', x: 13, y: 3, label: 'Repulsor Barricade', description: 'A hard light barrier marks the customs lane. The field ripples when anyone leans too close.', once: false },
           { id: 'street_sky_customs_1_bin', propArt: 'street_bin', x: 12, y: 20, label: 'Waste Bin', description: 'The bin chirps as you pass. It has been emptied recently, which is rare down here.', once: false },
           { id: 'street_sky_customs_2_lamp', propArt: 'street_lamp', propVariant: 'flip', x: 17, y: 3, label: 'Street Lamp', description: 'A tall lamp post casts a warm cone of light. A cyan status strip on the pole blinks once every few seconds.', once: false },
           { id: 'street_sky_customs_3_bench', propArt: 'street_bench', x: 15, y: 20, label: 'Bench', description: 'The bench is cold and a little sticky. It has clearly hosted a thousand tired commutes.', once: false },
@@ -1211,6 +1213,7 @@ const PLANETS = {
           { x: 21, y: 27, targetZone: 'catwalk_underdeck', targetPos: { x: 21, y: 1 }, label: 'Catwalk Underdeck' },
         ],
         worldObjects: [
+          { id: 'life_heat_sink_slums_1_board', propArt: 'board', propVariant: 'wanted', x: 12, y: 18, label: 'Bounty Board', description: 'Three silhouettes stare from a red bounty board. The names have been scratched out and rewritten more than once.', once: false },
           { id: 'airtaxi_heat_sink', propArt: 'airtaxi', propVariant: 'cracked', x: 16, y: 20, once: false, label: 'AirTaxi Terminal', description: 'A battered AirTaxi terminal mounted to the underdeck support strut. The casing is cracked and the screen flickers, but it works. Barely.' },
           { id: 'cantina_entrance_sign', propArt: 'sign_array', propVariant: 'exhaust', x: 8, y: 4, once: false, label: 'Cantina Sign — The Exhaust', description: 'A hand-painted sign above the cantina entrance reads THE EXHAUST in faded Aurebesh. Below, someone has added in smaller lettering: "Est. after the last time this level flooded." The door is open. The smell of grilled protein and something spiced with too much heat wafts out.' },
           { id: 'cantina_gorg_spit', propArt: 'gorg_spit', x: 5, y: 8, once: false, label: 'Gorg Spit — The Exhaust', description: 'A rotating gorg spit occupies the corner of the cantina near the bar. Whatever the gorg ate before it became the gorg, it was clearly living its best life. The fat drips and sizzles. The cantina keep claims the spit has not been turned off in three years. Nobody has contradicted this.' },
@@ -1326,6 +1329,8 @@ const PLANETS = {
           { x: 21, y: 27, targetZone: 'mag_rail_corridor', targetPos: { x: 21, y: 1 }, label: 'Mag-Rail Corridor' },
         ],
         worldObjects: [
+          { id: 'life_freight_hub_1_repulsor_barricade', propArt: 'repulsor_barricade', x: 11, y: 12, label: 'Repulsor Barricade', description: 'A hard light barrier hums between two amber beacons. It keeps the loading lane clear and the foot traffic annoyed.', once: false },
+          { id: 'life_freight_hub_2_board', propArt: 'board', propVariant: 'analysis', x: 13, y: 24, label: 'Shift Display', description: 'A blue display lists shift rotations and cargo holds. Half the rows read delayed.', once: false },
           { id: 'bay14_crime_scene', propArt: 'scorch_wall', x: 20, y: 6, once: true, iconKind: 'evidence', label: 'Bay 14 Blast Marks', description: 'Scorch marks on the dock wall. The pattern is from shaped charges, not a fuel fire.',
             grantsItem: 'stolen_manifest',
             autoCodex: { id: 'discovery-bay14-blast-marks', title: 'Bay 14: Blast Evidence', category: 'discoveries', summary: 'Shaped charges destroyed the loading manifest records.', body: ['The dock wall is scorched. Not from a fuel fire — the scorch pattern is from shaped charges placed against the loading manifest kiosk. Someone destroyed the primary records on the way out. Whoever did this knew exactly which terminal held the cargo authorization log. One cargo disk survives in the debris — partially melted, but the freight entries are still readable.'] } },
@@ -2610,6 +2615,7 @@ const PLANETS = {
           { x: 1, y: 12, targetZone: 'slicer_alleyway', targetPos: { x: 32, y: 6 }, label: 'Slicer Alleyway' },
         ],
         worldObjects: [
+          { id: 'life_shadow_town_1_board', propArt: 'board', propVariant: 'warrants', x: 16, y: 17, label: 'Warrant Board', description: 'A red warrant display cycles three faces. You are relieved none of them is yours, at least for now.', once: false },
           { id: 'pit_arena_sands', propArt: 'arena_ring', x: 17, y: 13, once: false, label: 'The Pit Arena', iconKind: 'floor',
             description: 'Sand packed hard with decades of blood and sweat. A ring of low lights, two meters of drop to the lower tier, and no referees. The only rule is that the winner walks out.' },
           { id: 'shadow_arms_cache', propArt: 'crate_stack', propVariant: 'arms', x: 31, y: 5, once: true, label: 'Skimmed Arms Cache', iconKind: 'crate',
@@ -7642,7 +7648,7 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101j';
+const ASSET_V = '20270101k';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
@@ -7660,6 +7666,7 @@ const SPRITE_SHEETS = {
   civ_a2:       { src: 'assets/sprites/chr_civ_a2.png',       cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   thug_h:       { src: 'assets/sprites/chr_thug_h.png',       cw: 52, ch: 96, idle: [0],                 sideIdle: [0],                    walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   thug_a:       { src: 'assets/sprites/chr_thug_a.png',       cw: 53, ch: 96, idle: [0],                 sideIdle: [0],                    walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  cantina:      { src: 'assets/sprites/chr_cantina.png',      cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   guard:        { src: 'assets/sprites/chr_guard.png',        cw: 90, ch: 96, idle: [0, 1, 2, 1],       sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
 };
 const SPRITE_ROWS = { down: 0, up: 1, left: 2, right: 3 };
@@ -7693,7 +7700,7 @@ const DARK_DROIDS = new Set(['ast4_security_droid', 'unit_7n4', 'oza2', 'echo7_n
 // AirTaxi pilots wear the yellow taxi livery.
 const YELLOW_DROIDS = new Set(['at9', 'at11']);
 // A few NPCs use a kind that does not match their job (an aide stored as a mechanic), and one character must look the same everywhere.
-const SPRITE_OVERRIDES = { marlo: 'broker', marlo_sky: 'broker', marlo_1100: 'broker', senate_aide_promenade: 'broker', ph_merchant_quill: 'broker', anxious_tenant: 'broker' };
+const SPRITE_OVERRIDES = { marlo: 'broker', marlo_sky: 'broker', marlo_1100: 'broker', senate_aide_promenade: 'broker', ph_merchant_quill: 'broker', anxious_tenant: 'broker', forge_bartender: 'cantina', promenade_vendor: 'cantina', cantina_keep_mirra: 'cantina' };
 function npcSpriteSheet(npc) {
   if (SPRITE_OVERRIDES[npc.id]) return SPRITE_OVERRIDES[npc.id];
   if (npc.kind === 'republic_guard') return 'guard';
@@ -7796,7 +7803,7 @@ function TaxiFlyby({ zone }) {
 }
 function stepDir(dx, dy) { return dy < 0 ? 'up' : dy > 0 ? 'down' : dx < 0 ? 'left' : 'right'; }
 if (typeof Image !== 'undefined') {
-  ['assets/sprites/env_ground_slab.png', 'assets/sprites/env_ground_deck.png', 'assets/sprites/env_ground_flag.png', WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, TAXI_ART.src, 'assets/sprites/env_decals.png', 'assets/sprites/env_taxi_l.png', ...Object.values(STREET_ART).map((a) => 'assets/sprites/' + a.f), 'assets/sprites/env_taxi_r.png', ...CRATE_ART.srcs].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
+  ['assets/sprites/env_ground_slab.png', 'assets/sprites/env_ground_deck.png', 'assets/sprites/env_ground_flag.png', WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, TAXI_ART.src, 'assets/sprites/env_decals.png', 'assets/sprites/env_taxi_l.png', 'assets/sprites/env_skyline_dusk.png', 'assets/sprites/env_skyline_night.png', 'assets/sprites/env_barricade_kdy.png', 'assets/sprites/env_barricade_kdy_dmg.png', 'assets/sprites/env_barricade_rep.png', 'assets/sprites/env_barricade_rep2.png', ...Object.values({ a: 'env_board_wanted.png', b: 'env_board_cork.png', c: 'env_board_info.png' }).map((f) => 'assets/sprites/' + f), ...Object.values(STREET_ART).map((a) => 'assets/sprites/' + a.f), 'assets/sprites/env_taxi_r.png', ...CRATE_ART.srcs].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
   Object.values(SPRITE_SHEETS).forEach((sh) => { const im = new Image(); im.src = sh.src + '?v=' + ASSET_V; });
   const fi = new Image(); fi.src = FLOOR_ART.src + '?v=' + ASSET_V;
 }
@@ -7884,6 +7891,16 @@ function EnvConsoleSprite() {
   const f = seq[Math.floor(Date.now() / 240) % seq.length];
   return <div style={{ position:'absolute', inset:0, backgroundImage:`url(${CONSOLE_ART.src}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:`${CONSOLE_ART.frames * 100}% 100%`, backgroundPosition:`${f * 100 / (CONSOLE_ART.frames - 1)}% 0` }} />;
 }
+// One trimmed PNG drawn bottom centred in its footprint (barricades, notice boards).
+function EnvPng({ f, w, glow }) {
+  return (
+    <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
+      <img alt="" draggable={false} src={`assets/sprites/${f}?v=${ASSET_V}`} style={{ position: 'absolute', bottom: 2, left: '50%', width: w, marginLeft: -w / 2, animation: glow ? 'door-pulse 2.6s ease-in-out infinite' : undefined }} />
+    </div>
+  );
+}
+const BOARD_PNG = { wanted: 'env_board_wanted.png', warrants: 'env_board_wanted.png', prisoners: 'env_board_wanted.png', cellog: 'env_board_wanted.png',
+  bulletin: 'env_board_cork.png', clipboard: 'env_board_cork.png', baylog: 'env_board_cork.png', analysis: 'env_board_info.png', faction: 'env_board_info.png' };
 // Street life props (bench, planter, lamp, parked speeder, food cart, bin): one PNG each, anchored to the bottom of the footprint.
 function EnvStreetSprite({ kind, variant }) {
   const a = STREET_ART[kind];
@@ -14498,6 +14515,7 @@ const BOARD_LIST = {
 };
 
 function PropBoard({ variant }) {
+  if (ART_PNG_PROPS && BOARD_PNG[variant]) return <EnvPng f={BOARD_PNG[variant]} w={84} />;
   const S = ART.signal;
   const L = BOARD_LIST[variant];
   const frame = (
@@ -17414,58 +17432,7 @@ function PropSkylineVista({ variant }) {
   );
   return (
     <svg viewBox="0 0 1216 160" width="1216" height="160" style={PROP_STYLE}>
-      {bands.map(([a, b, c], i) => <rect key={i} x="0" y={a} width="1216" height={b - a + 1} fill={c} />)}
-      {!night && <g><circle cx="930" cy="82" r="44" fill={K.amber} opacity="0.2" /><circle cx="930" cy="82" r="30" fill={K.amber} opacity="0.4" /><circle cx="930" cy="82" r="20" fill={S.amberHi} /></g>}
-      {night && stars.map((st, i) => <circle key={i} cx={st.x} cy={st.y} r={st.s} fill={S.kyber} opacity="0.7" style={{ animation: `ship-blink ${2 + st.d}s ease-in-out ${st.d}s infinite` }} />)}
-      {night && <g><circle cx="150" cy="30" r="14" fill={ART.pearl.base} opacity="0.85" /><circle cx="144" cy="26" r="3" fill={ART.pearl.shade} opacity="0.5" /><circle cx="156" cy="35" r="2" fill={ART.pearl.shade} opacity="0.4" /></g>}
-      {[[120, 24, 70], [420, 40, 90], [700, 18, 120], [1060, 34, 80]].map(([x, y, w], i) => <rect key={i} x={x} y={y} width={w} height="2.6" fill={K.rose} opacity="0.35" style={{ animation: `cast-sweep ${40 + i * 9}s linear ${i * 4}s infinite` }} />)}
-      {/* distant step pyramids and far spires, fading into haze */}
-      {pyramids.map(([x, y, w, h], i) => <polygon key={i} points={pts([[x, y], [x + w * 0.1, y - h * 0.6], [x + w * 0.22, y - h * 0.6], [x + w * 0.28, y - h * 0.86], [x + w * 0.42, y - h * 0.86], [x + w * 0.5, y - h], [x + w * 0.6, y - h * 0.86], [x + w * 0.76, y - h * 0.6], [x + w, y]])} fill={K.spire} opacity="0.45" />)}
-      {far.map((f, i) => <rect key={i} x={f.x} y={100 - f.h} width={f.w} height={f.h + 1} fill={K.spire} opacity="0.5" />)}
-      <rect x="0" y="70" width="1216" height="30" fill={K.haze} opacity="0.2" />
-      {saucer(180, 100, 0.34, 'sa')}{saucer(1030, 100, 0.4, 'sb')}
-      {/* spires, art deco crowns, amber window grids */}
-      {spires.map((s) => (
-        <g key={s.i}>
-          <rect x={s.x} y={100 - s.h} width={s.w} height={s.h + 40} fill={K.spire} />
-          <rect x={s.x} y={100 - s.h} width={s.w * 0.28} height={s.h + 40} fill={K.spireHi} opacity="0.45" />
-          {s.tier && <rect x={s.x + s.w * 0.18} y={100 - s.h - 10} width={s.w * 0.64} height="11" fill={K.spire} />}
-          {s.tier && <polygon points={pts([[s.x + s.w * 0.3, 100 - s.h - 10], [s.x + s.w * 0.5, 100 - s.h - 22], [s.x + s.w * 0.7, 100 - s.h - 10]])} fill={K.spireHi} />}
-          {Array.from({ length: 3 }, (_, k) => <line key={k} x1={s.x + (s.w * (k + 1)) / 4} y1={100 - s.h} x2={s.x + (s.w * (k + 1)) / 4} y2={100} stroke={ART.ink} strokeWidth="0.5" opacity="0.4" />)}
-          {windows(s.x, 100 - s.h, s.w, s.h, 200 + s.i, S.amberHi)}
-          {s.i % 5 === 0 && <circle cx={s.x + s.w / 2} cy={100 - s.h - (s.tier ? 24 : 4)} r="1.6" fill={S.red} style={{ animation: `ship-blink ${1.4 + (s.i % 4) * 0.4}s steps(2) infinite` }} />}
-        </g>
-      ))}
-      {/* Galactic Senate Rotunda: bronze domed saucer with spotlight beams */}
-      <g>
-        <polygon points={pts([[500, 70], [560, 38], [656, 38], [716, 70]])} fill={ART.bronze.shade} />
-        <Bev t="polygon" points={pts([[470, 100], [520, 72], [696, 72], [746, 100]])} c="bronze" o={1.6} />
-        <Bev t="polygon" points={pts([[520, 72], [556, 46], [660, 46], [696, 72]])} c="bronze" o={1.2} />
-        <polygon points={pts([[556, 46], [608, 14], [660, 46]])} fill={ART.bronze.hi} /><polygon points={pts([[608, 14], [660, 46], [632, 46]])} fill={ART.brass.hi} opacity="0.6" />
-        {Array.from({ length: 26 }, (_, k) => <rect key={k} x={486 + k * 9.6} y={90} width="4" height="4" fill={S.amberHi} opacity="0.8" />)}
-        {Array.from({ length: 18 }, (_, k) => <rect key={k} x={532 + k * 9} y={64} width="3.4" height="4" fill={S.amberHi} opacity="0.7" />)}
-        <line x1="608" y1="14" x2="608" y2="2" stroke={ART.steel.hi} strokeWidth="1.4" /><circle cx="608" cy="1.6" r="1.8" fill={S.red} style={{ animation: 'ship-blink 2s steps(2) infinite' }} />
-        {[[560, 600], [656, 700]].map(([bx, tx], i) => <polygon key={i} points={pts([[bx - 6, 100], [bx + 6, 100], [tx + 24, 0], [tx - 24, 0]])} fill={S.kyber} opacity={night ? 0.12 : 0.06} style={{ animation: `holo-flicker ${3 + i}s ease-in-out infinite` }} />)}
-      </g>
-      <rect x="0" y="94" width="1216" height="46" fill={K.indigo} opacity="0.55" />
-      {/* skyway traffic: orange northbound, blue white southbound */}
-      {[[96, S.orange, 'skyline-lane', 0], [104, S.orange, 'skyline-lane', 1], [112, S.kyber, 'skyline-lane-rev', 2], [120, S.kyber, 'skyline-lane-rev', 3]].map(([y, c, anim, i]) => (
-        <g key={i}>
-          <line x1="0" y1={y} x2="1216" y2={y} stroke={c} strokeWidth="1.6" strokeDasharray="6 10" opacity="0.85" style={{ animation: `${anim} ${5 + i * 1.3}s linear infinite` }} />
-          <line x1="0" y1={y} x2="1216" y2={y} stroke={c} strokeWidth="4" strokeDasharray="1 40" opacity="0.4" style={{ animation: `${anim} ${8 + i}s linear infinite` }} />
-        </g>
-      ))}
-      {[[92, 0, S.amberHi, 7], [100, 3, S.orange, 9], [108, 1, S.kyber, 8], [116, 5, S.kyber, 11], [88, 7, S.amberHi, 12]].map(([y, d, c, t], i) => (
-        <g key={i} style={{ animation: `${i % 2 ? 'skyline-fly-rev' : 'skyline-fly'} ${t}s linear ${d}s infinite` }}>
-          <polygon points={pts([[0, y], [10, y - 2], [14, y], [10, y + 2]])} fill={c} /><rect x="-18" y={y - 0.6} width="18" height="1.4" fill={c} opacity="0.5" />
-        </g>
-      ))}
-      {/* lower canyon glow */}
-      <rect x="0" y="124" width="1216" height="16" fill={ART.ink} opacity="0.55" />
-      {Array.from({ length: 12 }, (_, i) => <rect key={i} x={30 + i * 102} y={126 + (i % 3) * 4} width={50 + (i % 4) * 14} height="1.8" fill={[S.cyan, S.magenta, S.blue][i % 3]} opacity="0.7" />)}
-      {/* window mullions with reflected light streaks */}
-      {Array.from({ length: 9 }, (_, i) => <g key={i}><Bev t="polygon" points={pts([[i * 152 - 3, 0], [i * 152 + 3, 0], [i * 152 + 3, 140], [i * 152 - 3, 140]])} c="dark" o={0.8} /></g>)}
-      {[[130, 0.14], [470, 0.1], [840, 0.12]].map(([x, o], i) => <polygon key={i} points={pts([[x, 0], [x + 26, 0], [x - 40, 138], [x - 66, 138]])} fill={S.white} opacity={o * 0.6} />)}
+      <image href={`assets/sprites/env_skyline_${night ? 'night' : 'dusk'}.png?v=${ASSET_V}`} x="0" y="0" width="1216" height="138" preserveAspectRatio="none" />
       {/* obsidian sill, brass inlay, repulsor safety field */}
       <rect x="0" y="138" width="1216" height="22" fill={ART.dark.shade} /><rect x="0" y="138" width="1216" height="3" fill={ART.brass.base} />
       {Array.from({ length: 38 }, (_, i) => <rect key={i} x={i * 32 + 8} y="146" width="16" height="2" fill={ART.brass.hi} opacity="0.5" />)}
@@ -17475,7 +17442,7 @@ function PropSkylineVista({ variant }) {
       <Grime x={0} y={138} w={1216} h={22} seed={801} n={10} op={0.2} /><Scuff x={0} y={140} w={1216} h={18} seed={802} n={14} c="dark" />
       {hud && (
         <g style={{ animation: 'holo-flicker 3s ease-in-out infinite' }}>
-          {[[608, 14, 'GALACTIC SENATE ROTUNDA', 640, 4], [180, 40, 'EXECUTIVE SAUCER 4', 120, 26], [1030, 36, 'EXECUTIVE SAUCER 7', 960, 18], [330, 56, 'JEDI TEMPLE SPIRES', 270, 44], [880, 92, 'LANE 5120 NORTH', 800, 78], [380, 114, 'LANE 5120 SOUTH', 300, 128], [1100, 130, 'LOWER CANYON 5000 M', 1010, 122]].map(([x, y, t, tx, ty], i) => (
+          {[[367, 32, 'GALACTIC SENATE ROTUNDA', 400, 6], [136, 44, 'JEDI TEMPLE SPIRES', 50, 22], [760, 12, 'EXECUTIVE TOWER 4', 660, 4], [960, 10, 'EXECUTIVE TOWER 7', 990, 4], [560, 17, 'LANE 5120 NORTH', 520, 50], [1100, 17, 'LANE 5120 SOUTH', 1040, 50], [1100, 110, 'LOWER CANYON 5000 M', 1010, 122]].map(([x, y, t, tx, ty], i) => (
             <g key={i}>
               <line x1={x} y1={y} x2={tx} y2={ty} stroke={S.cyanHi} strokeWidth="0.7" />
               <circle cx={x} cy={y} r="2" fill="none" stroke={S.cyanHi} strokeWidth="0.8" />
@@ -18199,6 +18166,7 @@ function PropMemorialPlinth() {
 // ZORA PROPS END
 
 function PropKdyBarricade({ variant }) {
+  if (ART_PNG_PROPS) return <EnvPng f={variant === 'scrap' ? 'env_barricade_kdy_dmg.png' : 'env_barricade_kdy.png'} w={100} />;
   const S = ART.signal, scrap = variant === 'scrap';
   const body = scrap ? 'rust' : 'hull';
   return (
@@ -18384,7 +18352,8 @@ function PropExoSocket() {
   );
 }
 
-function PropRepulsorBarricade() {
+function PropRepulsorBarricade({ variant }) {
+  if (ART_PNG_PROPS) return <EnvPng f={variant === 'stage' ? 'env_barricade_rep2.png' : 'env_barricade_rep.png'} w={100} glow />;
   const S = ART.signal;
   return (
     <svg viewBox="0 0 96 64" width="96" height="64" style={PROP_STYLE}>
@@ -19298,7 +19267,7 @@ const PropArt = React.memo(function PropArt({ kind, variant, active }) {
     case 'landspeeder_depot': return <PropLandspeederDepot />;
     case 'eweb_turret': return <PropEwebTurret variant={variant} />;
     case 'exo_socket': return <PropExoSocket />;
-    case 'repulsor_barricade': return <PropRepulsorBarricade />;
+    case 'repulsor_barricade': return <PropRepulsorBarricade variant={variant} />;
     case 'drop_speeder': return <PropDropSpeeder />;
     case 'camo_netting': return <PropCamoNetting />;
     case 'steam_grate': return <PropSteamGrate />;
