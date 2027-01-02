@@ -7529,15 +7529,15 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101h';
+const ASSET_V = '20270101i';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
   droid_dark:   { src: 'assets/sprites/chr_droid_dark.png',   cw: 92, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   droid_yellow: { src: 'assets/sprites/chr_droid_yellow.png', cw: 92, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
-  mechanic:     { src: 'assets/sprites/chr_mechanic.png',     cw: 84, ch: 96, idle: [1, 2, 3, 2],          sideIdle: [1, 2, 3, 2],          walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
-  smuggler:     { src: 'assets/sprites/chr_smuggler.png',     cw: 84, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
-  broker:       { src: 'assets/sprites/chr_broker.png',       cw: 84, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  mechanic:     { src: 'assets/sprites/chr_mechanic.png',     cw: 86, ch: 96, idle: [1, 2, 3, 2],          sideIdle: [1, 2, 3, 2],          walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  smuggler:     { src: 'assets/sprites/chr_smuggler.png',     cw: 98, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  broker:       { src: 'assets/sprites/chr_broker.png',       cw: 106, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   droid_orange: { src: 'assets/sprites/chr_droid_orange.png', cw: 90, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   civ_f:        { src: 'assets/sprites/chr_civ_f.png',        cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   civ_m:        { src: 'assets/sprites/chr_civ_m.png',        cw: 62, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
