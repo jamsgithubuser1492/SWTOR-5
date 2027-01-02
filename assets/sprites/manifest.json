@@ -118,6 +118,41 @@
       "cellH": 96,
       "cols": 12,
       "rows": 4
+    },
+    "chr_marine": {
+      "file": "chr_marine.png",
+      "cellW": 60,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_cantina_h": {
+      "file": "chr_cantina_h.png",
+      "cellW": 60,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_varek": {
+      "file": "chr_varek.png",
+      "cellW": 80,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_vael": {
+      "file": "chr_vael.png",
+      "cellW": 50,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_moira": {
+      "file": "chr_moira.png",
+      "cellW": 46,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
     }
   },
   "floors": {

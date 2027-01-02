@@ -33,15 +33,15 @@ SHEETS = {
 COLS = 12
 
 
-def matte_no_shadow(rgb):
+def matte_no_shadow(rgb, thr=20, key_shadow=True):
     f = rgb.astype(float)
     border = np.concatenate([f[:6].reshape(-1, 3), f[-6:].reshape(-1, 3), f[:, :6].reshape(-1, 3), f[:, -6:].reshape(-1, 3)])
     bg = np.median(border, 0)
     d = np.sqrt(((f - bg) ** 2).sum(2))
     t = (f @ bg) / (bg @ bg)
     resid = np.sqrt(((f - t[..., None] * bg) ** 2).sum(2))
-    shadow = (t < 0.93) & (resid < 7)  # the same navy, just darker
-    m = (d > 20) & ~shadow
+    shadow = ((t < 0.93) & (resid < 7)) if key_shadow else np.zeros(t.shape, bool)  # the same navy, just darker (grey sheets have no baked shadow)
+    m = (d > thr) & ~shadow
     m = ndi.binary_opening(m, iterations=1)
     m = ndi.binary_closing(m, iterations=2)
     m = ndi.binary_fill_holes(m)
@@ -134,8 +134,9 @@ def cut_banded(name, fn, nrows, keep_rows):
     return {'file': name + '.png', 'cellW': CW, 'cellH': cs.CELL_H, 'cols': COLS, 'rows': len(keep_rows)}
 
 
-mf = json.load(open(cs.OUT + 'manifest.json'))
-for name, (fn, nrows, keep) in SHEETS.items():
-    mf['characters'][name] = cut_banded(name, fn, nrows, keep)
-json.dump(mf, open(cs.OUT + 'manifest.json', 'w'), indent=2)
-print(json.dumps({k: (v['cellW'], v['cellH']) for k, v in mf['characters'].items()}))
+if __name__ == '__main__':
+    mf = json.load(open(cs.OUT + 'manifest.json'))
+    for name, (fn, nrows, keep) in SHEETS.items():
+        mf['characters'][name] = cut_banded(name, fn, nrows, keep)
+    json.dump(mf, open(cs.OUT + 'manifest.json', 'w'), indent=2)
+    print(json.dumps({k: (v['cellW'], v['cellH']) for k, v in mf['characters'].items()}))

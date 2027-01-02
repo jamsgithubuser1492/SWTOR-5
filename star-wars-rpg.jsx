@@ -7648,7 +7648,7 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101k';
+const ASSET_V = '20270101l';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
@@ -7667,6 +7667,11 @@ const SPRITE_SHEETS = {
   thug_h:       { src: 'assets/sprites/chr_thug_h.png',       cw: 52, ch: 96, idle: [0],                 sideIdle: [0],                    walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   thug_a:       { src: 'assets/sprites/chr_thug_a.png',       cw: 53, ch: 96, idle: [0],                 sideIdle: [0],                    walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   cantina:      { src: 'assets/sprites/chr_cantina.png',      cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  varek:        { src: 'assets/sprites/chr_varek.png',        cw: 80, ch: 96, idle: [0],                 sideIdle: [0],                    walk: [6, 7, 8, 9],          talk: [4, 5] },
+  vael:         { src: 'assets/sprites/chr_vael.png',         cw: 50, ch: 96, idle: [0],                 sideIdle: [0],                    walk: [6, 7, 8, 9],          talk: [4, 5] },
+  moira:        { src: 'assets/sprites/chr_moira.png',        cw: 46, ch: 96, idle: [0],                 sideIdle: [0],                    walk: [6, 7, 8, 9],          talk: [4, 5] },
+  marine:       { src: 'assets/sprites/chr_marine.png',       cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  cantina_h:    { src: 'assets/sprites/chr_cantina_h.png',    cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   guard:        { src: 'assets/sprites/chr_guard.png',        cw: 90, ch: 96, idle: [0, 1, 2, 1],       sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
 };
 const SPRITE_ROWS = { down: 0, up: 1, left: 2, right: 3 };
@@ -7700,10 +7705,11 @@ const DARK_DROIDS = new Set(['ast4_security_droid', 'unit_7n4', 'oza2', 'echo7_n
 // AirTaxi pilots wear the yellow taxi livery.
 const YELLOW_DROIDS = new Set(['at9', 'at11']);
 // A few NPCs use a kind that does not match their job (an aide stored as a mechanic), and one character must look the same everywhere.
-const SPRITE_OVERRIDES = { marlo: 'broker', marlo_sky: 'broker', marlo_1100: 'broker', senate_aide_promenade: 'broker', ph_merchant_quill: 'broker', anxious_tenant: 'broker', forge_bartender: 'cantina', promenade_vendor: 'cantina', cantina_keep_mirra: 'cantina' };
+const SPRITE_OVERRIDES = { marlo: 'broker', marlo_sky: 'broker', marlo_1100: 'broker', senate_aide_promenade: 'broker', ph_merchant_quill: 'broker', anxious_tenant: 'broker', forge_bartender: 'cantina_h', promenade_vendor: 'cantina', varek_korr: 'varek', commander_vael: 'vael', baroness_moira_kuat: 'moira' };
 function npcSpriteSheet(npc) {
   if (SPRITE_OVERRIDES[npc.id]) return SPRITE_OVERRIDES[npc.id];
   if (npc.kind === 'republic_guard') return 'guard';
+  if (npc.kind === 'kdy_security_marine') return 'marine';
   if (npc.kind === 'generic' || (npc.id || '').startsWith('ped_')) { let h = 0; for (const c of npc.id || '') h = (h * 31 + c.charCodeAt(0)) % 997; return ['civ_f', 'civ_m', 'civ_a', 'civ_f2', 'civ_m2', 'civ_a2'][h % 6]; }
   if (npc.kind === 'swoop_gang' || (npc.id || '').startsWith('thug_')) { let h = 0; for (const c of npc.id || '') h = (h * 17 + c.charCodeAt(0)) % 991; return h % 2 ? 'thug_a' : 'thug_h'; }
   if (npc.kind === 'mechanic') return 'mechanic';

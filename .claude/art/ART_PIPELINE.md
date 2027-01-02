@@ -132,3 +132,12 @@ Rebuild order from the repo root: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`, 
 - Notice boards: `BOARD_PNG` maps variants wanted, warrants, prisoners, cellog to the red board, bulletin, clipboard, baylog to the cork board, analysis and faction to the blue board. Text heavy variants (departures, patrol, manifest, mfg_*) keep their code drawn boards so their text stays readable.
 - Cantina owner (`chr_cantina`): used by forge_bartender, promenade_vendor and cantina_keep_mirra through SPRITE_OVERRIDES.
 - New placements: `life_` objects (cork board in market, bounty board in the slums, warrant board in shadow town, shift display and a repulsor barricade in freight hub, a barricade in sky customs).
+
+
+## Batch 8 (unique characters and KDY marine)
+
+Rebuild order from the repo root: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`, `cut_decals.py`, `cut_taxi.py`, `cut_street.py`, `cut_batch7.py`, `cut_unique.py`.
+
+- Unique characters (`chr_varek`, `chr_vael`, `chr_moira`): the sheets have only 4 frames per direction on a grey background, so `cut_unique.py` rebuilds them as standard 12 by 4 atlases (idle is frame 0, talk uses frames 0 and 2, walk is the 4 frame cycle in columns 6 to 9). Varek's source rows run down, left, right, up and are reordered. Grey sheets skip the painted shadow key, which would erase dark armor.
+- KDY marine (`chr_marine`): used by every kind `kdy_security_marine` NPC. Human cantina owner (`chr_cantina_h`): forge_bartender. Alien cantina owner stays on promenade_vendor.
+- Sprite overrides in `SPRITE_OVERRIDES`: varek_korr, commander_vael, baroness_moira_kuat.

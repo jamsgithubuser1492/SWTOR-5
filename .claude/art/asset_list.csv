@@ -301,7 +301,7 @@ Characters,CHR_050,"NPC map sprite, generic",All,32x48,"idle 4, talk 4, walk 8 x
 Characters,CHR_051,"NPC portrait, generic",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,"Officer Vaelis (KEF Logistics), Wounded KEF Insurgent"
 Characters,CHR_052,"NPC map sprite, k series droid",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,"2 NPCs: K-Series Security Automaton K-01, K-Series Security Automaton K-02"
 Characters,CHR_053,"NPC portrait, k series droid",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,"K-Series Security Automaton K-01, K-Series Security Automaton K-02"
-Characters,CHR_054,"NPC map sprite, kdy security marine",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,"2 NPCs: KDY Security Marine Hale, Squad Leader Kaelin"
+Characters,CHR_054,"NPC map sprite, kdy security marine",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Done (wired),SVG placeholder,"2 NPCs: KDY Security Marine Hale, Squad Leader Kaelin"
 Characters,CHR_055,"NPC portrait, kdy security marine",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,"KDY Security Marine Hale, Squad Leader Kaelin"
 Characters,CHR_056,"NPC map sprite, warden",All,32x48,"idle 4, talk 4, walk 8 x 4 dirs",P1 Combat update,Not started,SVG placeholder,"2 NPCs: Relic Warden, Rianna"
 Characters,CHR_057,"NPC portrait, warden",All,128x128,4 expressions,P1 Combat update,Not started,SVG placeholder,"Relic Warden, Rianna"
@@ -416,7 +416,7 @@ Characters,CHR_165,"Enemy, KEF Gate Guards",All,48x64 tactical and 96x128 duel,"
 Characters,CHR_166,"Enemy, KEF Gate Guards (Ambushed)",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_gate_guards_flanked
 Characters,CHR_167,"Enemy, KEF Repulsor-Sledge Tank",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_sledge_tank
 Characters,CHR_168,"Enemy, KEF Repulsor-Sledge Tank (Crippled)",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,kef_sledge_tank_crippled
-Characters,CHR_169,"Enemy, Varek Korr and the War-Dredge",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,varek_korr
+Characters,CHR_169,"Enemy, Varek Korr and the War-Dredge",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Done (wired),Not built,varek_korr
 Characters,CHR_170,"Enemy, Furnace Husk",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,furnace_husk
 Characters,CHR_171,"Enemy, Piston Sentinel",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,piston_sentinel
 Characters,CHR_172,"Enemy, The Unchained Overseer",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,unchained_overseer
@@ -427,7 +427,7 @@ Characters,CHR_176,"Enemy, Warden Prime",All,64x96 tactical and 128x192 duel,"id
 Characters,CHR_177,"Enemy, Gharza, Trandoshan Sniper",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,wst_gharza
 Characters,CHR_178,"Enemy, Krax\",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,mfg_enforcers
 Characters,CHR_179,"Enemy, Overseer Krax and the Loader Frame",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,mfg_krax
-Characters,CHR_180,"Enemy, Captain Vaelen",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,ring_vaelen_sentinel
+Characters,CHR_180,"Enemy, Captain Vaelen",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Done (wired),Not built,ring_vaelen_sentinel
 Characters,CHR_181,"Enemy, Ring-Sec Riot Squad",All,48x64 tactical and 96x128 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,ring_sec_riot_squad
 Characters,CHR_182,"Enemy, Commander Krennis and ISB Aides",All,64x96 tactical and 128x192 duel,"idle 4, attack 6, hurt 3, down 6",P1 Combat update,Not started,Not built,ring_isb_krennis
 Characters,CHR_183,"Conquest unit, Enforcer Infantry",Conquest,32x32 board and 24x24 glyph,"idle 4, attack 4, down 4",P1 Combat update,Not started,SVG placeholder (CQUnitGlyph),inf
