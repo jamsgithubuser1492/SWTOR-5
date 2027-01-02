@@ -101,3 +101,13 @@ Crate stack variant 2 (`env_crate_stack2.png`, chosen by variant name), the air 
 ## Batch 4 (2027-01-01)
 
 Mechanic, smuggler and broker NPC sheets have 5 rows (down, up, left, left again, right), so `cut_npc5.py` drops the duplicate and writes normal 12 by 4 atlases (run it after `cut_sheets.py`, which resets the manifest). NPC ids in `SPRITE_OVERRIDES` pick a sheet when the kind does not fit the person. Wall end posts and the lone pillar come from `ENV_003_wall_corners.jpg` (tone matched to the panels). The floor edge sheet was not usable, so contact shadows along walls are drawn in code (`floorContact`). Order to rebuild everything: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`.
+
+
+## Batch 5 (civilians, floor decals, air taxi flyby)
+
+Rebuild order from the repo root: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`, `cut_decals.py`, `cut_taxi.py`.
+
+- Civilians (`chr_civ_f`, `chr_civ_m`, `chr_civ_a`): the source sheets are not on an even grid, so `cut_npc5.py` detects the real row and column bands and removes the painted ground shadow (the engine draws its own). The 7 generic NPCs and every NPC whose id starts with `ped_` pick a civilian sheet by id hash.
+- Ambient pedestrians: `ped_<zone>_<n>` NPCs (kind generic, wander 3) in spaceport, market, plaza, commercial, apartments, sky_market, lower_sky_market, sky_customs and senate_district.
+- Floor decals (`env_decals.png`): isometric pieces are rectified to plan view. `zoneDecals()` scatters them deterministically on Coruscant floors, with hazard bands in front of doors and pad arcs beside air taxis, off props, doors, ships and collectibles.
+- Air taxi flyby (`env_taxi_l.png`, `env_taxi_r.png`): `TaxiFlyby` crosses the viewport in traffic, sky_high and neon_haze zones. The two lower views of the source sheet are unused.

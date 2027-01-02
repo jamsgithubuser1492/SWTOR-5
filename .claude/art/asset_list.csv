@@ -450,7 +450,7 @@ Ships,SHP_009,Hyperspace travel overlay,All,full screen,8 frames looping,P0 Curr
 Ships,SHP_010,Starfield parallax,All,512x512,3 layers tileable,P0 Current game,Not started,SVG placeholder,
 Ships,SHP_011,"Speeder pursuit, player speeder and obstacles",All,48x32,"speeder 4, obstacles 8 types",P1 Combat update,Not started,SVG placeholder,
 Ships,SHP_012,"Sky lane evasion, speeder and lane hazards",All,48x32,"speeder 4, hazards 6 types",P1 Combat update,Not started,SVG placeholder,
-Ships,SHP_013,Airtaxi and traffic speeders for skylanes,All,24x12,6 types x 3 colors,P0 Current game,Not started,SVG placeholder,
+Ships,SHP_013,Airtaxi and traffic speeders for skylanes,All,24x12,6 types x 3 colors,P0 Current game,Partly done (two 3/4 flyby views wired as TaxiFlyby; other types and colors remain),SVG placeholder,
 Weapons and Gear,GER_001,"Item icon, Pressurized Igniter",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","weapon, id pressurized_igniter"
 Weapons and Gear,GER_002,"Item icon, KEF Industrial Breaching Cutter",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","weapon, id item_kef_cutter_01"
 Weapons and Gear,GER_003,"Item icon, Crankshaft Spanner",All,"32x32 icon, 64x64 detail",1 sprite,P1 Combat update,Not started,"Generic ""gear"" icon","weapon, id wst_vance_spanner"

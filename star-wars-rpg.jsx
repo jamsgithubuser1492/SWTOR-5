@@ -16,6 +16,8 @@ function GlobalAnimations() {
       @keyframes twinkle { 0%,100%{opacity:0.15;}50%{opacity:0.9;} }
       @keyframes door-pulse { 0%,100%{opacity:0.5;}50%{opacity:0.95;} }
       @keyframes steam-rise { 0%,100%{opacity:0;transform:translateY(0);}30%{opacity:0.7;}100%{transform:translateY(-10px);} }
+      @keyframes taxi-fly-r { 0%,70%{transform:translateX(-170px);opacity:0;} 72%{opacity:0.92;} 98%{opacity:0.92;} 100%{transform:translateX(700px);opacity:0;} }
+      @keyframes taxi-fly-l { 0%,70%{transform:translateX(700px);opacity:0;} 72%{opacity:0.92;} 98%{opacity:0.92;} 100%{transform:translateX(-170px);opacity:0;} }
       @keyframes traffic-drift { 0%{transform:translateX(-60px);opacity:0;}12%{opacity:0.9;}88%{opacity:0.9;}100%{transform:translateX(60px);opacity:0;} }
       @keyframes embers-drift { 0%{transform:translateY(0);opacity:0;}10%{opacity:0.9;}100%{transform:translateY(-320px);opacity:0;} }
       @keyframes mist-drift { 0%{transform:translateX(-20px);opacity:0;}20%{opacity:0.7;}100%{transform:translateX(20px);opacity:0;} }
@@ -90,6 +92,30 @@ const PLANETS = {
           { id: 'fueling_conduit', propArt: 'fuel_hose', x: 8, y: 18, label: 'Fueling Conduit', description: 'The conduit hisses with residual pressurised fuel. Someone left this running.', once: true },
         ],
         npcs: [
+          { id: 'ped_spaceport_1', x: 21, y: 17, wander: 3, kind: 'generic', label: 'Local Resident',
+            repeatPrompt: 'The resident nods politely and keeps walking.',
+            prompt: '"New in the district? Keep your credits close and your voice down. That is all the advice I have."',
+            choices: [
+              { text: 'Thank them for the tip.', morality: 2, loyalty: {}, result: '"Good luck. You will need it."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_spaceport_2', x: 12, y: 18, wander: 3, kind: 'generic', label: 'Passenger',
+            repeatPrompt: 'A tired traveler shifts a bag from one shoulder to the other.',
+            prompt: 'The traveler squints at the departure board. "Forty minutes late again. I should have taken the tram."',
+            choices: [
+              { text: 'Ask about the delay.', morality: 2, loyalty: {}, result: '"Some cargo inspection. It is always some inspection."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_spaceport_3', x: 28, y: 12, wander: 3, kind: 'generic', label: 'Commuter',
+            repeatPrompt: 'The commuter scrolls a datapad and does not look up.',
+            prompt: '"Sorry, I have a transfer to catch. Mind the speeder lane, they never slow down for pedestrians."',
+            choices: [
+              { text: 'Wish them a smooth trip.', morality: 2, loyalty: {}, result: '"Smooth. Ha. Thanks anyway." They hurry off.' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
           { id: 'vane', x: 24, y: 11, kind: 'republic_guard', label: 'Officer Vane',
             repeatPrompt: 'Vane gives you a curt nod. You are already cleared.',
             prompt: 'The officer scans your credentials. "Transit papers in order, but the manifest shows four crates unaccounted for. Walk me through your cargo."',
@@ -160,6 +186,30 @@ const PLANETS = {
           { id: 'scrap_bin', propArt: 'scrap_bin', x: 6, y: 17, label: 'Scrap Bin', description: 'Buried under junk you find a cracked power cell and a half-eaten protein bar. You take neither.', once: true },
         ],
         npcs: [
+          { id: 'ped_market_1', x: 3, y: 14, wander: 3, kind: 'generic', label: 'Tourist',
+            repeatPrompt: 'The tourist is taking a holo of a very ordinary wall.',
+            prompt: '"Everything here is so tall! Is it true the lowest levels never see the sun? A stranger told me that on the shuttle."',
+            choices: [
+              { text: 'Tell them it is true.', morality: 2, loyalty: {}, result: '"I knew it! I am never going down there. Thank you."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_market_2', x: 27, y: 14, wander: 3, kind: 'generic', label: 'Tired Clerk',
+            repeatPrompt: 'The clerk sips something steaming and stares into the middle distance.',
+            prompt: '"Fourteen hours on shift and the queue never ends. Whatever you are selling, I cannot afford it."',
+            choices: [
+              { text: 'Offer sympathy.', morality: 2, loyalty: {}, result: '"Kind of you. Most people just cut in line."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_market_3', x: 19, y: 10, wander: 3, kind: 'generic', label: 'Shopper',
+            repeatPrompt: 'The shopper compares two identical jackets for the fifth time.',
+            prompt: '"This one is cheaper but smells like engine grease. Is that a feature? Tell me honestly."',
+            choices: [
+              { text: 'Suggest the cheaper one.', morality: 2, loyalty: {}, result: '"Fine. I will live with the smell."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
           { id: 'archivist', x: 8, y: 6, kind: 'jedi', label: 'Jedi Archivist Sera',
             repeatPrompt: 'Sera gives you a meaningful look. She has already said too much.',
             prompt: 'She lowers her voice. "A Senator has flagged three inquiries into shard smuggling as classified. I should not be telling you this."',
@@ -232,6 +282,22 @@ const PLANETS = {
           { id: 'speeder_shell', propArt: 'speeder_wreck', x: 22, y: 16, label: 'Abandoned Speeder Shell', description: 'The repulsor coils are stripped. Someone was living in here recently. The bedroll is still warm.', once: true },
         ],
         npcs: [
+          { id: 'ped_apartments_1', x: 24, y: 12, wander: 3, kind: 'generic', label: 'Commuter',
+            repeatPrompt: 'The commuter scrolls a datapad and does not look up.',
+            prompt: '"Sorry, I have a transfer to catch. Mind the speeder lane, they never slow down for pedestrians."',
+            choices: [
+              { text: 'Wish them a smooth trip.', morality: 2, loyalty: {}, result: '"Smooth. Ha. Thanks anyway." They hurry off.' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_apartments_2', x: 19, y: 17, wander: 3, kind: 'generic', label: 'Tourist',
+            repeatPrompt: 'The tourist is taking a holo of a very ordinary wall.',
+            prompt: '"Everything here is so tall! Is it true the lowest levels never see the sun? A stranger told me that on the shuttle."',
+            choices: [
+              { text: 'Tell them it is true.', morality: 2, loyalty: {}, result: '"I knew it! I am never going down there. Thank you."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
           { id: 'anxious_tenant', x: 12, y: 10, kind: 'smuggler', label: 'Anxious Tenant', mobile: true,
             repeatPrompt: 'The tenant glances at you, then back at their door. Whatever they know, they have decided not to share more of it.',
             prompt: 'The human presses against the corridor wall as you pass. "You are not with the inspection team? Good. They have been through three times this week. Something is happening. Something big."',
@@ -284,6 +350,30 @@ const PLANETS = {
           { id: 'graffiti_tag', propArt: 'wall_marks', propVariant: 'free', x: 24, y: 17, label: 'Graffiti Tag', description: 'Spray-etched into the durasteel wall: a stylised flame over a broken chain. The symbol of the Free Coruscant movement.', once: true },
         ],
         npcs: [
+          { id: 'ped_plaza_1', x: 11, y: 16, wander: 3, kind: 'generic', label: 'Tourist',
+            repeatPrompt: 'The tourist is taking a holo of a very ordinary wall.',
+            prompt: '"Everything here is so tall! Is it true the lowest levels never see the sun? A stranger told me that on the shuttle."',
+            choices: [
+              { text: 'Tell them it is true.', morality: 2, loyalty: {}, result: '"I knew it! I am never going down there. Thank you."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_plaza_2', x: 18, y: 5, wander: 3, kind: 'generic', label: 'Tired Clerk',
+            repeatPrompt: 'The clerk sips something steaming and stares into the middle distance.',
+            prompt: '"Fourteen hours on shift and the queue never ends. Whatever you are selling, I cannot afford it."',
+            choices: [
+              { text: 'Offer sympathy.', morality: 2, loyalty: {}, result: '"Kind of you. Most people just cut in line."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_plaza_3', x: 7, y: 10, wander: 3, kind: 'generic', label: 'Shopper',
+            repeatPrompt: 'The shopper compares two identical jackets for the fifth time.',
+            prompt: '"This one is cheaper but smells like engine grease. Is that a feature? Tell me honestly."',
+            choices: [
+              { text: 'Suggest the cheaper one.', morality: 2, loyalty: {}, result: '"Fine. I will live with the smell."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
           { id: 'ph_merchant_orrel', x: 20, y: 11, kind: 'medic', label: 'Ysmin Orrel, Calm and Growth',
             isVendor: true, vendorFaction: 'underworld', repeatable: true, requiresFlag: 'inheritance_active',
             vendorStock: ['ph_pkg_spa', 'ph_pkg_garden'],
@@ -340,6 +430,22 @@ const PLANETS = {
           { id: 'trex_keypad', propArt: 'apt_door', propVariant: 'trex', x: 20, y: 15, label: "Trex's Apt Keypad", description: 'A reinforced door with a seven-digit keypad. Three of the digits are worn smooth from repeated use.', once: true },
         ],
         npcs: [
+          { id: 'ped_commercial_1', x: 26, y: 16, wander: 3, kind: 'generic', label: 'Tourist',
+            repeatPrompt: 'The tourist is taking a holo of a very ordinary wall.',
+            prompt: '"Everything here is so tall! Is it true the lowest levels never see the sun? A stranger told me that on the shuttle."',
+            choices: [
+              { text: 'Tell them it is true.', morality: 2, loyalty: {}, result: '"I knew it! I am never going down there. Thank you."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_commercial_2', x: 16, y: 17, wander: 3, kind: 'generic', label: 'Tired Clerk',
+            repeatPrompt: 'The clerk sips something steaming and stares into the middle distance.',
+            prompt: '"Fourteen hours on shift and the queue never ends. Whatever you are selling, I cannot afford it."',
+            choices: [
+              { text: 'Offer sympathy.', morality: 2, loyalty: {}, result: '"Kind of you. Most people just cut in line."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
           { id: 'ph_merchant_tark', x: 16, y: 11, kind: 'czerka_liaison', label: 'Boolo Tark, Home Entertainment',
             isVendor: true, vendorFaction: 'underworld', repeatable: true, requiresFlag: 'inheritance_active',
             vendorStock: ['ph_pkg_theater', 'ph_pkg_lounge'],
@@ -778,6 +884,22 @@ const PLANETS = {
           { id: 'maintenance_catwalk_junction', propArt: 'catwalk_junction', x: 30, y: 23, once: false, label: 'Maintenance Catwalk Junction', description: 'The narrow catwalk beneath the promenade splits here into three branches: east to the freight crane platforms, west back under the Aurebesh Lounge, and straight down via a ladder access to the Level 1222 ventilation spine. The junction is unmarked. The ladder rungs disappear into darkness forty meters below the grate. Above you, through the floor, you can hear market vendors and the faint pulse of Aurebesh neon.' },
         ],
         npcs: [
+          { id: 'ped_sky_market_1', x: 13, y: 16, wander: 3, kind: 'generic', label: 'Tourist',
+            repeatPrompt: 'The tourist is taking a holo of a very ordinary wall.',
+            prompt: '"Everything here is so tall! Is it true the lowest levels never see the sun? A stranger told me that on the shuttle."',
+            choices: [
+              { text: 'Tell them it is true.', morality: 2, loyalty: {}, result: '"I knew it! I am never going down there. Thank you."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_sky_market_2', x: 23, y: 4, wander: 3, kind: 'generic', label: 'Tired Clerk',
+            repeatPrompt: 'The clerk sips something steaming and stares into the middle distance.',
+            prompt: '"Fourteen hours on shift and the queue never ends. Whatever you are selling, I cannot afford it."',
+            choices: [
+              { text: 'Offer sympathy.', morality: 2, loyalty: {}, result: '"Kind of you. Most people just cut in line."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
           { id: 'ph_merchant_voss', x: 19, y: 13, kind: 'broker', label: 'Ilmara Voss, Skyline Interiors',
             isVendor: true, vendorFaction: 'underworld', repeatable: true, requiresFlag: 'inheritance_active',
             vendorStock: ['ph_pkg_skyview', 'ph_pkg_tint'],
@@ -993,6 +1115,22 @@ const PLANETS = {
           { id: 'siphon_terminal', propArt: 'console', propVariant: 'siphon', x: 22, y: 7, once: true, label: 'Cargo Feed Splice Terminal', description: 'A secondary manifest feed terminal. The uplink is live. Splicing into the customs broadcast frequency would expose every clearance override logged in the past six months. The security lock runs on a frequency-keyed cipher.', triggersMinigame: 'signal_siphon', grantsFlag: 'customs_manifest_decrypted', grantsCodex: 'codex-sector-4-freight-corridors' },
         ],
         npcs: [
+          { id: 'ped_sky_customs_1', x: 13, y: 12, wander: 3, kind: 'generic', label: 'Tourist',
+            repeatPrompt: 'The tourist is taking a holo of a very ordinary wall.',
+            prompt: '"Everything here is so tall! Is it true the lowest levels never see the sun? A stranger told me that on the shuttle."',
+            choices: [
+              { text: 'Tell them it is true.', morality: 2, loyalty: {}, result: '"I knew it! I am never going down there. Thank you."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_sky_customs_2', x: 19, y: 8, wander: 3, kind: 'generic', label: 'Tired Clerk',
+            repeatPrompt: 'The clerk sips something steaming and stares into the middle distance.',
+            prompt: '"Fourteen hours on shift and the queue never ends. Whatever you are selling, I cannot afford it."',
+            choices: [
+              { text: 'Offer sympathy.', morality: 2, loyalty: {}, result: '"Kind of you. Most people just cut in line."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
           { id: 'csf_customs_officer', x: 16, y: 12, kind: 'republic_guard', label: 'CSF Customs Officer Rael',
             prompt: '"This is a controlled transit point. All cargo entering the Sky-Market District must be logged and scanned. Present your manifest or step aside."',
             repeatPrompt: 'Officer Rael watches the concourse with the patience of someone who has been watching concourses for a very long time.',
@@ -1913,6 +2051,30 @@ const PLANETS = {
           { id: 'airtaxi_lower_sky_market', propArt: 'airtaxi', propVariant: 'worn', x: 20, y: 24, once: false, iconKind: 'beacon', label: 'AirTaxi Terminal', description: 'Coruscant AirTaxi Network. Exit from lower promenade.' },
         ],
         npcs: [
+          { id: 'ped_lower_sky_market_1', x: 12, y: 20, wander: 3, kind: 'generic', label: 'Tourist',
+            repeatPrompt: 'The tourist is taking a holo of a very ordinary wall.',
+            prompt: '"Everything here is so tall! Is it true the lowest levels never see the sun? A stranger told me that on the shuttle."',
+            choices: [
+              { text: 'Tell them it is true.', morality: 2, loyalty: {}, result: '"I knew it! I am never going down there. Thank you."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_lower_sky_market_2', x: 21, y: 4, wander: 3, kind: 'generic', label: 'Tired Clerk',
+            repeatPrompt: 'The clerk sips something steaming and stares into the middle distance.',
+            prompt: '"Fourteen hours on shift and the queue never ends. Whatever you are selling, I cannot afford it."',
+            choices: [
+              { text: 'Offer sympathy.', morality: 2, loyalty: {}, result: '"Kind of you. Most people just cut in line."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_lower_sky_market_3', x: 31, y: 7, wander: 3, kind: 'generic', label: 'Shopper',
+            repeatPrompt: 'The shopper compares two identical jackets for the fifth time.',
+            prompt: '"This one is cheaper but smells like engine grease. Is that a feature? Tell me honestly."',
+            choices: [
+              { text: 'Suggest the cheaper one.', morality: 2, loyalty: {}, result: '"Fine. I will live with the smell."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
           { id: 'ph_merchant_ro', x: 19, y: 13, kind: 'archivist', label: 'Tamsin Ro, Fine Art and Fixtures',
             isVendor: true, vendorFaction: 'underworld', repeatable: true, requiresFlag: 'inheritance_active',
             vendorStock: ['ph_pkg_gallery', 'ph_pkg_trophy'],
@@ -2003,6 +2165,30 @@ const PLANETS = {
             description: 'A high-security transit terminal with biometric clearance requirements. The Republic crest above the boarding gate is polished. Everything here is polished. That is the point.' },
         ],
         npcs: [
+          { id: 'ped_senate_district_1', x: 40, y: 16, wander: 3, kind: 'generic', label: 'Tired Clerk',
+            repeatPrompt: 'The clerk sips something steaming and stares into the middle distance.',
+            prompt: '"Fourteen hours on shift and the queue never ends. Whatever you are selling, I cannot afford it."',
+            choices: [
+              { text: 'Offer sympathy.', morality: 2, loyalty: {}, result: '"Kind of you. Most people just cut in line."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_senate_district_2', x: 32, y: 15, wander: 3, kind: 'generic', label: 'Shopper',
+            repeatPrompt: 'The shopper compares two identical jackets for the fifth time.',
+            prompt: '"This one is cheaper but smells like engine grease. Is that a feature? Tell me honestly."',
+            choices: [
+              { text: 'Suggest the cheaper one.', morality: 2, loyalty: {}, result: '"Fine. I will live with the smell."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
+          { id: 'ped_senate_district_3', x: 18, y: 5, wander: 3, kind: 'generic', label: 'Local Resident',
+            repeatPrompt: 'The resident nods politely and keeps walking.',
+            prompt: '"New in the district? Keep your credits close and your voice down. That is all the advice I have."',
+            choices: [
+              { text: 'Thank them for the tip.', morality: 2, loyalty: {}, result: '"Good luck. You will need it."' },
+              { text: 'Move along.', morality: 0, loyalty: {}, result: 'They nod and go back to their day.' },
+            ],
+          },
           { id: 'undersecretary_meln', x: 7, y: 6, kind: 'senator', label: 'Undersecretary Meln',
             questNpc: true,
             repeatPrompt: 'Meln arranges a set of datafiles with practiced precision. His movements are economical. Every gesture is a calculation.',
@@ -7343,7 +7529,7 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101g';
+const ASSET_V = '20270101h';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
@@ -7353,6 +7539,9 @@ const SPRITE_SHEETS = {
   smuggler:     { src: 'assets/sprites/chr_smuggler.png',     cw: 84, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   broker:       { src: 'assets/sprites/chr_broker.png',       cw: 84, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   droid_orange: { src: 'assets/sprites/chr_droid_orange.png', cw: 90, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [3],                walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  civ_f:        { src: 'assets/sprites/chr_civ_f.png',        cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  civ_m:        { src: 'assets/sprites/chr_civ_m.png',        cw: 62, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  civ_a:        { src: 'assets/sprites/chr_civ_a.png',        cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   guard:        { src: 'assets/sprites/chr_guard.png',        cw: 90, ch: 96, idle: [0, 1, 2, 1],       sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
 };
 const SPRITE_ROWS = { down: 0, up: 1, left: 2, right: 3 };
@@ -7387,15 +7576,105 @@ const SPRITE_OVERRIDES = { marlo: 'broker', marlo_sky: 'broker', marlo_1100: 'br
 function npcSpriteSheet(npc) {
   if (SPRITE_OVERRIDES[npc.id]) return SPRITE_OVERRIDES[npc.id];
   if (npc.kind === 'republic_guard') return 'guard';
+  if (npc.kind === 'generic' || (npc.id || '').startsWith('ped_')) { let h = 0; for (const c of npc.id || '') h = (h * 31 + c.charCodeAt(0)) % 997; return ['civ_f', 'civ_m', 'civ_a'][h % 3]; }
   if (npc.kind === 'mechanic') return 'mechanic';
   if (npc.kind === 'smuggler') return 'smuggler';
   if (npc.kind === 'broker') return 'broker';
   if (npc.kind === 'droid') return YELLOW_DROIDS.has(npc.id) ? 'droid_yellow' : DARK_DROIDS.has(npc.id) ? 'droid_dark' : 'droid_orange';
   return null;
 }
+// Floor decals (worn lane paint, hazard bands, drains, stains) scattered on Coruscant floors. Deterministic per zone, sparse,
+// and kept off doors, props, ships, collectibles and the spawn point. Rects are [x, y, w, h] in the atlas; k is the draw scale.
+const DECAL_ART = { src: 'assets/sprites/env_decals.png', w: 384, h: 357, rects: {
+  lane_line: [0, 0, 96, 20, 0.7], lane_corner: [98, 0, 96, 96, 0.5], hazard_band: [196, 0, 96, 31, 0.7], drain_grate: [0, 98, 96, 61, 0.4],
+  scorch: [98, 98, 96, 60, 0.45], puddle: [196, 98, 96, 45, 0.5], oil_stain: [0, 161, 96, 57, 0.5], crack: [98, 161, 96, 66, 0.6],
+  arrow: [196, 161, 96, 55, 0.5], landing_arc: [294, 161, 50, 96, 0.62], hatch: [0, 259, 96, 96, 0.34], cable: [98, 259, 96, 23, 0.7] } };
+const DECAL_CACHE = {};
+function zoneDecals(zone, map) {
+  if (!zone || zone.textureId !== 'coruscant' || !map || !map.length) return [];
+  const key = zone.id + ':' + map.length + 'x' + map[0].length;
+  if (DECAL_CACHE[key]) return DECAL_CACHE[key];
+  const H = map.length, W = map[0].length;
+  const isFloor = (x, y) => map[y] && map[y][x] && map[y][x].type === 'floor';
+  const block = new Set();
+  const mark = (x, y, r) => { for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) block.add((x + dx) + ',' + (y + dy)); };
+  (zone.doors || []).forEach((d) => mark(d.x, d.y, 0));
+  (zone.collectibles || []).forEach((c) => mark(c.x, c.y, 1));
+  (zone.npcs || []).forEach((n) => mark(n.x, n.y, 0));
+  if (zone.spawnPos) mark(zone.spawnPos.x, zone.spawnPos.y, 1);
+  (zone.worldObjects || []).forEach((o) => {
+    const d = o.propArt && PROP_DEFS[o.propArt];
+    if (d && !d.backdrop) { for (let yy = 0; yy < d.h; yy++) for (let xx = 0; xx < d.w; xx++) mark(o.x - d.ax + xx, o.y - d.ay + yy, 1); }
+    else mark(o.x, o.y, 1);
+  });
+  (zone.ships || []).forEach((sh) => { const d = SHIP_DEFS[sh.kind]; if (d) for (let yy = -1; yy <= d.h; yy++) for (let xx = -1; xx <= d.w; xx++) block.add((sh.x + xx) + ',' + (sh.y + yy)); });
+  const out = [], taken = new Set();
+  const open = (x, y, r) => { for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) if (!isFloor(x + dx, y + dy) || block.has((x + dx) + ',' + (y + dy)) || taken.has((x + dx) + ',' + (y + dy))) return false; return true; };
+  const put = (kind, x, y, o = {}) => { out.push({ kind, x, y, ...o }); for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) taken.add((x + dx) + ',' + (y + dy)); };
+  // Hazard bands on the floor in front of each door.
+  (zone.doors || []).forEach((d) => {
+    const vert = !isFloor(d.x - 1, d.y) && !isFloor(d.x + 1, d.y);
+    [[0, 1], [0, -1], [1, 0], [-1, 0]].forEach(([dx, dy]) => {
+      const x = d.x + dx * 2, y = d.y + dy * 2;
+      if (isFloor(d.x + dx, d.y + dy) && isFloor(x, y) && !block.has(x + ',' + y) && !taken.has(x + ',' + y) && hash(d.x * 3 + 1, d.y * 5 + 2) < 60) put('hazard_band', x, y, { rot: dy !== 0 ? 0 : 90, ox: 0, oy: 0 });
+    });
+  });
+  // Pad markings either side of each air taxi.
+  (zone.worldObjects || []).forEach((o) => {
+    if (o.propArt !== 'airtaxi') return;
+    const d = PROP_DEFS.airtaxi;
+    const cx = o.x - d.ax + d.w / 2, cy = o.y - d.ay + d.h / 2;
+    put('landing_arc', Math.round(cx - 2), Math.round(cy - 0.5), { rot: 0, ox: 0, oy: 0, force: true });
+    put('landing_arc', Math.round(cx + 1), Math.round(cy - 0.5), { rot: 0, flip: true, ox: 0, oy: 0, force: true });
+  });
+  for (let y = 2; y < H - 2; y++) for (let x = 2; x < W - 2; x++) {
+    if (!open(x, y, 1)) continue;
+    const r = hash(x * 7 + 13, y * 11 + 5), r2 = hash(x * 5 + 3, y * 13 + 9);
+    const nearWall = !isFloor(x - 2, y) || !isFloor(x + 2, y) || !isFloor(x, y - 2) || !isFloor(x, y + 2);
+    const ox = (r2 % 13) - 6, oy = (hash(x + 41, y + 17) % 13) - 6, rot = (r2 * 37) % 360;
+    if (nearWall && r < 3) put('drain_grate', x, y, { rot: (r2 % 2) * 90, ox, oy: 0 });
+    else if (nearWall && r < 5) put('cable', x, y, { rot: (r2 % 2) * 90, ox, oy });
+    else if (!nearWall && r === 10 + (r2 % 2)) put('puddle', x, y, { rot: 0, ox, oy });
+    else if (!nearWall && r === 20) put('oil_stain', x, y, { rot, ox, oy });
+    else if (r === 30 && r2 < 70) put('crack', x, y, { rot, ox, oy });
+    else if (r === 40 && r2 < 15) put('scorch', x, y, { rot, ox, oy });
+    else if (!nearWall && r === 50 && r2 < 60) put('hatch', x, y, { rot: 0, ox, oy });
+    else if (!nearWall && r === 60 && r2 < 50) put('arrow', x, y, { rot: (r2 % 4) * 90, ox: 0, oy: 0 });
+    else if (!nearWall && r === 70 && r2 < 40) put('lane_line', x, y, { rot: (r2 % 2) * 90, ox: 0, oy: 0 });
+  }
+  return (DECAL_CACHE[key] = out);
+}
+function DecalLayer({ zone, map, camX, camY }) {
+  const list = zoneDecals(zone, map);
+  return (
+    <React.Fragment>
+      {list.map((d, i) => {
+        if (d.x < camX - 2 || d.x > camX + VIEWPORT_COLS + 2 || d.y < camY - 2 || d.y > camY + VIEWPORT_ROWS + 2) return null;
+        const [rx, ry, rw, rh, k] = DECAL_ART.rects[d.kind];
+        const w = rw * k, h = rh * k;
+        const tf = `${d.rot ? `rotate(${d.rot}deg) ` : ''}${d.flip ? 'scaleX(-1)' : ''}`;
+        return <div key={i} style={{ position: 'absolute', left: (d.x - camX) * TILE + TILE / 2 - w / 2 + (d.ox || 0), top: (d.y - camY) * TILE + TILE / 2 - h / 2 + (d.oy || 0), width: w, height: h, zIndex: 1, pointerEvents: 'none', opacity: d.kind === 'puddle' ? 0.8 : 0.9,
+          backgroundImage: `url(${DECAL_ART.src}?v=${ASSET_V})`, backgroundRepeat: 'no-repeat', backgroundSize: `${DECAL_ART.w * k}px ${DECAL_ART.h * k}px`, backgroundPosition: `${-rx * k}px ${-ry * k}px`, transform: tf || undefined }} />;
+      })}
+    </React.Fragment>
+  );
+}
+// An air taxi passes high over the streets of the public Coruscant zones now and then. Purely visual, never blocks clicks or movement.
+const FLYBY_AMBIENTS = new Set(['traffic', 'sky_high', 'neon_haze']);
+function TaxiFlyby({ zone }) {
+  if (!zone || zone.textureId !== 'coruscant' || !FLYBY_AMBIENTS.has(zone.ambient)) return null;
+  let h = 0; for (const c of zone.id) h = (h * 31 + c.charCodeAt(0)) % 9973;
+  const dur = 38 + (h % 9);
+  const mk = (dir, top, delay) => (
+    <div style={{ position: 'absolute', left: 0, top, width: 86, zIndex: 8, pointerEvents: 'none', opacity: 0, animation: `taxi-fly-${dir === 'r' ? 'r' : 'l'} ${dur}s linear ${delay}s infinite`, filter: 'drop-shadow(0 18px 7px rgba(0,0,0,0.5))' }}>
+      <img alt="" draggable={false} src={`assets/sprites/env_taxi_${dir === 'r' ? 'r' : 'l'}.png?v=${ASSET_V}`} style={{ width: 86, display: 'block' }} />
+    </div>
+  );
+  return <React.Fragment>{mk('r', 26 + (h % 40), -(h % 13))}{mk('l', 150 + (h % 60), -(dur / 2 + (h % 7)))}</React.Fragment>;
+}
 function stepDir(dx, dy) { return dy < 0 ? 'up' : dy > 0 ? 'down' : dx < 0 ? 'left' : 'right'; }
 if (typeof Image !== 'undefined') {
-  ['assets/sprites/env_ground_slab.png', 'assets/sprites/env_ground_deck.png', 'assets/sprites/env_ground_flag.png', WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, TAXI_ART.src, ...CRATE_ART.srcs].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
+  ['assets/sprites/env_ground_slab.png', 'assets/sprites/env_ground_deck.png', 'assets/sprites/env_ground_flag.png', WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, TAXI_ART.src, 'assets/sprites/env_decals.png', 'assets/sprites/env_taxi_l.png', 'assets/sprites/env_taxi_r.png', ...CRATE_ART.srcs].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
   Object.values(SPRITE_SHEETS).forEach((sh) => { const im = new Image(); im.src = sh.src + '?v=' + ASSET_V; });
   const fi = new Image(); fi.src = FLOOR_ART.src + '?v=' + ASSET_V;
 }
@@ -25748,6 +26027,7 @@ function StarWarsRPG() {
               </div>
             );
           })}
+          <DecalLayer zone={zone} map={map} camX={camX} camY={camY} />
           {visiblePropObjects(zone, questFlags, completedInteractions).map((wo) => {
             const d = PROP_DEFS[wo.propArt];
             return (
@@ -25765,6 +26045,7 @@ function StarWarsRPG() {
               </div>
             );
           })}
+          <TaxiFlyby zone={zone} />
         </div>
         <div style={{ position:'absolute',bottom:6,right:6,zIndex:10,background:'rgba(4,4,8,0.80)',padding:4,border:`1px solid ${zone.accentDim}55` }}>
           <div style={{ fontSize:8,color:'#5A5F74',marginBottom:2 }}>minimap</div>

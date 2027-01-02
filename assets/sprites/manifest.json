@@ -1,104 +1,210 @@
 {
- "characters": {
-  "chr_player": {
-   "file": "chr_player.png",
-   "cellW": 70,
-   "cellH": 96,
-   "cols": 12,
-   "rows": 4
+  "characters": {
+    "chr_player": {
+      "file": "chr_player.png",
+      "cellW": 70,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_droid_dark": {
+      "file": "chr_droid_dark.png",
+      "cellW": 92,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_droid_orange": {
+      "file": "chr_droid_orange.png",
+      "cellW": 90,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_guard": {
+      "file": "chr_guard.png",
+      "cellW": 90,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_droid_yellow": {
+      "file": "chr_droid_yellow.png",
+      "cellW": 92,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_civ_f": {
+      "file": "chr_civ_f.png",
+      "cellW": 60,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_civ_m": {
+      "file": "chr_civ_m.png",
+      "cellW": 62,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_civ_a": {
+      "file": "chr_civ_a.png",
+      "cellW": 60,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_mechanic": {
+      "file": "chr_mechanic.png",
+      "cellW": 86,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_smuggler": {
+      "file": "chr_smuggler.png",
+      "cellW": 98,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_broker": {
+      "file": "chr_broker.png",
+      "cellW": 106,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    }
   },
-  "chr_droid_dark": {
-   "file": "chr_droid_dark.png",
-   "cellW": 92,
-   "cellH": 96,
-   "cols": 12,
-   "rows": 4
+  "floors": {
+    "coruscant": {
+      "file": "env_floor_coruscant.png",
+      "tile": 64,
+      "count": 8
+    }
   },
-  "chr_droid_orange": {
-   "file": "chr_droid_orange.png",
-   "cellW": 90,
-   "cellH": 96,
-   "cols": 12,
-   "rows": 4
-  },
-  "chr_guard": {
-   "file": "chr_guard.png",
-   "cellW": 90,
-   "cellH": 96,
-   "cols": 12,
-   "rows": 4
-  },
-  "chr_droid_yellow": {
-   "file": "chr_droid_yellow.png",
-   "cellW": 92,
-   "cellH": 96,
-   "cols": 12,
-   "rows": 4
-  },
-  "chr_mechanic": {
-   "file": "chr_mechanic.png",
-   "cellW": 84,
-   "cellH": 96,
-   "cols": 12,
-   "rows": 4
-  },
-  "chr_smuggler": {
-   "file": "chr_smuggler.png",
-   "cellW": 84,
-   "cellH": 96,
-   "cols": 12,
-   "rows": 4
-  },
-  "chr_broker": {
-   "file": "chr_broker.png",
-   "cellW": 84,
-   "cellH": 96,
-   "cols": 12,
-   "rows": 4
+  "env": {
+    "wall": {
+      "faces": 4,
+      "tile": 64,
+      "capColor": "#2d3140"
+    },
+    "door": {
+      "cw": 64,
+      "ch": 72,
+      "frames": 3
+    },
+    "console": {
+      "side": 128,
+      "frames": 4
+    },
+    "crate": {
+      "w": 192,
+      "h": 128,
+      "variants": 2
+    },
+    "airtaxi": {
+      "w": 81,
+      "h": 88
+    },
+    "floor_muted": {
+      "tile": 64,
+      "count": 8
+    },
+    "ground": {
+      "size": 512,
+      "kinds": [
+        "slab",
+        "deck",
+        "flag"
+      ]
+    },
+    "decals": {
+      "file": "env_decals.png",
+      "w": 384,
+      "h": 357,
+      "rects": {
+        "lane_line": {
+          "x": 0,
+          "y": 0,
+          "w": 96,
+          "h": 20
+        },
+        "lane_corner": {
+          "x": 98,
+          "y": 0,
+          "w": 96,
+          "h": 96
+        },
+        "hazard_band": {
+          "x": 196,
+          "y": 0,
+          "w": 96,
+          "h": 31
+        },
+        "drain_grate": {
+          "x": 0,
+          "y": 98,
+          "w": 96,
+          "h": 61
+        },
+        "scorch": {
+          "x": 98,
+          "y": 98,
+          "w": 96,
+          "h": 60
+        },
+        "puddle": {
+          "x": 196,
+          "y": 98,
+          "w": 96,
+          "h": 45
+        },
+        "oil_stain": {
+          "x": 0,
+          "y": 161,
+          "w": 96,
+          "h": 57
+        },
+        "crack": {
+          "x": 98,
+          "y": 161,
+          "w": 96,
+          "h": 66
+        },
+        "arrow": {
+          "x": 196,
+          "y": 161,
+          "w": 96,
+          "h": 55
+        },
+        "landing_arc": {
+          "x": 294,
+          "y": 161,
+          "w": 50,
+          "h": 96
+        },
+        "hatch": {
+          "x": 0,
+          "y": 259,
+          "w": 96,
+          "h": 96
+        },
+        "cable": {
+          "x": 98,
+          "y": 259,
+          "w": 96,
+          "h": 23
+        }
+      }
+    },
+    "taxi_flyby": {
+      "left": "env_taxi_l.png",
+      "right": "env_taxi_r.png",
+      "w": 128,
+      "h": 82
+    }
   }
- },
- "floors": {
-  "coruscant": {
-   "file": "env_floor_coruscant.png",
-   "tile": 64,
-   "count": 8
-  }
- },
- "env": {
-  "wall": {
-   "faces": 4,
-   "tile": 64,
-   "capColor": "#2d3140"
-  },
-  "door": {
-   "cw": 64,
-   "ch": 72,
-   "frames": 3
-  },
-  "console": {
-   "side": 128,
-   "frames": 4
-  },
-  "crate": {
-   "w": 192,
-   "h": 128,
-   "variants": 2
-  },
-  "airtaxi": {
-   "w": 81,
-   "h": 88
-  },
-  "floor_muted": {
-   "tile": 64,
-   "count": 8
-  },
-  "ground": {
-   "size": 512,
-   "kinds": [
-    "slab",
-    "deck",
-    "flag"
-   ]
-  }
- }
 }

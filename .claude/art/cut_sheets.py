@@ -24,6 +24,9 @@ SHEETS = {
     'chr_droid_orange': 'CHR_017_npc_droid.jpg',
     'chr_guard':        'CHR_018_npc_republic_guard.jpg',
     'chr_droid_yellow': 'CHR_airtaxi_droid_yellow.jpg',
+    'chr_civ_f':        'CHR_civilian_female_v2.jpg',
+    'chr_civ_m':        'CHR_civilian_male_v2.jpg',
+    'chr_civ_a':        'CHR_civilian_alien_v2.jpg',
 }
 
 
