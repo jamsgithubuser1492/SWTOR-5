@@ -111,3 +111,13 @@ Rebuild order from the repo root: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`, 
 - Ambient pedestrians: `ped_<zone>_<n>` NPCs (kind generic, wander 3) in spaceport, market, plaza, commercial, apartments, sky_market, lower_sky_market, sky_customs and senate_district.
 - Floor decals (`env_decals.png`): isometric pieces are rectified to plan view. `zoneDecals()` scatters them deterministically on Coruscant floors, with hazard bands in front of doors and pad arcs beside air taxis, off props, doors, ships and collectibles.
 - Air taxi flyby (`env_taxi_l.png`, `env_taxi_r.png`): `TaxiFlyby` crosses the viewport in traffic, sky_high and neon_haze zones. The two lower views of the source sheet are unused.
+
+
+## Batch 6 (street props, crime thugs, civilian variants)
+
+Rebuild order from the repo root: `cut_sheets.py`, `cut_npc5.py`, `cut_env.py`, `cut_decals.py`, `cut_taxi.py`, `cut_street.py`.
+
+- Civilian variants 2 (`chr_civ_f2`, `chr_civ_m2`, `chr_civ_a2`): cut with the banded cutter in `cut_npc5.py`. Civilians now pick from six sheets by id hash.
+- Crime thugs (`chr_thug_h` human, `chr_thug_a` Weequay): the source has only six poses per variant, so `cut_street.py` builds a standard 12 by 4 atlas, mirroring the SE walk pose to make a left walk. Walk cycles are short (two poses). Used by kind `swoop_gang` and ids starting `thug_`.
+- Street props (`env_street_*.png`): bench, planter, lamp, parked speeder, food cart, bin. Kinds `street_bench`, `street_planter`, `street_lamp` (variant `flip`), `street_speeder`, `street_cart`, `street_bin`, drawn by `EnvStreetSprite`. The second lamp from the sheet is unused because its baked light cone could not be cleanly separated, so the engine draws the glow. Placed in spaceport, market, plaza, commercial, apartments, lower_sky_market, senate_district and sky_customs.
+- 9 `thug_` NPCs in shadow_town, heat_sink_slums, freight_hub, level_1313_subvault and undercity_outskirts.

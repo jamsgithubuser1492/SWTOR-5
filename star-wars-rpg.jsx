@@ -18,6 +18,7 @@ function GlobalAnimations() {
       @keyframes steam-rise { 0%,100%{opacity:0;transform:translateY(0);}30%{opacity:0.7;}100%{transform:translateY(-10px);} }
       @keyframes taxi-fly-r { 0%,70%{transform:translateX(-170px);opacity:0;} 72%{opacity:0.92;} 98%{opacity:0.92;} 100%{transform:translateX(700px);opacity:0;} }
       @keyframes taxi-fly-l { 0%,70%{transform:translateX(700px);opacity:0;} 72%{opacity:0.92;} 98%{opacity:0.92;} 100%{transform:translateX(-170px);opacity:0;} }
+      @keyframes street-hover { 0%,100%{transform:translateY(0);}50%{transform:translateY(-2px);} }
       @keyframes traffic-drift { 0%{transform:translateX(-60px);opacity:0;}12%{opacity:0.9;}88%{opacity:0.9;}100%{transform:translateX(60px);opacity:0;} }
       @keyframes embers-drift { 0%{transform:translateY(0);opacity:0;}10%{opacity:0.9;}100%{transform:translateY(-320px);opacity:0;} }
       @keyframes mist-drift { 0%{transform:translateX(-20px);opacity:0;}20%{opacity:0.7;}100%{transform:translateX(20px);opacity:0;} }
@@ -88,6 +89,9 @@ const PLANETS = {
           { x: 31, y: 13, targetZone: 'market', targetPos: { x: 1, y: 11 }, label: 'Market' },
         ],
         worldObjects: [
+          { id: 'street_spaceport_1_speeder', propArt: 'street_speeder', x: 27, y: 18, label: 'Parked Landspeeder', description: 'A red and cream landspeeder idles on its repulsors. The paint is chipped but the engines sound healthy. No keys, and no owner in sight.', once: false },
+          { id: 'street_spaceport_2_lamp', propArt: 'street_lamp', propVariant: 'flip', x: 20, y: 10, label: 'Street Lamp', description: 'A tall lamp post casts a warm cone of light. A cyan status strip on the pole blinks once every few seconds.', once: false },
+          { id: 'street_spaceport_3_lamp', propArt: 'street_lamp', x: 17, y: 18, label: 'Street Lamp', description: 'The lamp flickers, steadies, then flickers again. It has probably been reported nineteen times.', once: false },
           { id: 'customs_terminal', propArt: 'console', propVariant: 'customs', x: 23, y: 9, label: 'Customs Terminal', description: 'A flickering datapad logs your entry. Transit clearance: provisional.', once: false },
           { id: 'fueling_conduit', propArt: 'fuel_hose', x: 8, y: 18, label: 'Fueling Conduit', description: 'The conduit hisses with residual pressurised fuel. Someone left this running.', once: true },
         ],
@@ -182,6 +186,11 @@ const PLANETS = {
           { x: 31, y: 11, targetZone: 'plaza', targetPos: { x: 1, y: 11 }, label: 'Plaza' },
         ],
         worldObjects: [
+          { id: 'street_market_1_cart', propArt: 'street_cart', x: 20, y: 19, label: 'Food Cart', description: 'A striped awning shades a steaming food cart. The menu holo offers fruit, flasks and something called mystery skewer.', once: false },
+          { id: 'street_market_2_cart', propArt: 'street_cart', x: 11, y: 12, label: 'Food Cart', description: 'The cart keeper is out of sight, but a flask still steams on the counter. The crates beneath are stacked with fruit.', once: false },
+          { id: 'street_market_3_bin', propArt: 'street_bin', x: 28, y: 5, label: 'Waste Bin', description: 'A dented public waste bin with a green status light. The lid is sealed and it smells better than expected.', once: false },
+          { id: 'street_market_4_lamp', propArt: 'street_lamp', propVariant: 'flip', x: 15, y: 19, label: 'Street Lamp', description: 'The lamp flickers, steadies, then flickers again. It has probably been reported nineteen times.', once: false },
+          { id: 'street_market_5_lamp', propArt: 'street_lamp', x: 7, y: 13, label: 'Street Lamp', description: 'A tall lamp post casts a warm cone of light. A cyan status strip on the pole blinks once every few seconds.', once: false },
           { id: 'wanted_holo', propArt: 'board', propVariant: 'wanted', x: 20, y: 4, label: 'Wanted Holo-Poster', description: 'A Republic bounty. The face on the poster looks vaguely familiar.', once: false },
           { id: 'scrap_bin', propArt: 'scrap_bin', x: 6, y: 17, label: 'Scrap Bin', description: 'Buried under junk you find a cracked power cell and a half-eaten protein bar. You take neither.', once: true },
         ],
@@ -276,6 +285,9 @@ const PLANETS = {
           { x: 6, y: 4, targetZone: 'jons_apt_int', targetPos: { x: 9, y: 11 }, label: "Jon's Apt" },
         ],
         worldObjects: [
+          { id: 'street_apartments_1_bench', propArt: 'street_bench', x: 16, y: 5, label: 'Bench', description: 'A worn duracrete bench with a warm amber strip along the seat edge. Someone has scratched a lucky number into the armrest.', once: false },
+          { id: 'street_apartments_2_planter', propArt: 'street_planter', x: 27, y: 18, label: 'Planter', description: 'The tree inside this planter is very much alive and very much pleased about it. Its leaves glow a soft blue.', once: false },
+          { id: 'street_apartments_3_planter', propArt: 'street_planter', x: 13, y: 6, label: 'Planter', description: 'A tiered planter holds a glowing blue leafed tree. The leaves hum faintly, and a maintenance tag says do not pick.', once: false },
           { id: 'jon_apt', propArt: 'apt_door', propVariant: 'jon', x: 6, y: 7, label: "Jon's Apartment", description: 'The smell of caf and burnt wiring. The inner door is unlocked.', once: false },
           { id: 'dexter_apt', propArt: 'apt_door', propVariant: 'dexter', x: 6, y: 15, label: "Dexter's Apartment", description: 'Smells of grease and something frying. A note on the door: Back in 20. Help yourself to the caf.', once: true },
           { id: 'zillow_terminal', propArt: 'console', propVariant: 'zillow', x: 24, y: 6, label: 'Zillow Housing Terminal', description: 'Vacancy listings for Subsurface Level 2: zero. Vacancy listings for Level 5 and above: three thousand. The price makes your eyes water.', once: false },
@@ -345,6 +357,14 @@ const PLANETS = {
           { x: 31, y: 11, targetZone: 'commercial', targetPos: { x: 1, y: 11 }, label: 'Commercial' },
         ],
         worldObjects: [
+          { id: 'street_plaza_1_bench', propArt: 'street_bench', x: 15, y: 17, label: 'Bench', description: 'The bench is cold and a little sticky. It has clearly hosted a thousand tired commutes.', once: false },
+          { id: 'street_plaza_2_bench', propArt: 'street_bench', x: 28, y: 16, label: 'Bench', description: 'A worn duracrete bench with a warm amber strip along the seat edge. Someone has scratched a lucky number into the armrest.', once: false },
+          { id: 'street_plaza_3_planter', propArt: 'street_planter', x: 22, y: 5, label: 'Planter', description: 'The tree inside this planter is very much alive and very much pleased about it. Its leaves glow a soft blue.', once: false },
+          { id: 'street_plaza_4_planter', propArt: 'street_planter', x: 2, y: 3, label: 'Planter', description: 'A tiered planter holds a glowing blue leafed tree. The leaves hum faintly, and a maintenance tag says do not pick.', once: false },
+          { id: 'street_plaza_5_planter', propArt: 'street_planter', x: 2, y: 17, label: 'Planter', description: 'The tree inside this planter is very much alive and very much pleased about it. Its leaves glow a soft blue.', once: false },
+          { id: 'street_plaza_6_lamp', propArt: 'street_lamp', propVariant: 'flip', x: 14, y: 3, label: 'Street Lamp', description: 'A tall lamp post casts a warm cone of light. A cyan status strip on the pole blinks once every few seconds.', once: false },
+          { id: 'street_plaza_7_lamp', propArt: 'street_lamp', x: 7, y: 16, label: 'Street Lamp', description: 'The lamp flickers, steadies, then flickers again. It has probably been reported nineteen times.', once: false },
+          { id: 'street_plaza_8_cart', propArt: 'street_cart', x: 26, y: 12, label: 'Food Cart', description: 'A striped awning shades a steaming food cart. The menu holo offers fruit, flasks and something called mystery skewer.', once: false },
           { id: 'memorial_fountain', propArt: 'fountain', x: 15, y: 10, label: 'Memorial Fountain', description: 'The inscription reads: In memory of the Fallen of Malachor. The water runs blue-white, fed from far above.', once: false },
           { id: 'public_datapad', propArt: 'console', propVariant: 'newsfeed', x: 8, y: 5, label: 'Public Datapad', description: 'The newsfeed headline: SENATE VOTES TO EXTEND EMERGENCY POWERS. Below it, someone has scratched two words in Basic: they know.', once: false },
           { id: 'graffiti_tag', propArt: 'wall_marks', propVariant: 'free', x: 24, y: 17, label: 'Graffiti Tag', description: 'Spray-etched into the durasteel wall: a stylised flame over a broken chain. The symbol of the Free Coruscant movement.', once: true },
@@ -425,6 +445,11 @@ const PLANETS = {
           { x: 15, y: 21, targetZone: 'speeder1', targetPos: { x: 14, y: 1 }, label: 'Speeder Bay 1' },
         ],
         worldObjects: [
+          { id: 'street_commercial_1_cart', propArt: 'street_cart', x: 8, y: 18, label: 'Food Cart', description: 'A striped awning shades a steaming food cart. The menu holo offers fruit, flasks and something called mystery skewer.', once: false },
+          { id: 'street_commercial_2_bin', propArt: 'street_bin', x: 5, y: 19, label: 'Waste Bin', description: 'The bin chirps as you pass. It has been emptied recently, which is rare down here.', once: false },
+          { id: 'street_commercial_3_lamp', propArt: 'street_lamp', x: 16, y: 7, label: 'Street Lamp', description: 'A tall lamp post casts a warm cone of light. A cyan status strip on the pole blinks once every few seconds.', once: false },
+          { id: 'street_commercial_4_lamp', propArt: 'street_lamp', propVariant: 'flip', x: 16, y: 3, label: 'Street Lamp', description: 'The lamp flickers, steadies, then flickers again. It has probably been reported nineteen times.', once: false },
+          { id: 'street_commercial_5_planter', propArt: 'street_planter', x: 22, y: 19, label: 'Planter', description: 'A tiered planter holds a glowing blue leafed tree. The leaves hum faintly, and a maintenance tag says do not pick.', once: false },
           { id: 'sallys_cantina', propArt: 'shopfront', propVariant: 'sallys', x: 10, y: 8, label: "Sally's Cantina", description: 'The neon sign buzzes: SALLYS. No apostrophe. Inside you hear laughter and the clink of glasses. The door is open.', once: false },
           { id: 'goods_store', propArt: 'shopfront', propVariant: 'goods', x: 24, y: 6, label: 'Goods, Trades and Treasure', description: 'A cluttered shop front. The owner has priced everything at exactly twice what it is worth. Standard practice.', once: false },
           { id: 'trex_keypad', propArt: 'apt_door', propVariant: 'trex', x: 20, y: 15, label: "Trex's Apt Keypad", description: 'A reinforced door with a seven-digit keypad. Three of the digits are worn smooth from repeated use.', once: true },
@@ -1106,6 +1131,9 @@ const PLANETS = {
           { x: 35, y: 13, targetZone: 'sky_market', targetPos: { x: 1, y: 13 }, label: 'Sky-Market Promenade' },
         ],
         worldObjects: [
+          { id: 'street_sky_customs_1_bin', propArt: 'street_bin', x: 12, y: 20, label: 'Waste Bin', description: 'The bin chirps as you pass. It has been emptied recently, which is rare down here.', once: false },
+          { id: 'street_sky_customs_2_lamp', propArt: 'street_lamp', propVariant: 'flip', x: 17, y: 3, label: 'Street Lamp', description: 'A tall lamp post casts a warm cone of light. A cyan status strip on the pole blinks once every few seconds.', once: false },
+          { id: 'street_sky_customs_3_bench', propArt: 'street_bench', x: 15, y: 20, label: 'Bench', description: 'The bench is cold and a little sticky. It has clearly hosted a thousand tired commutes.', once: false },
           { id: 'airtaxi_sky_customs', propArt: 'airtaxi', propVariant: 'clean', x: 2, y: 12, once: false, label: 'AirTaxi Terminal', description: 'Coruscant AirTaxi Network terminal. Level 1450 Customs Concourse departure point.' },
           { id: 'customs_scanner_archway', propArt: 'scanner_arch', propVariant: 'customs', x: 12, y: 7, once: false, label: 'Cargo Scanner Archway', description: 'A Republic-standard cargo scan archway. The readout shows the last twelve items processed. Eleven of them are flagged with a yellow query. None have been followed up. The twelfth is flagged red: PHRIK ALLOY TRACE. The flag was manually cleared three months ago. The operator ID on the clearance is: REDACTED.' },
           { id: 'manifest_kiosk', propArt: 'kiosk', propVariant: 'manifest', x: 18, y: 12, once: true, label: 'Cargo Manifest Registry', description: 'A public cargo manifest terminal. Searching "Scylla Freight" returns zero results. Searching the Bay 14 berth number returns a single entry: CASE CLOSED. RECORDS PURGED. AUTHORIZATION: SENATE DIRECTIVE 1182-C. The terminal\'s own activity log shows the purge command was issued from this terminal, from this building, at the same time the dock fire was reported.', grantsFlag: 'customs_manifest_checked' },
@@ -1192,6 +1220,22 @@ const PLANETS = {
           { id: 'informant_booth', propArt: 'booth', propVariant: 'curtain', x: 20, y: 18, once: true, label: 'Curtained Booth', description: 'A makeshift privacy booth constructed from cargo curtain and wire frame. A datapad left on the table inside displays a partial credit transfer log — the same shell corporation chain visible on the lounge datapad upstairs, traced one step further to an account registered under the Senate District financial authority. Someone has been following the same thread you have.', grantsFlag: 'informant_found' },
         ],
         npcs: [
+          { id: 'thug_heat_sink_slums_1', x: 32, y: 24, wander: 2, kind: 'swoop_gang', label: 'Street Enforcer',
+            repeatPrompt: 'The enforcer leans on the wall with his coat open.',
+            prompt: '"The boss likes quiet streets. Quiet streets pay. You are not making noise, are you?"',
+            choices: [
+              { text: 'Promise to stay quiet.', morality: 0, loyalty: {}, result: '"Smart. Smart people last."' },
+              { text: 'Walk away.', morality: 0, loyalty: {}, result: 'He watches you go without another word.' },
+            ],
+          },
+          { id: 'thug_heat_sink_slums_2', x: 3, y: 16, wander: 2, kind: 'swoop_gang', label: 'Syndicate Thug',
+            repeatPrompt: 'The thug cracks his knuckles and keeps watching the corridor.',
+            prompt: '"Keep walking. Nobody here wants trouble, and nobody here wants witnesses."',
+            choices: [
+              { text: 'Say you are just passing through.', morality: 0, loyalty: {}, result: '"Good answer. Keep it that way."' },
+              { text: 'Walk away.', morality: 0, loyalty: {}, result: 'He watches you go without another word.' },
+            ],
+          },
           { id: 'reelo_informant', x: 22, y: 18, kind: 'broker', label: 'Reelo — Street Broker',
             prompt: '"I do not know you. I do not do business with people I do not know. Unless—" he glances at the booth behind him, "—you are the one who has been following the credit trail. In that case, we have something to discuss."',
             repeatPrompt: 'Reelo keeps one hand under the table. He has not decided whether he trusts you yet.',
@@ -1313,6 +1357,22 @@ const PLANETS = {
             grantsFlags: ['sector4_raid_complete'] },
         ],
         npcs: [
+          { id: 'thug_freight_hub_1', x: 29, y: 24, wander: 2, kind: 'swoop_gang', label: 'Street Enforcer',
+            repeatPrompt: 'The enforcer leans on the wall with his coat open.',
+            prompt: '"The boss likes quiet streets. Quiet streets pay. You are not making noise, are you?"',
+            choices: [
+              { text: 'Promise to stay quiet.', morality: 0, loyalty: {}, result: '"Smart. Smart people last."' },
+              { text: 'Walk away.', morality: 0, loyalty: {}, result: 'He watches you go without another word.' },
+            ],
+          },
+          { id: 'thug_freight_hub_2', x: 9, y: 2, wander: 2, kind: 'swoop_gang', label: 'Syndicate Thug',
+            repeatPrompt: 'The thug cracks his knuckles and keeps watching the corridor.',
+            prompt: '"Keep walking. Nobody here wants trouble, and nobody here wants witnesses."',
+            choices: [
+              { text: 'Say you are just passing through.', morality: 0, loyalty: {}, result: '"Good answer. Keep it that way."' },
+              { text: 'Walk away.', morality: 0, loyalty: {}, result: 'He watches you go without another word.' },
+            ],
+          },
           { id: 'ph_merchant_quill', x: 20, y: 14, kind: 'smuggler', label: 'Dara Quill, Holdings Modeling',
             isVendor: true, vendorFaction: 'underworld', repeatable: true, requiresFlag: 'inheritance_active',
             vendorStock: ['ph_pkg_ops'],
@@ -2046,6 +2106,10 @@ const PLANETS = {
           { x: 36, y: 10, targetZone: 'slicer_alleyway', targetPos: { x: 2, y: 10 }, label: 'Slicer Alleyway' },
         ],
         worldObjects: [
+          { id: 'street_lower_sky_market_1_cart', propArt: 'street_cart', x: 25, y: 9, label: 'Food Cart', description: 'A striped awning shades a steaming food cart. The menu holo offers fruit, flasks and something called mystery skewer.', once: false },
+          { id: 'street_lower_sky_market_2_lamp', propArt: 'street_lamp', propVariant: 'flip', x: 9, y: 15, label: 'Street Lamp', description: 'The lamp flickers, steadies, then flickers again. It has probably been reported nineteen times.', once: false },
+          { id: 'street_lower_sky_market_3_lamp', propArt: 'street_lamp', x: 18, y: 9, label: 'Street Lamp', description: 'A tall lamp post casts a warm cone of light. A cyan status strip on the pole blinks once every few seconds.', once: false },
+          { id: 'street_lower_sky_market_4_bin', propArt: 'street_bin', x: 22, y: 9, label: 'Waste Bin', description: 'The bin chirps as you pass. It has been emptied recently, which is rare down here.', once: false },
           { id: 'marlo_hideout_board', propArt: 'board', propVariant: 'ops', x: 4, y: 10, once: false, label: 'Ops Planning Board', description: 'A holographic layout of three Coruscant levels. Marlo\'s territory in red. Rook\'s in blue. Significant overlap. Someone has been drawing lines.' },
           { id: 'rook_comms_terminal', propArt: 'console', propVariant: 'rook', x: 28, y: 16, once: true, label: "Rook's Comm Array", description: 'The speeder nav system is wired into this terminal. One code cylinder could redirect his entire route.' },
           { id: 'airtaxi_lower_sky_market', propArt: 'airtaxi', propVariant: 'worn', x: 20, y: 24, once: false, iconKind: 'beacon', label: 'AirTaxi Terminal', description: 'Coruscant AirTaxi Network. Exit from lower promenade.' },
@@ -2122,6 +2186,15 @@ const PLANETS = {
         decor: ['pillar', 'archive', 'scan_arch'],
         doors: [],
         worldObjects: [
+          { id: 'street_senate_district_1_bench', propArt: 'street_bench', x: 25, y: 25, label: 'Bench', description: 'The bench is cold and a little sticky. It has clearly hosted a thousand tired commutes.', once: false },
+          { id: 'street_senate_district_2_bench', propArt: 'street_bench', x: 39, y: 4, label: 'Bench', description: 'A worn duracrete bench with a warm amber strip along the seat edge. Someone has scratched a lucky number into the armrest.', once: false },
+          { id: 'street_senate_district_3_planter', propArt: 'street_planter', x: 15, y: 16, label: 'Planter', description: 'The tree inside this planter is very much alive and very much pleased about it. Its leaves glow a soft blue.', once: false },
+          { id: 'street_senate_district_4_planter', propArt: 'street_planter', x: 25, y: 5, label: 'Planter', description: 'A tiered planter holds a glowing blue leafed tree. The leaves hum faintly, and a maintenance tag says do not pick.', once: false },
+          { id: 'street_senate_district_5_planter', propArt: 'street_planter', x: 19, y: 17, label: 'Planter', description: 'The tree inside this planter is very much alive and very much pleased about it. Its leaves glow a soft blue.', once: false },
+          { id: 'street_senate_district_6_lamp', propArt: 'street_lamp', propVariant: 'flip', x: 11, y: 15, label: 'Street Lamp', description: 'A tall lamp post casts a warm cone of light. A cyan status strip on the pole blinks once every few seconds.', once: false },
+          { id: 'street_senate_district_7_lamp', propArt: 'street_lamp', x: 17, y: 22, label: 'Street Lamp', description: 'The lamp flickers, steadies, then flickers again. It has probably been reported nineteen times.', once: false },
+          { id: 'street_senate_district_8_lamp', propArt: 'street_lamp', propVariant: 'flip', x: 28, y: 15, label: 'Street Lamp', description: 'A tall lamp post casts a warm cone of light. A cyan status strip on the pole blinks once every few seconds.', once: false },
+          { id: 'street_senate_district_9_speeder', propArt: 'street_speeder', x: 20, y: 10, label: 'Parked Landspeeder', description: 'A red and cream landspeeder idles on its repulsors. The paint is chipped but the engines sound healthy. No keys, and no owner in sight.', once: false },
           { id: 'senate_phantom_freight_file', propArt: 'archive_cabinet', propVariant: 'dossier', x: 4, y: 4, once: true, iconKind: 'archive', label: 'Committee Dossier 7-Theta',
             requiresFlag: 'echo7_stakes_known',
             description: 'A sealed committee dossier marked PHANTOM FREIGHT OVERSIGHT (CLASSIFIED). The file number matches one of the suppressed archives Echo-7 described. Three pages are intact. They contain the names of six Senate subcommittee members who co-signed a standing exemption order for the Bay 14 cargo pathway, renewed every fiscal cycle for thirty years. One name is currently serving as the Deputy Chair of the Senate Commerce Authority.',
@@ -2462,6 +2535,22 @@ const PLANETS = {
             grantsFlag: 'vane_sublevel_connection_found' },
         ],
         npcs: [
+          { id: 'thug_level_1313_subvault_1', x: 10, y: 3, wander: 2, kind: 'swoop_gang', label: 'Street Enforcer',
+            repeatPrompt: 'The enforcer leans on the wall with his coat open.',
+            prompt: '"The boss likes quiet streets. Quiet streets pay. You are not making noise, are you?"',
+            choices: [
+              { text: 'Promise to stay quiet.', morality: 0, loyalty: {}, result: '"Smart. Smart people last."' },
+              { text: 'Walk away.', morality: 0, loyalty: {}, result: 'He watches you go without another word.' },
+            ],
+          },
+          { id: 'thug_level_1313_subvault_2', x: 13, y: 8, wander: 2, kind: 'swoop_gang', label: 'Syndicate Thug',
+            repeatPrompt: 'The thug cracks his knuckles and keeps watching the corridor.',
+            prompt: '"Keep walking. Nobody here wants trouble, and nobody here wants witnesses."',
+            choices: [
+              { text: 'Say you are just passing through.', morality: 0, loyalty: {}, result: '"Good answer. Keep it that way."' },
+              { text: 'Walk away.', morality: 0, loyalty: {}, result: 'He watches you go without another word.' },
+            ],
+          },
           { id: 'echo7_prime', x: 18, y: 8, kind: 'droid', label: 'Echo-7',
             requiresFlag: 'echo7_climax_reached',
             repeatPrompt: '"The archive is yours now, Vessel. Use it wisely or not at all. I will still be here either way."',
@@ -2565,6 +2654,22 @@ const PLANETS = {
             description: 'A repurposed cargo crate serving as a medical supply station. Bacta patches, coagulant foam, and two syringes of combat stims, all clearly sourced from legitimate medical channels and therefore clearly brought here by someone who had access to legitimate medical channels. No questions are asked at the medic station. That is the entire point of its existence.' },
         ],
         npcs: [
+          { id: 'thug_shadow_town_1', x: 23, y: 11, wander: 2, kind: 'swoop_gang', label: 'Street Enforcer',
+            repeatPrompt: 'The enforcer leans on the wall with his coat open.',
+            prompt: '"The boss likes quiet streets. Quiet streets pay. You are not making noise, are you?"',
+            choices: [
+              { text: 'Promise to stay quiet.', morality: 0, loyalty: {}, result: '"Smart. Smart people last."' },
+              { text: 'Walk away.', morality: 0, loyalty: {}, result: 'He watches you go without another word.' },
+            ],
+          },
+          { id: 'thug_shadow_town_2', x: 21, y: 16, wander: 2, kind: 'swoop_gang', label: 'Syndicate Thug',
+            repeatPrompt: 'The thug cracks his knuckles and keeps watching the corridor.',
+            prompt: '"Keep walking. Nobody here wants trouble, and nobody here wants witnesses."',
+            choices: [
+              { text: 'Say you are just passing through.', morality: 0, loyalty: {}, result: '"Good answer. Keep it that way."' },
+              { text: 'Walk away.', morality: 0, loyalty: {}, result: 'He watches you go without another word.' },
+            ],
+          },
           { id: 'malak_shadow', x: 4, y: 5, kind: 'crime_boss', label: 'Malak',
             questNpc: true,
             hideAfterFlags: ['malak_dead'],
@@ -3471,6 +3576,14 @@ const PLANETS = {
         ],
         collectibles: [{ id: 'ruin_scavenge_cr', x: 12, y: 8, label: 'Temple Ruin Fragments', reward: 100 }],
         npcs: [
+          { id: 'thug_undercity_outskirts_1', x: 36, y: 15, wander: 2, kind: 'swoop_gang', label: 'Street Enforcer',
+            repeatPrompt: 'The enforcer leans on the wall with his coat open.',
+            prompt: '"The boss likes quiet streets. Quiet streets pay. You are not making noise, are you?"',
+            choices: [
+              { text: 'Promise to stay quiet.', morality: 0, loyalty: {}, result: '"Smart. Smart people last."' },
+              { text: 'Walk away.', morality: 0, loyalty: {}, result: 'He watches you go without another word.' },
+            ],
+          },
           {
             id: 'disgraced_csf_inspector', x: 6, y: 18, kind: 'republic_guard', label: 'Marro',
             phases: [
@@ -7529,7 +7642,7 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101i';
+const ASSET_V = '20270101j';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
@@ -7542,6 +7655,11 @@ const SPRITE_SHEETS = {
   civ_f:        { src: 'assets/sprites/chr_civ_f.png',        cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   civ_m:        { src: 'assets/sprites/chr_civ_m.png',        cw: 62, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   civ_a:        { src: 'assets/sprites/chr_civ_a.png',        cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  civ_f2:       { src: 'assets/sprites/chr_civ_f2.png',       cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  civ_m2:       { src: 'assets/sprites/chr_civ_m2.png',       cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  civ_a2:       { src: 'assets/sprites/chr_civ_a2.png',       cw: 60, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  thug_h:       { src: 'assets/sprites/chr_thug_h.png',       cw: 52, ch: 96, idle: [0],                 sideIdle: [0],                    walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
+  thug_a:       { src: 'assets/sprites/chr_thug_a.png',       cw: 53, ch: 96, idle: [0],                 sideIdle: [0],                    walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
   guard:        { src: 'assets/sprites/chr_guard.png',        cw: 90, ch: 96, idle: [0, 1, 2, 1],       sideIdle: [0, 1, 2, 3, 2, 1], walk: [6, 7, 8, 9, 10, 11],        talk: [4, 5] },
 };
 const SPRITE_ROWS = { down: 0, up: 1, left: 2, right: 3 };
@@ -7551,6 +7669,9 @@ const DOOR_ART = { src: 'assets/sprites/env_door.png', cw: 64, ch: 72 };
 const CONSOLE_ART = { src: 'assets/sprites/env_console.png', frames: 4 };
 const CRATE_ART = { srcs: ['assets/sprites/env_crate_stack.png', 'assets/sprites/env_crate_stack2.png'] };
 const TAXI_ART = { src: 'assets/sprites/env_airtaxi.png', shown: ['clean', 'official', 'worn'] };
+const STREET_ART = {
+  street_bench: { f: 'env_street_bench.png', w: 64 }, street_planter: { f: 'env_street_planter.png', w: 37 }, street_lamp: { f: 'env_street_lamp_b.png', w: 19 },
+  street_speeder: { f: 'env_street_speeder.png', w: 104 }, street_cart: { f: 'env_street_cart.png', w: 68 }, street_bin: { f: 'env_street_bin.png', w: 37 } };
 const GROUND_KINDS = { traffic: 'slab', sky_high: 'slab', neon_haze: 'deck', lounge: 'deck', embers: 'flag', steam: 'flag', datastream: 'deck' };
 function mixHex(a, b, t) {
   const pa = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), pb = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16));
@@ -7576,7 +7697,8 @@ const SPRITE_OVERRIDES = { marlo: 'broker', marlo_sky: 'broker', marlo_1100: 'br
 function npcSpriteSheet(npc) {
   if (SPRITE_OVERRIDES[npc.id]) return SPRITE_OVERRIDES[npc.id];
   if (npc.kind === 'republic_guard') return 'guard';
-  if (npc.kind === 'generic' || (npc.id || '').startsWith('ped_')) { let h = 0; for (const c of npc.id || '') h = (h * 31 + c.charCodeAt(0)) % 997; return ['civ_f', 'civ_m', 'civ_a'][h % 3]; }
+  if (npc.kind === 'generic' || (npc.id || '').startsWith('ped_')) { let h = 0; for (const c of npc.id || '') h = (h * 31 + c.charCodeAt(0)) % 997; return ['civ_f', 'civ_m', 'civ_a', 'civ_f2', 'civ_m2', 'civ_a2'][h % 6]; }
+  if (npc.kind === 'swoop_gang' || (npc.id || '').startsWith('thug_')) { let h = 0; for (const c of npc.id || '') h = (h * 17 + c.charCodeAt(0)) % 991; return h % 2 ? 'thug_a' : 'thug_h'; }
   if (npc.kind === 'mechanic') return 'mechanic';
   if (npc.kind === 'smuggler') return 'smuggler';
   if (npc.kind === 'broker') return 'broker';
@@ -7637,7 +7759,7 @@ function zoneDecals(zone, map) {
     else if (!nearWall && r === 10 + (r2 % 2)) put('puddle', x, y, { rot: 0, ox, oy });
     else if (!nearWall && r === 20) put('oil_stain', x, y, { rot, ox, oy });
     else if (r === 30 && r2 < 70) put('crack', x, y, { rot, ox, oy });
-    else if (r === 40 && r2 < 15) put('scorch', x, y, { rot, ox, oy });
+    else if (r === 40 && r2 < 15 && zone.ambient !== 'traffic' && zone.ambient !== 'sky_high') put('scorch', x, y, { rot, ox, oy });
     else if (!nearWall && r === 50 && r2 < 60) put('hatch', x, y, { rot: 0, ox, oy });
     else if (!nearWall && r === 60 && r2 < 50) put('arrow', x, y, { rot: (r2 % 4) * 90, ox: 0, oy: 0 });
     else if (!nearWall && r === 70 && r2 < 40) put('lane_line', x, y, { rot: (r2 % 2) * 90, ox: 0, oy: 0 });
@@ -7674,7 +7796,7 @@ function TaxiFlyby({ zone }) {
 }
 function stepDir(dx, dy) { return dy < 0 ? 'up' : dy > 0 ? 'down' : dx < 0 ? 'left' : 'right'; }
 if (typeof Image !== 'undefined') {
-  ['assets/sprites/env_ground_slab.png', 'assets/sprites/env_ground_deck.png', 'assets/sprites/env_ground_flag.png', WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, TAXI_ART.src, 'assets/sprites/env_decals.png', 'assets/sprites/env_taxi_l.png', 'assets/sprites/env_taxi_r.png', ...CRATE_ART.srcs].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
+  ['assets/sprites/env_ground_slab.png', 'assets/sprites/env_ground_deck.png', 'assets/sprites/env_ground_flag.png', WALL_ART.faces, DOOR_ART.src, CONSOLE_ART.src, TAXI_ART.src, 'assets/sprites/env_decals.png', 'assets/sprites/env_taxi_l.png', ...Object.values(STREET_ART).map((a) => 'assets/sprites/' + a.f), 'assets/sprites/env_taxi_r.png', ...CRATE_ART.srcs].forEach((u) => { const im = new Image(); im.src = u + '?v=' + ASSET_V; });
   Object.values(SPRITE_SHEETS).forEach((sh) => { const im = new Image(); im.src = sh.src + '?v=' + ASSET_V; });
   const fi = new Image(); fi.src = FLOOR_ART.src + '?v=' + ASSET_V;
 }
@@ -7761,6 +7883,18 @@ function EnvConsoleSprite() {
   const seq = [0, 0, 1, 0, 0, 3, 3, 0, 2, 0];
   const f = seq[Math.floor(Date.now() / 240) % seq.length];
   return <div style={{ position:'absolute', inset:0, backgroundImage:`url(${CONSOLE_ART.src}?v=${ASSET_V})`, backgroundRepeat:'no-repeat', backgroundSize:`${CONSOLE_ART.frames * 100}% 100%`, backgroundPosition:`${f * 100 / (CONSOLE_ART.frames - 1)}% 0` }} />;
+}
+// Street life props (bench, planter, lamp, parked speeder, food cart, bin): one PNG each, anchored to the bottom of the footprint.
+function EnvStreetSprite({ kind, variant }) {
+  const a = STREET_ART[kind];
+  if (!a) return null;
+  const flip = variant === 'flip';
+  return (
+    <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
+      {kind === 'street_lamp' && <div style={{ position: 'absolute', left: '50%', top: -6, width: 46, height: 46, marginLeft: flip ? -30 : -16, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,214,140,0.34) 0%, rgba(255,214,140,0) 70%)', mixBlendMode: 'screen', animation: 'door-pulse 3.2s ease-in-out infinite' }} />}
+      <img alt="" draggable={false} src={`assets/sprites/${a.f}?v=${ASSET_V}`} style={{ position: 'absolute', bottom: 0, left: '50%', width: a.w, marginLeft: -a.w / 2, transform: flip ? 'scaleX(-1)' : undefined, animation: kind === 'street_speeder' ? 'street-hover 3.4s ease-in-out infinite' : undefined }} />
+    </div>
+  );
 }
 function EnvCrateSprite({ variant }) {
   // Two stack designs; the variant name picks one so each kind of crate keeps a stable look.
@@ -18780,6 +18914,12 @@ const PROP_DEFS = {
   panoramic_viewport: { w: 4, h: 2, ax: 1, ay: 1 },
   protocol_droid:     { w: 1, h: 2, ax: 0, ay: 1 },
   // CORUSCANT DEFS BEGIN
+  street_bench:         { w: 2, h: 2, ax: 0, ay: 1 },
+  street_planter:       { w: 1, h: 2, ax: 0, ay: 1 },
+  street_lamp:          { w: 1, h: 2, ax: 0, ay: 1 },
+  street_speeder:       { w: 3, h: 2, ax: 1, ay: 1 },
+  street_cart:          { w: 2, h: 2, ax: 0, ay: 1 },
+  street_bin:           { w: 1, h: 2, ax: 0, ay: 1 },
   console:              { w: 2, h: 2, ax: 0, ay: 1 },
   kiosk:                { w: 3, h: 2, ax: 1, ay: 1 },
   airtaxi:              { w: 2, h: 2, ax: 0, ay: 1 },
@@ -19008,6 +19148,7 @@ const PropArt = React.memo(function PropArt({ kind, variant, active }) {
     case 'panoramic_viewport': return <PropPanoramicViewport />;
     case 'protocol_droid': return <PropProtocolDroid />;
     // CORUSCANT CASES BEGIN
+    case 'street_bench': case 'street_planter': case 'street_lamp': case 'street_speeder': case 'street_cart': case 'street_bin': return <EnvStreetSprite kind={kind} variant={variant} />;
     case 'console': return <PropConsole variant={variant} active={!!active} />;
     case 'kiosk': return <PropKiosk variant={variant} active={!!active} />;
     case 'airtaxi': return <PropAirTaxi variant={variant} active={!!active} />;

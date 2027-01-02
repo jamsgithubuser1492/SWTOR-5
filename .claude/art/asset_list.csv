@@ -28,7 +28,7 @@ Environment,ENV_026,"Floor decor, cargo crate",All,32x32,4 variants,P1 Combat up
 Environment,ENV_027,"Floor decor, crate",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
 Environment,ENV_028,"Floor decor, girder",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
 Environment,ENV_029,"Floor decor, hazard stripe",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
-Environment,ENV_030,"Floor decor, lamp",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
+Environment,ENV_030,"Floor decor, lamp",All,32x32,4 variants,P1 Combat update,Done (wired as street_* props),SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
 Environment,ENV_031,"Floor decor, moss",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
 Environment,ENV_032,"Floor decor, neon",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
 Environment,ENV_033,"Floor decor, neon sign",All,32x32,4 variants,P1 Combat update,Not started,SVG placeholder (26px legacy icon),Scattered by hash on floor tiles
@@ -56,7 +56,7 @@ Environment,ENV_054,"Prop, cav spore pod",Kuat,96x64 (3x2 tiles),"1 sprite, add 
 Environment,ENV_055,"Prop, drum array","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"7 placements in bador_main_base, bador_manufacturing, deep_caverns, fueling_depot, kdy_landing_bay and 1 more"
 Environment,ENV_056,"Prop, repulsor barricade",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"7 placements in city_outskirts_bador, outpost_7"
 Environment,ENV_057,"Prop, valve wheel",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"7 placements in bador_manufacturing, engine_wastes"
-Environment,ENV_058,"Prop, workbench","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"7 placements in bador_main_base, bador_manufacturing, speeder2, undercity_outskirts"
+Environment,ENV_058,"Prop, workbench","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Done (wired as street_* props),SVG set piece,"7 placements in bador_main_base, bador_manufacturing, speeder2, undercity_outskirts"
 Environment,ENV_059,"Backdrop, basalt vista",Kuat,768x160 (24x5 tiles),"1 sprite, tileable or layered",P0 Current game,Not started,SVG set piece,"6 placements in city_outskirts_bador, engine_wastes, outpost_7"
 Environment,ENV_060,"Prop, booth",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"6 placements in heat_sink_slums, senatorial_lounges, sky_customs, sky_market"
 Environment,ENV_061,"Prop, cargo container","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"6 placements in bador_main_base, bador_manufacturing, deep_caverns, speeder2, zora_iv_wreckage"
@@ -107,7 +107,7 @@ Environment,ENV_105,"Prop, maglev crane",Kuat,96x96 (3x3 tiles),"1 sprite, add i
 Environment,ENV_106,"Prop, medic crate","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,"3 placements in bador_main_base, bador_manufacturing, shadow_town"
 Environment,ENV_107,"Prop, power tap","Coruscant, Kuat",64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_manufacturing, catwalk_underdeck, senatorial_lounges"
 Environment,ENV_108,"Prop, rebreather rack",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_hq_interior, outpost_7, zora_iv_wreckage"
-Environment,ENV_109,"Prop, robotics bench",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_main_base, engine_wastes, zora_iv_wreckage"
+Environment,ENV_109,"Prop, robotics bench",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Done (wired as street_* props),SVG set piece,"3 placements in bador_main_base, engine_wastes, zora_iv_wreckage"
 Environment,ENV_110,"Prop, scanner arch","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_manufacturing, mag_rail_corridor, sky_customs"
 Environment,ENV_111,"Prop, scout walker",Kuat,128x128 (4x4 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in city_outskirts_bador, outpost_7"
 Environment,ENV_112,"Prop, security gate","Coruscant, Kuat",96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"3 placements in bador_manufacturing, freight_hub, level_1313_subvault"
@@ -136,7 +136,7 @@ Environment,ENV_134,"Prop, floor grate","Coruscant, Kuat",64x64 (2x2 tiles),"1 s
 Environment,ENV_135,"Prop, fuel conduit",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in city_outskirts_bador
 Environment,ENV_136,"Prop, fuel diag terminal",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_main_base, engine_wastes"
 Environment,ENV_137,"Prop, fusion lever",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in outpost_7
-Environment,ENV_138,"Prop, garden planter",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,2 placements in penthouse
+Environment,ENV_138,"Prop, garden planter",Coruscant,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Done (wired as street_* props),SVG set piece,2 placements in penthouse
 Environment,ENV_139,"Prop, governor socket",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in engine_wastes
 Environment,ENV_140,"Prop, holo fountain",Coruscant,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in senatorial_lounges
 Environment,ENV_141,"Prop, holo projector",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in kdy_briefing_area, zora_iv_wreckage"
@@ -159,7 +159,7 @@ Environment,ENV_157,"Prop, trophy wall",Coruscant,128x64 (4x2 tiles),"1 sprite, 
 Environment,ENV_158,"Prop, vault door","Coruscant, Kuat",96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P1 Combat update,Not started,SVG set piece,"2 placements in bador_manufacturing, extraction_vault"
 Environment,ENV_159,"Prop, wst blast doors",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,2 placements in engine_wastes
 Environment,ENV_160,"Prop, arena ring",Coruscant,160x128 (5x4 tiles),"1 sprite, add idle frames where lit or moving",P0 Current game,Not started,SVG set piece,1 placements in shadow_town
-Environment,ENV_161,"Prop, base cure bench",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in bador_main_base
+Environment,ENV_161,"Prop, base cure bench",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Done (wired as street_* props),SVG set piece,1 placements in bador_main_base
 Environment,ENV_162,"Prop, blast panel",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
 Environment,ENV_163,"Prop, bridge console",Kuat,128x64 (4x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in zora_iv_wreckage
 Environment,ENV_164,"Prop, bronze mural",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kuat_private_suites
@@ -246,7 +246,7 @@ Environment,ENV_244,"Backdrop, thoroughfare",Kuat,448x192 (14x6 tiles),"1 sprite
 Environment,ENV_245,"Prop, union bulletin",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_lounge_market
 Environment,ENV_246,"Prop, warden prime",Kuat,96x96 (3x3 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in zora_iv_wreckage
 Environment,ENV_247,"Prop, wayfinding plaque",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
-Environment,ENV_248,"Prop, weapon bench",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in bador_main_base
+Environment,ENV_248,"Prop, weapon bench",Kuat,96x64 (3x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Done (wired as street_* props),SVG set piece,1 placements in bador_main_base
 Environment,ENV_249,"Prop, welding rig",Kuat,64x64 (2x2 tiles),"1 sprite, add idle frames where lit or moving",P2 Expansion,Not started,SVG set piece,1 placements in kdy_landing_bay
 Characters,CHR_001,Player base body,Player,32x48,4 directions,P0 Current game,Done (wired),SVG placeholder (PlayerSprite 20x32),Player
 Characters,CHR_002,Player idle,Player,32x48,4 frames x 4 dirs,P0 Current game,Not started,SVG placeholder (PlayerSprite 20x32),Player

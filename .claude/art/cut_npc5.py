@@ -25,6 +25,9 @@ SHEETS = {
     'chr_civ_f': ('CHR_civilian_female_v2.jpg', 4, [0, 1, 2, 3]),
     'chr_civ_m': ('CHR_civilian_male_v2.jpg', 4, [0, 1, 2, 3]),
     'chr_civ_a': ('CHR_civilian_alien_v2.jpg', 4, [0, 1, 2, 3]),
+    'chr_civ_f2': ('CHR_civilian_female_v3.jpg', 4, [0, 1, 2, 3]),
+    'chr_civ_m2': ('CHR_civilian_male_v3.jpg', 4, [0, 1, 2, 3]),
+    'chr_civ_a2': ('CHR_civilian_alien_v3.jpg', 4, [0, 1, 2, 3]),
 }
 COLS = 12
 

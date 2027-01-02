@@ -76,6 +76,41 @@
       "cellH": 96,
       "cols": 12,
       "rows": 4
+    },
+    "chr_civ_f2": {
+      "file": "chr_civ_f2.png",
+      "cellW": 60,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_civ_m2": {
+      "file": "chr_civ_m2.png",
+      "cellW": 60,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_civ_a2": {
+      "file": "chr_civ_a2.png",
+      "cellW": 60,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_thug_h": {
+      "file": "chr_thug_h.png",
+      "cellW": 52,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
+    },
+    "chr_thug_a": {
+      "file": "chr_thug_a.png",
+      "cellW": 53,
+      "cellH": 96,
+      "cols": 12,
+      "rows": 4
     }
   },
   "floors": {
@@ -205,6 +240,38 @@
       "right": "env_taxi_r.png",
       "w": 128,
       "h": 82
+    },
+    "street": {
+      "bench": {
+        "file": "env_street_bench.png",
+        "w": 64,
+        "h": 58
+      },
+      "planter": {
+        "file": "env_street_planter.png",
+        "w": 37,
+        "h": 64
+      },
+      "lamp_b": {
+        "file": "env_street_lamp_b.png",
+        "w": 15,
+        "h": 72
+      },
+      "speeder": {
+        "file": "env_street_speeder.png",
+        "w": 104,
+        "h": 61
+      },
+      "cart": {
+        "file": "env_street_cart.png",
+        "w": 68,
+        "h": 70
+      },
+      "bin": {
+        "file": "env_street_bin.png",
+        "w": 37,
+        "h": 56
+      }
     }
   }
 }
