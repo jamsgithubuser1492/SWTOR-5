@@ -153,3 +153,7 @@ Cut by `cut_unique.py` (four frame grey sheets rebuilt as 12 by 4 atlases). Mali
 
 Cut by `cut_unique.py` (chr_slickmarlo, chr_officervane, chr_jon), all with source rows down, left, right, up. `SPRITE_OVERRIDES`: marlo, marlo_sky, marlo_1100 use `slickmarlo` (no longer the generic broker); vane, vane_sky, vane_freight, vane_academy use `officervane`; jon_spaceport, jon_apartment, jon_penthouse use `jon`.
 `ENV_003_wall_corners.jpg` is the same sheet already used for end posts and the pillar. `ENV_002_floor_edges_v2.jpg` is still too faint to read at 1x (pieces nearly the same tone as the background), so it stays parked in `assets/source/` and contact shadows remain drawn in code.
+
+## Batch 11 (Captain Vaelen, Lady Kuat)
+
+The two sheets sent (Moira Kuat teal gown, Commander Vael white uniform) are identical to the sources already cut as `chr_moira` and `chr_vael`. They now also cover `lady_kuat` (moira), `captain_vaelen` and `captain_vaelen_post` (vael) through `SPRITE_OVERRIDES`. Lady Kuat only appears once `vaelen_cleared` is set.

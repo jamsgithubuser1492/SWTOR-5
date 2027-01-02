@@ -7648,7 +7648,7 @@ function hash(x, y) { return Math.abs((x * 73856093) ^ (y * 19349663)) % 100; }
 // Character sheets: 12 columns by 4 rows. Rows: down, up, left, right. The cell sizes below come from the
 // manifest and are drawn at half size (the atlas is 2x) so the art stays crisp.
 // ============================================================================
-const ASSET_V = '20270101n';
+const ASSET_V = '20270101o';
 const ART_PNG_PROPS = true; // console and crate_stack use the generated PNG art for every variant
 const SPRITE_SHEETS = {
   player:       { src: 'assets/sprites/chr_player.png',       cw: 70, ch: 96, idle: [0, 1, 2, 3, 2, 1], sideIdle: [0, 1, 2, 3, 2, 1], walk: [4, 5, 6, 7, 8, 9, 10, 11], talk: [0, 1] },
@@ -7713,7 +7713,7 @@ const DARK_DROIDS = new Set(['ast4_security_droid', 'unit_7n4', 'oza2', 'echo7_n
 // AirTaxi pilots wear the yellow taxi livery.
 const YELLOW_DROIDS = new Set(['at9', 'at11']);
 // A few NPCs use a kind that does not match their job (an aide stored as a mechanic), and one character must look the same everywhere.
-const SPRITE_OVERRIDES = { marlo: 'slickmarlo', marlo_sky: 'slickmarlo', marlo_1100: 'slickmarlo', vane: 'officervane', vane_sky: 'officervane', vane_freight: 'officervane', vane_academy: 'officervane', jon_spaceport: 'jon', jon_apartment: 'jon', jon_penthouse: 'jon', senate_aide_promenade: 'broker', ph_merchant_quill: 'broker', anxious_tenant: 'broker', forge_bartender: 'cantina_h', promenade_vendor: 'cantina', varek_korr: 'varek', commander_vael: 'vael', baroness_moira_kuat: 'moira', black_sun_vigo: 'malis', agent_kaelen_sis: 'kaelen', kaelen_twi: 'kaelen', horace_vane: 'horace', reya_shadow: 'reya', malak_shadow: 'malak' };
+const SPRITE_OVERRIDES = { marlo: 'slickmarlo', marlo_sky: 'slickmarlo', marlo_1100: 'slickmarlo', vane: 'officervane', vane_sky: 'officervane', vane_freight: 'officervane', vane_academy: 'officervane', jon_spaceport: 'jon', jon_apartment: 'jon', jon_penthouse: 'jon', senate_aide_promenade: 'broker', ph_merchant_quill: 'broker', anxious_tenant: 'broker', forge_bartender: 'cantina_h', promenade_vendor: 'cantina', varek_korr: 'varek', commander_vael: 'vael', baroness_moira_kuat: 'moira', lady_kuat: 'moira', captain_vaelen: 'vael', captain_vaelen_post: 'vael', black_sun_vigo: 'malis', agent_kaelen_sis: 'kaelen', kaelen_twi: 'kaelen', horace_vane: 'horace', reya_shadow: 'reya', malak_shadow: 'malak' };
 function npcSpriteSheet(npc) {
   if (SPRITE_OVERRIDES[npc.id]) return SPRITE_OVERRIDES[npc.id];
   if (npc.kind === 'republic_guard') return 'guard';
